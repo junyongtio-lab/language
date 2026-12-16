@@ -1,0 +1,17 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.jks
+*.keystore
+.env
+__pycache__/
+*.pyc
+.venv/
+.env.*
+*.pem
+*.p12
+*.key
+*service-account*.json
+*credentials*.json
+*.log

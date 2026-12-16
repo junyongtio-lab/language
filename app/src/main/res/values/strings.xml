@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">LinguaVoice AI</string>
+    <string name="settings">Connection settings</string>
+    <string name="swap">Swap languages</string>
+    <string name="speak">Speak</string>
+    <string name="reply">Reply</string>
+    <string name="stop">Stop</string>
+    <string name="cancel">Cancel</string>
+    <string name="play">Play</string>
+    <string name="clear">Clear</string>
+    <string name="translate">Translate</string>
+    <string name="input_label">Original</string>
+    <string name="hint">Speak or type a sentence</string>
+    <string name="result_hint">Your translation</string>
+    <string name="automatic">Speak translations aloud</string>
+    <string name="phrases">Phrasebook</string>
+    <string name="sample">Try sample</string>
+    <string name="notice">Android speech services may use the internet. On-device models need an initial download. Review connection settings before sharing sensitive text.</string>
+    <string name="mic_start">Starting microphone…</string>
+    <string name="speech_too_long">Please speak a shorter sentence.</string>
+    <string name="sample_missing">For a sample, choose Mandarin and English.</string>
+    <string name="phrases_missing">Choose Mandarin, Cantonese, English or Bahasa Malaysia for offline phrases.</string>
+    <string name="text_missing">Speak or type a sentence first.</string>
+    <string name="cloud_progress">Translating via your gateway…</string>
+    <string name="model_progress">Preparing on-device translation. First use may download language models…</string>
+    <string name="voice_progress">Requesting cloud voice…</string>
+    <string name="gateway_info">Use on-device models for supported languages or connect a trusted HTTPS gateway. The gateway receives free-form text and may receive translations for speech. Only enter a tester token, never a Google API key. Settings stay in memory.</string>
+    <string name="search_empty">No matches. Try a language name or code.</string>
+    <string name="type_instead">%1$s Type in %2$s instead.</string>
+    <string name="speaking">Speaking %1$s…</string>
+</resources>

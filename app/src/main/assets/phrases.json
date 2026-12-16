@@ -1,0 +1,482 @@
+[
+  {
+    "zh-CN": "你好！",
+    "en": "Hello!",
+    "yue": "你好！",
+    "ms": "Helo!"
+  },
+  {
+    "zh-CN": "早安！",
+    "en": "Good morning!",
+    "yue": "早晨！",
+    "ms": "Selamat pagi!"
+  },
+  {
+    "zh-CN": "下午好！",
+    "en": "Good afternoon!",
+    "yue": "午安！",
+    "ms": "Selamat tengah hari!"
+  },
+  {
+    "zh-CN": "晚安！",
+    "en": "Good night!",
+    "yue": "早唞！",
+    "ms": "Selamat malam!"
+  },
+  {
+    "zh-CN": "你好吗？",
+    "en": "How are you?",
+    "yue": "你好嗎？",
+    "ms": "Apa khabar?"
+  },
+  {
+    "zh-CN": "我很好，谢谢。",
+    "en": "I'm fine, thank you.",
+    "yue": "我幾好，多謝。",
+    "ms": "Khabar baik, terima kasih."
+  },
+  {
+    "zh-CN": "你叫什么名字？",
+    "en": "What's your name?",
+    "yue": "你叫咩名？",
+    "ms": "Siapa nama awak?"
+  },
+  {
+    "zh-CN": "很高兴认识你。",
+    "en": "Nice to meet you.",
+    "yue": "好開心識到你。",
+    "ms": "Gembira dapat berkenalan dengan awak."
+  },
+  {
+    "zh-CN": "你从哪里来？",
+    "en": "Where are you from?",
+    "yue": "你嚟自邊度？",
+    "ms": "Awak dari mana?"
+  },
+  {
+    "zh-CN": "我来自马来西亚。",
+    "en": "I'm from Malaysia.",
+    "yue": "我嚟自馬來西亞。",
+    "ms": "Saya dari Malaysia."
+  },
+  {
+    "zh-CN": "谢谢。",
+    "en": "Thank you.",
+    "yue": "多謝。",
+    "ms": "Terima kasih."
+  },
+  {
+    "zh-CN": "非常感谢。",
+    "en": "Thank you very much.",
+    "yue": "好多謝你。",
+    "ms": "Terima kasih banyak-banyak."
+  },
+  {
+    "zh-CN": "不客气。",
+    "en": "You're welcome.",
+    "yue": "唔使客氣。",
+    "ms": "Sama-sama."
+  },
+  {
+    "zh-CN": "对不起。",
+    "en": "I'm sorry.",
+    "yue": "對唔住。",
+    "ms": "Maafkan saya."
+  },
+  {
+    "zh-CN": "不好意思。",
+    "en": "Excuse me.",
+    "yue": "唔好意思。",
+    "ms": "Maaf."
+  },
+  {
+    "zh-CN": "没关系。",
+    "en": "It's okay.",
+    "yue": "唔緊要。",
+    "ms": "Tak apa."
+  },
+  {
+    "zh-CN": "没问题。",
+    "en": "No problem.",
+    "yue": "冇問題。",
+    "ms": "Tiada masalah."
+  },
+  {
+    "zh-CN": "是的。",
+    "en": "Yes.",
+    "yue": "係呀。",
+    "ms": "Ya."
+  },
+  {
+    "zh-CN": "不是。",
+    "en": "No.",
+    "yue": "唔係。",
+    "ms": "Tidak."
+  },
+  {
+    "zh-CN": "好的。",
+    "en": "Okay.",
+    "yue": "好呀。",
+    "ms": "Baiklah."
+  },
+  {
+    "zh-CN": "可以。",
+    "en": "Sure.",
+    "yue": "得呀。",
+    "ms": "Boleh."
+  },
+  {
+    "zh-CN": "我明白了。",
+    "en": "I understand.",
+    "yue": "我明白喇。",
+    "ms": "Saya faham."
+  },
+  {
+    "zh-CN": "我不明白。",
+    "en": "I don't understand.",
+    "yue": "我唔明。",
+    "ms": "Saya tak faham."
+  },
+  {
+    "zh-CN": "我不知道。",
+    "en": "I don't know.",
+    "yue": "我唔知。",
+    "ms": "Saya tak tahu."
+  },
+  {
+    "zh-CN": "请再说一次。",
+    "en": "Please say that again.",
+    "yue": "唔該再講一次。",
+    "ms": "Tolong ulang sekali lagi."
+  },
+  {
+    "zh-CN": "可以说慢一点吗？",
+    "en": "Could you speak more slowly?",
+    "yue": "可唔可以講慢啲？",
+    "ms": "Boleh cakap perlahan sikit?"
+  },
+  {
+    "zh-CN": "请等一下。",
+    "en": "Please wait a moment.",
+    "yue": "唔該等一等。",
+    "ms": "Tolong tunggu sebentar."
+  },
+  {
+    "zh-CN": "你会说英语吗？",
+    "en": "Do you speak English?",
+    "yue": "你識唔識講英文？",
+    "ms": "Awak boleh cakap bahasa Inggeris?"
+  },
+  {
+    "zh-CN": "你会说华语吗？",
+    "en": "Do you speak Mandarin?",
+    "yue": "你識唔識講華語？",
+    "ms": "Awak boleh cakap bahasa Mandarin?"
+  },
+  {
+    "zh-CN": "你会说广东话吗？",
+    "en": "Do you speak Cantonese?",
+    "yue": "你識唔識講廣東話？",
+    "ms": "Awak boleh cakap bahasa Kantonis?"
+  },
+  {
+    "zh-CN": "你会说马来语吗？",
+    "en": "Do you speak Malay?",
+    "yue": "你識唔識講馬來話？",
+    "ms": "Awak boleh cakap bahasa Melayu?"
+  },
+  {
+    "zh-CN": "你能帮我吗？",
+    "en": "Can you help me?",
+    "yue": "你可唔可以幫我？",
+    "ms": "Boleh tolong saya?"
+  },
+  {
+    "zh-CN": "我需要帮忙。",
+    "en": "I need help.",
+    "yue": "我需要幫手。",
+    "ms": "Saya perlukan bantuan."
+  },
+  {
+    "zh-CN": "我迷路了。",
+    "en": "I'm lost.",
+    "yue": "我迷咗路。",
+    "ms": "Saya sesat."
+  },
+  {
+    "zh-CN": "请问洗手间在哪里？",
+    "en": "Where is the restroom, please?",
+    "yue": "請問洗手間喺邊度？",
+    "ms": "Tumpang tanya, di mana tandas?"
+  },
+  {
+    "zh-CN": "厕所在哪里？",
+    "en": "Where is the toilet?",
+    "yue": "廁所喺邊度？",
+    "ms": "Tandas di mana?"
+  },
+  {
+    "zh-CN": "洗手间在哪里？",
+    "en": "Where is the bathroom?",
+    "yue": "洗手間喺邊度？",
+    "ms": "Di mana tandas?"
+  },
+  {
+    "zh-CN": "火车站在哪里？",
+    "en": "Where is the train station?",
+    "yue": "火車站喺邊度？",
+    "ms": "Di mana stesen kereta api?"
+  },
+  {
+    "zh-CN": "最近的火车站在哪里？",
+    "en": "Where is the nearest train station?",
+    "yue": "最近嘅火車站喺邊度？",
+    "ms": "Di mana stesen kereta api yang terdekat?"
+  },
+  {
+    "zh-CN": "巴士站在哪里？",
+    "en": "Where is the bus stop?",
+    "yue": "巴士站喺邊度？",
+    "ms": "Di mana perhentian bas?"
+  },
+  {
+    "zh-CN": "我想去吉隆坡。",
+    "en": "I want to go to Kuala Lumpur.",
+    "yue": "我想去吉隆坡。",
+    "ms": "Saya nak pergi ke Kuala Lumpur."
+  },
+  {
+    "zh-CN": "请带我去机场。",
+    "en": "Please take me to the airport.",
+    "yue": "唔該車我去機場。",
+    "ms": "Tolong bawa saya ke lapangan terbang."
+  },
+  {
+    "zh-CN": "请在这里停车。",
+    "en": "Please stop here.",
+    "yue": "唔該喺呢度停車。",
+    "ms": "Tolong berhenti di sini."
+  },
+  {
+    "zh-CN": "要多久？",
+    "en": "How long will it take?",
+    "yue": "要幾耐？",
+    "ms": "Berapa lama masa yang diperlukan?"
+  },
+  {
+    "zh-CN": "一直走。",
+    "en": "Go straight ahead.",
+    "yue": "一路向前行。",
+    "ms": "Jalan terus."
+  },
+  {
+    "zh-CN": "左转。",
+    "en": "Turn left.",
+    "yue": "轉左。",
+    "ms": "Belok kiri."
+  },
+  {
+    "zh-CN": "右转。",
+    "en": "Turn right.",
+    "yue": "轉右。",
+    "ms": "Belok kanan."
+  },
+  {
+    "zh-CN": "现在几点？",
+    "en": "What time is it?",
+    "yue": "而家幾點？",
+    "ms": "Sekarang pukul berapa?"
+  },
+  {
+    "zh-CN": "我有预订。",
+    "en": "I have a reservation.",
+    "yue": "我訂咗位。",
+    "ms": "Saya dah buat tempahan."
+  },
+  {
+    "zh-CN": "还有空房吗？",
+    "en": "Do you have any rooms available?",
+    "yue": "仲有冇空房？",
+    "ms": "Masih ada bilik kosong?"
+  },
+  {
+    "zh-CN": "你好，请问这个多少钱？",
+    "en": "Hello, how much is this?",
+    "yue": "你好，請問呢個幾多錢？",
+    "ms": "Helo, berapa harga barang ini?"
+  },
+  {
+    "zh-CN": "这个多少钱？",
+    "en": "How much is this?",
+    "yue": "呢個幾多錢？",
+    "ms": "Berapa harga ini?"
+  },
+  {
+    "zh-CN": "多少钱？",
+    "en": "How much?",
+    "yue": "幾多錢？",
+    "ms": "Berapa harga?"
+  },
+  {
+    "zh-CN": "要多少钱？",
+    "en": "How much is it?",
+    "yue": "要幾多錢？",
+    "ms": "Berapa harganya?"
+  },
+  {
+    "zh-CN": "二十令吉。",
+    "en": "Twenty ringgit.",
+    "yue": "二十令吉。",
+    "ms": "Dua puluh ringgit."
+  },
+  {
+    "zh-CN": "这个要二十令吉。",
+    "en": "It costs twenty ringgit.",
+    "yue": "呢個要二十令吉。",
+    "ms": "Harganya dua puluh ringgit."
+  },
+  {
+    "zh-CN": "太贵了。",
+    "en": "It's too expensive.",
+    "yue": "太貴喇。",
+    "ms": "Terlalu mahal."
+  },
+  {
+    "zh-CN": "可以便宜一点吗？",
+    "en": "Can you lower the price?",
+    "yue": "可唔可以平啲？",
+    "ms": "Boleh kurang sikit?"
+  },
+  {
+    "zh-CN": "我要这个。",
+    "en": "I'll take this one.",
+    "yue": "我要呢個。",
+    "ms": "Saya nak yang ini."
+  },
+  {
+    "zh-CN": "可以刷卡吗？",
+    "en": "Can I pay by card?",
+    "yue": "可唔可以碌卡？",
+    "ms": "Boleh bayar dengan kad?"
+  },
+  {
+    "zh-CN": "可以用现金吗？",
+    "en": "Can I pay in cash?",
+    "yue": "可唔可以畀現金？",
+    "ms": "Boleh bayar secara tunai?"
+  },
+  {
+    "zh-CN": "可以扫码付款吗？",
+    "en": "Can I pay by QR code?",
+    "yue": "可唔可以掃碼畀錢？",
+    "ms": "Boleh bayar dengan kod QR?"
+  },
+  {
+    "zh-CN": "请给我收据。",
+    "en": "Can I have a receipt, please?",
+    "yue": "唔該畀張收據我。",
+    "ms": "Boleh beri saya resit?"
+  },
+  {
+    "zh-CN": "有两个人的位子吗？",
+    "en": "Do you have a table for two?",
+    "yue": "有冇兩個人嘅位？",
+    "ms": "Ada meja untuk dua orang?"
+  },
+  {
+    "zh-CN": "请给我看菜单。",
+    "en": "Can I see the menu, please?",
+    "yue": "唔該畀餐牌我睇吓。",
+    "ms": "Boleh saya tengok menu?"
+  },
+  {
+    "zh-CN": "你有什么推荐？",
+    "en": "What do you recommend?",
+    "yue": "有咩好介紹？",
+    "ms": "Apa yang awak cadangkan?"
+  },
+  {
+    "zh-CN": "这是清真食品吗？",
+    "en": "Is this halal?",
+    "yue": "呢個係咪清真食品？",
+    "ms": "Ini halal tak?"
+  },
+  {
+    "zh-CN": "我吃素。",
+    "en": "I'm vegetarian.",
+    "yue": "我食素。",
+    "ms": "Saya vegetarian."
+  },
+  {
+    "zh-CN": "不要辣。",
+    "en": "Not spicy, please.",
+    "yue": "唔該唔好辣。",
+    "ms": "Tak nak pedas."
+  },
+  {
+    "zh-CN": "少糖。",
+    "en": "Less sugar, please.",
+    "yue": "唔該少糖。",
+    "ms": "Kurang gula."
+  },
+  {
+    "zh-CN": "不要冰。",
+    "en": "No ice, please.",
+    "yue": "唔該走冰。",
+    "ms": "Tak nak ais."
+  },
+  {
+    "zh-CN": "请给我一杯水。",
+    "en": "A glass of water, please.",
+    "yue": "唔該畀杯水我。",
+    "ms": "Tolong beri saya segelas air."
+  },
+  {
+    "zh-CN": "我要一杯拉茶。",
+    "en": "I'd like a teh tarik.",
+    "yue": "我要一杯拉茶。",
+    "ms": "Saya nak segelas teh tarik."
+  },
+  {
+    "zh-CN": "在这里吃。",
+    "en": "For here, please.",
+    "yue": "喺度食。",
+    "ms": "Makan di sini."
+  },
+  {
+    "zh-CN": "打包。",
+    "en": "Takeaway, please.",
+    "yue": "打包。",
+    "ms": "Bungkus."
+  },
+  {
+    "zh-CN": "很好吃。",
+    "en": "It's delicious.",
+    "yue": "好好食。",
+    "ms": "Sedap."
+  },
+  {
+    "zh-CN": "请结账。",
+    "en": "The bill, please.",
+    "yue": "唔該埋單。",
+    "ms": "Tolong kira."
+  },
+  {
+    "zh-CN": "小心。",
+    "en": "Be careful.",
+    "yue": "小心啲。",
+    "ms": "Hati-hati."
+  },
+  {
+    "zh-CN": "明天见。",
+    "en": "See you tomorrow.",
+    "yue": "聽日見。",
+    "ms": "Jumpa esok."
+  },
+  {
+    "zh-CN": "再见！",
+    "en": "Goodbye!",
+    "yue": "再見！",
+    "ms": "Selamat tinggal!"
+  }
+]

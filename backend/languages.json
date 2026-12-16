@@ -1,0 +1,1274 @@
+[
+  {
+    "label": "Mandarin (Malaysia)",
+    "code": "zh-CN",
+    "locale": "zh-MY",
+    "cloudVoice": "cmn-CN"
+  },
+  {
+    "label": "English (Malaysia)",
+    "code": "en",
+    "locale": "en-MY",
+    "cloudVoice": "en-US"
+  },
+  {
+    "label": "Cantonese (Malaysia)",
+    "code": "yue",
+    "locale": "yue-MY",
+    "cloudVoice": "yue-HK"
+  },
+  {
+    "label": "Bahasa Malaysia (Malay)",
+    "code": "ms",
+    "locale": "ms-MY",
+    "cloudVoice": "ms-MY"
+  },
+  {
+    "label": "Tamil (Malaysia)",
+    "code": "ta",
+    "locale": "ta-MY",
+    "cloudVoice": "ta-IN"
+  },
+  {
+    "label": "Cantonese (Hong Kong)",
+    "code": "yue",
+    "locale": "yue-HK",
+    "cloudVoice": "yue-HK"
+  },
+  {
+    "label": "Mandarin (China, Simplified)",
+    "code": "zh-CN",
+    "locale": "zh-CN",
+    "cloudVoice": "cmn-CN"
+  },
+  {
+    "label": "Mandarin (Taiwan, Traditional)",
+    "code": "zh-TW",
+    "locale": "zh-TW",
+    "cloudVoice": "cmn-TW"
+  },
+  {
+    "label": "Mandarin (Singapore)",
+    "code": "zh-CN",
+    "locale": "zh-SG",
+    "cloudVoice": "cmn-CN"
+  },
+  {
+    "label": "English (Singapore)",
+    "code": "en",
+    "locale": "en-SG",
+    "cloudVoice": "en-US"
+  },
+  {
+    "label": "English (US)",
+    "code": "en",
+    "locale": "en-US",
+    "cloudVoice": "en-US"
+  },
+  {
+    "label": "English (UK)",
+    "code": "en",
+    "locale": "en-GB",
+    "cloudVoice": "en-GB"
+  },
+  {
+    "label": "Abkhaz",
+    "code": "ab",
+    "locale": "ab-GE",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Acehnese",
+    "code": "ace",
+    "locale": "ace-ID",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Acholi",
+    "code": "ach",
+    "locale": "ach-UG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Afrikaans",
+    "code": "af",
+    "locale": "af-ZA",
+    "cloudVoice": "af-ZA"
+  },
+  {
+    "label": "Albanian",
+    "code": "sq",
+    "locale": "sq-AL",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Alur",
+    "code": "alz",
+    "locale": "alz-UG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Amharic",
+    "code": "am",
+    "locale": "am-ET",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Arabic (Egypt)",
+    "code": "ar",
+    "locale": "ar-EG",
+    "cloudVoice": "ar-XA"
+  },
+  {
+    "label": "Arabic (Saudi Arabia)",
+    "code": "ar",
+    "locale": "ar-SA",
+    "cloudVoice": "ar-XA"
+  },
+  {
+    "label": "Arabic (UAE)",
+    "code": "ar",
+    "locale": "ar-AE",
+    "cloudVoice": "ar-XA"
+  },
+  {
+    "label": "Armenian",
+    "code": "hy",
+    "locale": "hy-AM",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Assamese",
+    "code": "as",
+    "locale": "as-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Awadhi",
+    "code": "awa",
+    "locale": "awa-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Aymara",
+    "code": "ay",
+    "locale": "ay-BO",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Azerbaijani",
+    "code": "az",
+    "locale": "az-AZ",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Balinese",
+    "code": "ban",
+    "locale": "ban-ID",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Bambara",
+    "code": "bm",
+    "locale": "bm-ML",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Bashkir",
+    "code": "ba",
+    "locale": "ba-RU",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Basque",
+    "code": "eu",
+    "locale": "eu-ES",
+    "cloudVoice": "eu-ES"
+  },
+  {
+    "label": "Batak Karo",
+    "code": "btx",
+    "locale": "btx-ID",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Batak Simalungun",
+    "code": "bts",
+    "locale": "bts-ID",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Batak Toba",
+    "code": "bbc",
+    "locale": "bbc-ID",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Belarusian",
+    "code": "be",
+    "locale": "be-BY",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Bemba",
+    "code": "bem",
+    "locale": "bem-ZM",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Bengali (Bangladesh)",
+    "code": "bn",
+    "locale": "bn-BD",
+    "cloudVoice": "bn-IN"
+  },
+  {
+    "label": "Bengali (India)",
+    "code": "bn",
+    "locale": "bn-IN",
+    "cloudVoice": "bn-IN"
+  },
+  {
+    "label": "Betawi",
+    "code": "bew",
+    "locale": "bew-ID",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Bhojpuri",
+    "code": "bho",
+    "locale": "bho-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Bikol",
+    "code": "bik",
+    "locale": "bik-PH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Bosnian",
+    "code": "bs",
+    "locale": "bs-BA",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Breton",
+    "code": "br",
+    "locale": "br-FR",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Bulgarian",
+    "code": "bg",
+    "locale": "bg-BG",
+    "cloudVoice": "bg-BG"
+  },
+  {
+    "label": "Burmese",
+    "code": "my",
+    "locale": "my-MM",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Buryat",
+    "code": "bua",
+    "locale": "bua-RU",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Catalan",
+    "code": "ca",
+    "locale": "ca-ES",
+    "cloudVoice": "ca-ES"
+  },
+  {
+    "label": "Cebuano",
+    "code": "ceb",
+    "locale": "ceb-PH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Chichewa (Nyanja)",
+    "code": "ny",
+    "locale": "ny-MW",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Chuvash",
+    "code": "cv",
+    "locale": "cv-RU",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Corsican",
+    "code": "co",
+    "locale": "co-FR",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Crimean Tatar",
+    "code": "crh",
+    "locale": "crh-UA",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Croatian",
+    "code": "hr",
+    "locale": "hr-HR",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Czech",
+    "code": "cs",
+    "locale": "cs-CZ",
+    "cloudVoice": "cs-CZ"
+  },
+  {
+    "label": "Danish",
+    "code": "da",
+    "locale": "da-DK",
+    "cloudVoice": "da-DK"
+  },
+  {
+    "label": "Dinka",
+    "code": "din",
+    "locale": "din-SS",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Divehi",
+    "code": "dv",
+    "locale": "dv-MV",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Dogri",
+    "code": "doi",
+    "locale": "doi-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Dombe",
+    "code": "dov",
+    "locale": "dov-ZW",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Dutch (Belgium)",
+    "code": "nl",
+    "locale": "nl-BE",
+    "cloudVoice": "nl-BE"
+  },
+  {
+    "label": "Dutch (Netherlands)",
+    "code": "nl",
+    "locale": "nl-NL",
+    "cloudVoice": "nl-NL"
+  },
+  {
+    "label": "Dzongkha",
+    "code": "dz",
+    "locale": "dz-BT",
+    "cloudVoice": ""
+  },
+  {
+    "label": "English (Australia)",
+    "code": "en",
+    "locale": "en-AU",
+    "cloudVoice": "en-AU"
+  },
+  {
+    "label": "English (Canada)",
+    "code": "en",
+    "locale": "en-CA",
+    "cloudVoice": "en-US"
+  },
+  {
+    "label": "English (India)",
+    "code": "en",
+    "locale": "en-IN",
+    "cloudVoice": "en-IN"
+  },
+  {
+    "label": "English (Philippines)",
+    "code": "en",
+    "locale": "en-PH",
+    "cloudVoice": "en-US"
+  },
+  {
+    "label": "Esperanto",
+    "code": "eo",
+    "locale": "eo",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Estonian",
+    "code": "et",
+    "locale": "et-EE",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Ewe",
+    "code": "ee",
+    "locale": "ee-GH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Fijian",
+    "code": "fj",
+    "locale": "fj-FJ",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Filipino",
+    "code": "fil",
+    "locale": "fil-PH",
+    "cloudVoice": "fil-PH"
+  },
+  {
+    "label": "Finnish",
+    "code": "fi",
+    "locale": "fi-FI",
+    "cloudVoice": "fi-FI"
+  },
+  {
+    "label": "French",
+    "code": "fr",
+    "locale": "fr",
+    "cloudVoice": "fr-FR"
+  },
+  {
+    "label": "French (Canada)",
+    "code": "fr-CA",
+    "locale": "fr-CA",
+    "cloudVoice": "fr-CA"
+  },
+  {
+    "label": "French (France)",
+    "code": "fr-FR",
+    "locale": "fr-FR",
+    "cloudVoice": "fr-FR"
+  },
+  {
+    "label": "Frisian",
+    "code": "fy",
+    "locale": "fy-NL",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Fulfulde (Fula)",
+    "code": "ff",
+    "locale": "ff-SN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Ga",
+    "code": "gaa",
+    "locale": "gaa-GH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Galician",
+    "code": "gl",
+    "locale": "gl-ES",
+    "cloudVoice": "gl-ES"
+  },
+  {
+    "label": "Ganda (Luganda)",
+    "code": "lg",
+    "locale": "lg-UG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Georgian",
+    "code": "ka",
+    "locale": "ka-GE",
+    "cloudVoice": ""
+  },
+  {
+    "label": "German",
+    "code": "de",
+    "locale": "de-DE",
+    "cloudVoice": "de-DE"
+  },
+  {
+    "label": "Greek",
+    "code": "el",
+    "locale": "el-GR",
+    "cloudVoice": "el-GR"
+  },
+  {
+    "label": "Guarani",
+    "code": "gn",
+    "locale": "gn-PY",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Gujarati",
+    "code": "gu",
+    "locale": "gu-IN",
+    "cloudVoice": "gu-IN"
+  },
+  {
+    "label": "Haitian Creole",
+    "code": "ht",
+    "locale": "ht-HT",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Hakha Chin",
+    "code": "cnh",
+    "locale": "cnh-MM",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Hausa",
+    "code": "ha",
+    "locale": "ha-NG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Hawaiian",
+    "code": "haw",
+    "locale": "haw-US",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Hebrew",
+    "code": "he",
+    "locale": "he-IL",
+    "cloudVoice": "he-IL"
+  },
+  {
+    "label": "Hiligaynon",
+    "code": "hil",
+    "locale": "hil-PH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Hindi",
+    "code": "hi",
+    "locale": "hi-IN",
+    "cloudVoice": "hi-IN"
+  },
+  {
+    "label": "Hmong",
+    "code": "hmn",
+    "locale": "hmn-LA",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Hungarian",
+    "code": "hu",
+    "locale": "hu-HU",
+    "cloudVoice": "hu-HU"
+  },
+  {
+    "label": "Hunsrik",
+    "code": "hrx",
+    "locale": "hrx-BR",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Icelandic",
+    "code": "is",
+    "locale": "is-IS",
+    "cloudVoice": "is-IS"
+  },
+  {
+    "label": "Igbo",
+    "code": "ig",
+    "locale": "ig-NG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Ilocano",
+    "code": "ilo",
+    "locale": "ilo-PH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Indonesian",
+    "code": "id",
+    "locale": "id-ID",
+    "cloudVoice": "id-ID"
+  },
+  {
+    "label": "Irish",
+    "code": "ga",
+    "locale": "ga-IE",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Italian",
+    "code": "it",
+    "locale": "it-IT",
+    "cloudVoice": "it-IT"
+  },
+  {
+    "label": "Japanese",
+    "code": "ja",
+    "locale": "ja-JP",
+    "cloudVoice": "ja-JP"
+  },
+  {
+    "label": "Javanese",
+    "code": "jv",
+    "locale": "jv-ID",
+    "cloudVoice": "jv-ID"
+  },
+  {
+    "label": "Kannada",
+    "code": "kn",
+    "locale": "kn-IN",
+    "cloudVoice": "kn-IN"
+  },
+  {
+    "label": "Kapampangan",
+    "code": "pam",
+    "locale": "pam-PH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Kazakh",
+    "code": "kk",
+    "locale": "kk-KZ",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Khmer",
+    "code": "km",
+    "locale": "km-KH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Kiga",
+    "code": "cgg",
+    "locale": "cgg-UG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Kinyarwanda",
+    "code": "rw",
+    "locale": "rw-RW",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Kituba",
+    "code": "ktu",
+    "locale": "ktu-CD",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Konkani",
+    "code": "gom",
+    "locale": "gom-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Korean",
+    "code": "ko",
+    "locale": "ko-KR",
+    "cloudVoice": "ko-KR"
+  },
+  {
+    "label": "Krio",
+    "code": "kri",
+    "locale": "kri-SL",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Kurdish (Kurmanji)",
+    "code": "ku",
+    "locale": "ku-TR",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Kurdish (Sorani)",
+    "code": "ckb",
+    "locale": "ckb-IQ",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Kyrgyz",
+    "code": "ky",
+    "locale": "ky-KG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Lao",
+    "code": "lo",
+    "locale": "lo-LA",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Latgalian",
+    "code": "ltg",
+    "locale": "ltg-LV",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Latin",
+    "code": "la",
+    "locale": "la",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Latvian",
+    "code": "lv",
+    "locale": "lv-LV",
+    "cloudVoice": "lv-LV"
+  },
+  {
+    "label": "Ligurian",
+    "code": "lij",
+    "locale": "lij-IT",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Limburgish",
+    "code": "li",
+    "locale": "li-NL",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Lingala",
+    "code": "ln",
+    "locale": "ln-CD",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Lithuanian",
+    "code": "lt",
+    "locale": "lt-LT",
+    "cloudVoice": "lt-LT"
+  },
+  {
+    "label": "Lombard",
+    "code": "lmo",
+    "locale": "lmo-IT",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Luo",
+    "code": "luo",
+    "locale": "luo-KE",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Luxembourgish",
+    "code": "lb",
+    "locale": "lb-LU",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Macedonian",
+    "code": "mk",
+    "locale": "mk-MK",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Maithili",
+    "code": "mai",
+    "locale": "mai-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Makassar",
+    "code": "mak",
+    "locale": "mak-ID",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Malagasy",
+    "code": "mg",
+    "locale": "mg-MG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Malay (Jawi)",
+    "code": "ms-Arab",
+    "locale": "ms-Arab-MY",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Malayalam",
+    "code": "ml",
+    "locale": "ml-IN",
+    "cloudVoice": "ml-IN"
+  },
+  {
+    "label": "Maltese",
+    "code": "mt",
+    "locale": "mt-MT",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Marathi",
+    "code": "mr",
+    "locale": "mr-IN",
+    "cloudVoice": "mr-IN"
+  },
+  {
+    "label": "Meadow Mari",
+    "code": "chm",
+    "locale": "chm-RU",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Meiteilon (Manipuri)",
+    "code": "mni-Mtei",
+    "locale": "mni-Mtei-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Minangkabau",
+    "code": "min",
+    "locale": "min-ID",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Mizo",
+    "code": "lus",
+    "locale": "lus-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Mongolian",
+    "code": "mn",
+    "locale": "mn-MN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Māori",
+    "code": "mi",
+    "locale": "mi-NZ",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Ndebele (South)",
+    "code": "nr",
+    "locale": "nr-ZA",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Nepal Bhasa (Newari)",
+    "code": "new",
+    "locale": "new-NP",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Nepali",
+    "code": "ne",
+    "locale": "ne-NP",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Northern Sotho (Sepedi)",
+    "code": "nso",
+    "locale": "nso-ZA",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Norwegian (Bokmål)",
+    "code": "no",
+    "locale": "nb-NO",
+    "cloudVoice": "nb-NO"
+  },
+  {
+    "label": "Nuer",
+    "code": "nus",
+    "locale": "nus-SS",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Occitan",
+    "code": "oc",
+    "locale": "oc-FR",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Odia",
+    "code": "or",
+    "locale": "or-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Oromo",
+    "code": "om",
+    "locale": "om-ET",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Pangasinan",
+    "code": "pag",
+    "locale": "pag-PH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Pashto",
+    "code": "ps",
+    "locale": "ps-AF",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Persian",
+    "code": "fa",
+    "locale": "fa-IR",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Polish",
+    "code": "pl",
+    "locale": "pl-PL",
+    "cloudVoice": "pl-PL"
+  },
+  {
+    "label": "Portuguese",
+    "code": "pt",
+    "locale": "pt",
+    "cloudVoice": "pt-BR"
+  },
+  {
+    "label": "Portuguese (Brazil)",
+    "code": "pt-BR",
+    "locale": "pt-BR",
+    "cloudVoice": "pt-BR"
+  },
+  {
+    "label": "Portuguese (Portugal)",
+    "code": "pt-PT",
+    "locale": "pt-PT",
+    "cloudVoice": "pt-PT"
+  },
+  {
+    "label": "Punjabi (Gurmukhi)",
+    "code": "pa",
+    "locale": "pa-IN",
+    "cloudVoice": "pa-IN"
+  },
+  {
+    "label": "Punjabi (Shahmukhi)",
+    "code": "pa-Arab",
+    "locale": "pa-Arab-PK",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Quechua",
+    "code": "qu",
+    "locale": "qu-PE",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Romani",
+    "code": "rom",
+    "locale": "rom",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Romanian",
+    "code": "ro",
+    "locale": "ro-RO",
+    "cloudVoice": "ro-RO"
+  },
+  {
+    "label": "Rundi (Kirundi)",
+    "code": "rn",
+    "locale": "rn-BI",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Russian",
+    "code": "ru",
+    "locale": "ru-RU",
+    "cloudVoice": "ru-RU"
+  },
+  {
+    "label": "Samoan",
+    "code": "sm",
+    "locale": "sm-WS",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Sango",
+    "code": "sg",
+    "locale": "sg-CF",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Sanskrit",
+    "code": "sa",
+    "locale": "sa-IN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Scottish Gaelic",
+    "code": "gd",
+    "locale": "gd-GB",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Serbian",
+    "code": "sr",
+    "locale": "sr-RS",
+    "cloudVoice": "sr-RS"
+  },
+  {
+    "label": "Sesotho",
+    "code": "st",
+    "locale": "st-LS",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Seychellois Creole",
+    "code": "crs",
+    "locale": "crs-SC",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Shan",
+    "code": "shn",
+    "locale": "shn-MM",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Shona",
+    "code": "sn",
+    "locale": "sn-ZW",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Sicilian",
+    "code": "scn",
+    "locale": "scn-IT",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Silesian",
+    "code": "szl",
+    "locale": "szl-PL",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Sindhi",
+    "code": "sd",
+    "locale": "sd-PK",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Sinhala",
+    "code": "si",
+    "locale": "si-LK",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Slovak",
+    "code": "sk",
+    "locale": "sk-SK",
+    "cloudVoice": "sk-SK"
+  },
+  {
+    "label": "Slovenian",
+    "code": "sl",
+    "locale": "sl-SI",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Somali",
+    "code": "so",
+    "locale": "so-SO",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Spanish (Argentina)",
+    "code": "es",
+    "locale": "es-AR",
+    "cloudVoice": "es-US"
+  },
+  {
+    "label": "Spanish (Mexico)",
+    "code": "es",
+    "locale": "es-MX",
+    "cloudVoice": "es-US"
+  },
+  {
+    "label": "Spanish (Spain)",
+    "code": "es",
+    "locale": "es-ES",
+    "cloudVoice": "es-ES"
+  },
+  {
+    "label": "Spanish (US)",
+    "code": "es",
+    "locale": "es-US",
+    "cloudVoice": "es-US"
+  },
+  {
+    "label": "Sundanese",
+    "code": "su",
+    "locale": "su-ID",
+    "cloudVoice": "su-ID"
+  },
+  {
+    "label": "Swahili",
+    "code": "sw",
+    "locale": "sw-KE",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Swati",
+    "code": "ss",
+    "locale": "ss-SZ",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Swedish",
+    "code": "sv",
+    "locale": "sv-SE",
+    "cloudVoice": "sv-SE"
+  },
+  {
+    "label": "Tajik",
+    "code": "tg",
+    "locale": "tg-TJ",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Tamil (India)",
+    "code": "ta",
+    "locale": "ta-IN",
+    "cloudVoice": "ta-IN"
+  },
+  {
+    "label": "Tatar",
+    "code": "tt",
+    "locale": "tt-RU",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Telugu",
+    "code": "te",
+    "locale": "te-IN",
+    "cloudVoice": "te-IN"
+  },
+  {
+    "label": "Tetum",
+    "code": "tet",
+    "locale": "tet-TL",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Thai",
+    "code": "th",
+    "locale": "th-TH",
+    "cloudVoice": "th-TH"
+  },
+  {
+    "label": "Tigrinya",
+    "code": "ti",
+    "locale": "ti-ET",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Tsonga",
+    "code": "ts",
+    "locale": "ts-ZA",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Tswana",
+    "code": "tn",
+    "locale": "tn-BW",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Turkish",
+    "code": "tr",
+    "locale": "tr-TR",
+    "cloudVoice": "tr-TR"
+  },
+  {
+    "label": "Turkmen",
+    "code": "tk",
+    "locale": "tk-TM",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Twi (Akan)",
+    "code": "ak",
+    "locale": "ak-GH",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Ukrainian",
+    "code": "uk",
+    "locale": "uk-UA",
+    "cloudVoice": "uk-UA"
+  },
+  {
+    "label": "Urdu",
+    "code": "ur",
+    "locale": "ur-PK",
+    "cloudVoice": "ur-IN"
+  },
+  {
+    "label": "Uyghur",
+    "code": "ug",
+    "locale": "ug-CN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Uzbek",
+    "code": "uz",
+    "locale": "uz-UZ",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Vietnamese",
+    "code": "vi",
+    "locale": "vi-VN",
+    "cloudVoice": "vi-VN"
+  },
+  {
+    "label": "Welsh",
+    "code": "cy",
+    "locale": "cy-GB",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Wolof",
+    "code": "wo",
+    "locale": "wo-SN",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Xhosa",
+    "code": "xh",
+    "locale": "xh-ZA",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Yiddish",
+    "code": "yi",
+    "locale": "yi",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Yoruba",
+    "code": "yo",
+    "locale": "yo-NG",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Yucatec Maya",
+    "code": "yua",
+    "locale": "yua-MX",
+    "cloudVoice": ""
+  },
+  {
+    "label": "Zulu",
+    "code": "zu",
+    "locale": "zu-ZA",
+    "cloudVoice": ""
+  }
+]

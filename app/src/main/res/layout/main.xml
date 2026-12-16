@@ -1,0 +1,71 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="18dp" android:paddingVertical="12dp"
+        android:focusable="true" android:focusableInTouchMode="true">
+        <LinearLayout style="@style/Row" android:layout_marginBottom="12dp">
+            <ImageView android:layout_width="36dp" android:layout_height="40dp"
+                android:src="@drawable/brand" android:importantForAccessibility="no"/>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:orientation="vertical"
+                android:layout_marginStart="10dp" android:layout_height="wrap_content">
+                <TextView style="@style/Body" android:text="@string/app_name" android:textStyle="bold"
+                    android:textColor="@color/ink" android:textSize="23sp"/>
+                <TextView android:id="@+id/mode" style="@style/Body" android:textSize="13sp"/>
+            </LinearLayout>
+            <ImageButton android:id="@+id/settings" android:layout_width="48dp" android:layout_height="48dp"
+                android:contentDescription="@string/settings" android:background="@drawable/panel"
+                android:src="@drawable/settings" android:foreground="?android:attr/selectableItemBackground"/>
+        </LinearLayout>
+        <LinearLayout style="@style/Row" android:layout_marginBottom="10dp">
+            <Button android:id="@+id/from" style="@style/Selector"/>
+            <ImageButton android:id="@+id/swap" android:layout_width="48dp" android:layout_height="48dp"
+                android:contentDescription="@string/swap" android:src="@drawable/swap"
+                android:background="?android:attr/selectableItemBackgroundBorderless"/>
+            <Button android:id="@+id/to" style="@style/Selector"/>
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/speak" style="@style/Mic" android:layout_marginEnd="5dp" android:text="@string/speak"/>
+            <Button android:id="@+id/reply" style="@style/Mic" android:layout_marginStart="5dp"
+                android:background="@drawable/secondary" android:text="@string/reply"/>
+        </LinearLayout>
+        <LinearLayout style="@style/Row" android:layout_marginVertical="6dp" android:minHeight="46dp">
+            <Button android:id="@+id/cancel" style="@style/Action" android:text="@string/cancel"/>
+            <TextView android:id="@+id/status" style="@style/Body" android:layout_width="0dp" android:layout_weight="1"
+                android:accessibilityLiveRegion="polite" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout style="@style/Panel">
+            <LinearLayout style="@style/Row">
+                <TextView android:id="@+id/source" style="@style/Caption" android:text="@string/input_label"/>
+                <Button android:id="@+id/clear" style="@style/Action" android:text="@string/clear" android:textColor="@color/muted"/>
+                <Button android:id="@+id/translate" style="@style/Action" android:text="@string/translate"/>
+            </LinearLayout>
+            <EditText android:id="@+id/input" style="@style/Body" android:textColor="@color/ink"
+                android:textColorHint="#697C8F" android:textSize="20sp" android:gravity="start|top"
+                android:hint="@string/hint" android:minLines="2" android:maxLines="6" android:maxLength="2000"
+                android:inputType="textMultiLine|textCapSentences" android:background="@null" android:padding="0dp"
+                android:imeOptions="flagNoPersonalizedLearning" android:saveEnabled="false"
+                android:importantForAutofill="no" android:textDirection="firstStrong"/>
+        </LinearLayout>
+        <LinearLayout style="@style/Panel" android:layout_marginTop="12dp" android:background="@drawable/translation">
+            <LinearLayout style="@style/Row">
+                <TextView android:id="@+id/target" style="@style/Caption" android:textColor="@color/teal"/>
+                <Button android:id="@+id/play" style="@style/Action" android:text="@string/play"
+                    android:drawableStart="@drawable/speaker" android:textColor="@color/teal"/>
+            </LinearLayout>
+            <TextView android:id="@+id/result" style="@style/Body" android:hint="@string/result_hint"
+                android:textColorHint="#4B766F" android:saveEnabled="false" android:textSize="22sp"
+                android:textColor="#073F3A" android:textIsSelectable="true" android:minLines="2"
+                android:textDirection="firstStrong"/>
+        </LinearLayout>
+        <Switch android:id="@+id/automatic" style="@style/Body" android:layout_marginTop="6dp"
+            android:checked="true" android:textColor="@color/ink" android:textSize="16sp"
+            android:minHeight="52dp" android:text="@string/automatic"/>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/phrases" style="@style/Action" android:drawableStart="@drawable/book" android:text="@string/phrases"/>
+            <Space android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+            <Button android:id="@+id/sample" style="@style/Action" android:text="@string/sample"/>
+        </LinearLayout>
+        <TextView style="@style/Body" android:textSize="13sp" android:layout_marginTop="8dp" android:text="@string/notice"/>
+    </LinearLayout>
+</ScrollView>
