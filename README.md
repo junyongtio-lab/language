@@ -1,5 +1,7 @@
 # LinguaVoice AI for Android
 
+For live translation on your phone, follow the [Google Cloud Shell deployment and phone guide](backend/PHONE.md).
+
 Private testing build **0.1.0** · Android 8.0 or newer · `com.linguavoice.ai`
 
 **[Download LinguaVoice AI v0.1.0 for Android (APK, 63.5 MiB)](https://github.com/junyongtio-lab/language/raw/main/releases/v0.1.0/LinguaVoice_AI_v0.1.0.apk)**

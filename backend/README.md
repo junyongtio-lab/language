@@ -1,5 +1,7 @@
 # LinguaVoice private tester gateway
 
+For a guided setup in a dedicated Google Cloud project, follow the [Android phone trial](PHONE.md). It automates service setup and includes connection and live language checks. The manual alternative below uses separate secret settings.
+
 The Android client sends text and language codes to an operator-controlled HTTPS origin. Google Application Default Credentials (ADC) stay on the server. The tester bearer token grants access to this gateway only. Anyone who knows it can spend the gateway's quota. Use a separate test project with conservative API quotas and billing alerts, and rotate the token after testing.
 
 ## Run the tests
