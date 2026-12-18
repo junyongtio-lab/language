@@ -16,7 +16,7 @@ On a computer, open [Cloud Shell](https://shell.cloud.google.com/) and authorize
 git clone --depth 1 https://github.com/junyongtio-lab/language.git linguavoice && cd linguavoice && python3 backend/deploy.py
 ```
 
-Already cloned? In that same folder run `python3 backend/deploy.py`. The script asks for the project ID and checks billing before making changes. Check the displayed project and region, then type **DEPLOY**. Allow several minutes. If you prefer another Cloud Run region, add `--region REGION_NAME` to the command and use that region for later checks.
+Already cloned? In that same folder run `git pull --ff-only origin main && python3 backend/deploy.py`. The script asks for the project ID and checks billing before making changes. Check the displayed project and region, then type **DEPLOY**. Allow several minutes, including a two-minute wait after a new builder role grant. If you prefer another Cloud Run region, add `--region REGION_NAME` to the command and use that region for later checks.
 
 The [setup script](deploy.py) uses Singapore (`asia-southeast1`) by default. It enables the APIs, creates dedicated builder and runtime identities, generates a random tester token inside Cloud Shell and pipes it into Secret Manager. It uploads only the four backend runtime files. The builder receives the Cloud Run Builder role. The runtime account gets Service Usage Consumer, Cloud Translation API User and access to the single trial secret. No service account keys are downloaded.
 
@@ -46,6 +46,19 @@ Choose the left and right languages in the table. Allow microphone access. Tap *
 | Cantonese (Malaysia) → Bahasa Malaysia | 聽日朝早九點喺吉隆坡車站等我。 | Esok pagi kita berjumpa di stesen pada pukul sembilan. |
 
 Android handles microphone recognition. If it struggles with a locale, try Cantonese (Hong Kong) or Mandarin (China), or type the sentence to test the gateway separately. The app prefers installed voices. Cloud fallback locales are cmn-CN, yue-HK, en-US and ms-MY. Regional accents and language support vary by device and provider. A successful speech API check does not guarantee a specific Malaysian accent.
+
+## If deployment fails while reading the source ZIP
+
+If Cloud Shell shows **PERMISSION_DENIED** with **could not resolve source** and a `run-sources-` bucket, the builder could not read the uploaded archive. In the original clone, run this read-only check with the same project ID and deployment region.
+
+```sh
+cd ~/linguavoice && git pull --ff-only origin main && python3 backend/deploy.py --diagnose
+```
+
+- If Cloud Run reports **Ready = True**, run `python3 backend/deploy.py --check` to test the existing service.
+- If the service is missing and both permission checks say **present**, allow several minutes after the first grant for Google Cloud to apply it. Retry once with `python3 backend/deploy.py`. The setup reuses the trial accounts and tester secret.
+- If the builder grant is **missing**, the same setup command restores it with your approval. For a **conditional** grant, review the condition with your project administrator first.
+- If the role lacks `storage.objects.get` or the same denial persists, stop retrying. The check reports declared grants only. Use [IAM Policy Troubleshooter](https://console.cloud.google.com/iam-admin/troubleshooter) to check the `linguavoice-build` service account for `storage.objects.get` on the exact source object in the error. Check for deny policies and access restrictions before changing permissions. Avoid granting project-wide Owner, Editor or Storage Admin.
 
 ## If a check fails
 

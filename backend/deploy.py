@@ -20,6 +20,8 @@ ROOT = Path(__file__).resolve().parent
 SERVICE = "linguavoice-gateway"
 SECRET = "linguavoice-phone-token"
 LABEL = "linguavoice-phone"
+BUILDER = "linguavoice-build"
+BUILDER_ROLE = "run.builder"
 FILES = ("Dockerfile", "requirements.txt", "server.py", "languages.json")
 APIS = (
     "run.googleapis.com", "cloudbuild.googleapis.com", "artifactregistry.googleapis.com",
@@ -81,6 +83,42 @@ class Trial:
                 if delay == 30:
                     raise
 
+    def builder_grant(self):
+        member = f"serviceAccount:{BUILDER}@{self.project}.iam.gserviceaccount.com"
+        policy = json.loads(self.gcloud("projects", "get-iam-policy", self.project,
+                                       "--format=json(bindings)"))
+        status = "missing"
+        for binding in policy.get("bindings", []):
+            if binding.get("role") == "roles/" + BUILDER_ROLE and member in binding.get("members", []):
+                if not binding.get("condition"):
+                    return "present"
+                status = "conditional"
+        return status
+
+    def diagnose(self):
+        """Check the declared build permissions without reading secrets or changing IAM."""
+        grant = self.builder_grant()
+        # A predefined role is global. gcloud rejects --project for this command.
+        result = subprocess.run(["gcloud", "iam", "roles", "describe", "roles/" + BUILDER_ROLE,
+                                 "--format=json(includedPermissions)", "--quiet"],
+                                text=True, check=True, stdout=subprocess.PIPE)
+        readable = "storage.objects.get" in json.loads(result.stdout).get("includedPermissions", [])
+        print("Direct Cloud Run Builder grant to the trial builder", grant)
+        print("storage.objects.get in Cloud Run Builder", "present" if readable else "missing")
+        if grant == "conditional":
+            print("Ask the project administrator to check the condition on the builder role.")
+        elif grant == "missing":
+            print("Run the normal setup to grant the builder role to the trial account.")
+        elif readable:
+            print("The role includes source reads. IAM changes can take several minutes to apply.")
+            print("If the source is still denied, check effective access with IAM Policy Troubleshooter.")
+        else:
+            print("Check the source bucket policy with your project administrator before retrying.")
+        service = self.service()
+        ready = next((c.get("status") for c in (service or {}).get("status", {}).get("conditions", [])
+                      if c.get("type") == "Ready"), "unknown")
+        print("Cloud Run service", "not found" if not service else f"Ready = {ready}")
+
     def service(self):
         names = self.gcloud("run", "services", "list", "--region=" + self.region,
                             "--format=value(metadata.name)").splitlines()
@@ -107,15 +145,28 @@ class Trial:
             self.require_label(existing, SECRET)
         accounts = json.loads(self.gcloud("iam", "service-accounts", "list", "--format=json"))
         by_email = {item["email"]: item for item in accounts}
-        build = self.account("linguavoice-build", "builder", by_email)
+        build = self.account(BUILDER, "builder", by_email)
         runtime = self.account("linguavoice-runtime", "runtime", by_email)
-        self.bind(build, "run.builder")
+        grant = self.builder_grant()
+        if grant == "conditional":
+            raise TrialError("Builder access is conditional. Check the condition with your administrator.")
+        new_grant = grant == "missing"
+        if new_grant:
+            self.bind(build, BUILDER_ROLE)
+        else:
+            print("The trial builder already has the Cloud Run Builder role.")
         self.bind(runtime, "serviceusage.serviceUsageConsumer")
         self.bind(runtime, "cloudtranslate.user")
         if not existing:
             self.gcloud("secrets", "create", SECRET, "--replication-policy=automatic",
                         "--labels=app=" + LABEL, "--data-file=-", payload=secrets.token_urlsafe(32))
         self.bind(runtime, "secretmanager.secretAccessor", secret=True)
+        if new_grant:
+            # A successful policy write can precede enforcement in Cloud Storage.
+            print("Waiting two minutes for the new builder grant to reach Cloud Storage…")
+            time.sleep(120)
+            if self.builder_grant() != "present":
+                raise TrialError("Builder grant is still missing. Run with --diagnose before retrying.")
         # Keep the APK, developer credentials, tests and local config out of the uploaded source.
         print("Building the backend and deploying to Cloud Run. This can take several minutes.")
         with tempfile.TemporaryDirectory() as staging:
@@ -159,12 +210,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--project", help="ID of a dedicated billing-enabled test project")
     parser.add_argument("--region", default="asia-southeast1", help="Cloud Run region (default Singapore)")
-    parser.add_argument("--check", action="store_true", help="Check an existing trial without redeploying")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="Check an existing trial without redeploying")
+    mode.add_argument("--diagnose", action="store_true", help="Inspect builder IAM and Cloud Run status only")
     args = parser.parse_args()
     if not shutil.which("gcloud"):
         raise TrialError("Run this in Google Cloud Shell at https://shell.cloud.google.com/")
     project = args.project or input("Paste the Google Cloud project ID for this trial: ").strip()
     trial = Trial(project, args.region)
+    if args.diagnose:
+        print(f"Inspecting {project} in {args.region}. No changes will be made.")
+        trial.diagnose()
+        return
     trial.billing()
     if not args.check:
         print(f"\nProject {project}  |  Region {args.region}  |  Cloud Run service {SERVICE}")
