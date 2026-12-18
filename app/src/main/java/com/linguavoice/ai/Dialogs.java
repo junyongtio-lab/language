@@ -20,8 +20,23 @@ import java.util.function.Consumer;
 
 final class Dialogs {
     private final Activity owner;
+    private AlertDialog current;
 
     Dialogs(Activity owner) { this.owner = owner; }
+
+    void show(AlertDialog dialog) {
+        dismiss();
+        current = dialog;
+        dialog.setOnDismissListener(d -> {
+            if (current == dialog) current = null;
+        });
+        dialog.show();
+    }
+
+    void dismiss() {
+        if (current != null) current.dismiss();
+        current = null;
+    }
 
     private LinearLayout form() {
         LinearLayout body = new LinearLayout(owner);
@@ -76,7 +91,7 @@ final class Dialogs {
         });
         dialog.getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_HIDDEN
                 | WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
-        dialog.show();
+        show(dialog);
     }
 
     void settings(Gateway current, Consumer<Gateway> change) {
@@ -104,7 +119,7 @@ final class Dialogs {
                 .setNeutralButton("On device", (d, w) -> change.accept(null))
                 .setPositiveButton("Connect", null).create();
         dialog.getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);
-        dialog.show();
+        show(dialog);
         dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(v -> {
             try {
                 Gateway gateway = new Gateway(url.getText().toString().trim(), token.getText().toString());

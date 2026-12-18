@@ -1,5 +1,11 @@
 <resources>
     <string name="app_name">LinguaVoice AI</string>
+    <string name="trial_ready">Trial starts with your first turn</string>
+    <string name="trial_active">Trial time remaining</string>
+    <string name="trial_ended">Trial ended</string>
+    <string name="trial_expired">The 8-minute trial for this installation has ended. Translation and playback are now locked.</string>
+    <string name="trial_error">Trial unavailable</string>
+    <string name="trial_storage_error">Could not save your trial time. Check device storage and reopen the app.</string>
     <string name="settings">Connection settings</string>
     <string name="swap">Swap languages</string>
     <string name="speak">Speak</string>

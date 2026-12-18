@@ -1,6 +1,6 @@
 # Test LinguaVoice on your Android phone
 
-Use this walkthrough with the [0.1.0 app](https://github.com/junyongtio-lab/language/raw/main/releases/v0.1.0/LinguaVoice_AI_v0.1.0.apk). The existing APK works with this server. Keep all Google credentials on Google Cloud.
+Use this walkthrough with the [0.1.1 app](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.1.1.apk). The eight-minute trial starts on the first microphone session or submitted translation. Configure the connection first. Existing deployments need no changes. Keep all Google credentials on Google Cloud.
 
 ## 1. Check the project
 

@@ -3,11 +3,13 @@ package com.linguavoice.ai;
 import android.Manifest;
 import android.app.Activity;
 import android.app.AlertDialog;
+import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.SystemClock;
 import android.text.SpannableString;
 import android.text.Spanned;
 import android.text.style.ForegroundColorSpan;
@@ -39,6 +41,10 @@ public class MainActivity extends Activity {
     private final List<Language> languages = new ArrayList<>();
     private final LocalModels models = new LocalModels();
     private final Handler handler = new Handler(Looper.getMainLooper());
+    private final Runnable trialTick = this::updateTrial;
+    private TrialTimer trial;
+    private TextView trialLabel, trialTime;
+    private boolean foreground, expired, recordOnResume;
     private final ExecutorService network = Executors.newFixedThreadPool(2);
     private final Runnable deadline = () -> cancel("Translation timed out. Check your network and retry.");
     private Future<?> request;
@@ -87,6 +93,12 @@ public class MainActivity extends Activity {
             });
         }
         dialogs = new Dialogs(this);
+        SharedPreferences allowance = getSharedPreferences("installation_trial", MODE_PRIVATE);
+        trial = new TrialTimer(allowance.getLong("remaining_ms", TrialTimer.LIMIT_MS),
+                SystemClock::elapsedRealtime,
+                balance -> allowance.edit().putLong("remaining_ms", balance).commit());
+        trialLabel = findViewById(R.id.trial_label);
+        trialTime = findViewById(R.id.trial_time);
         microphone = new Microphone(this);
         voice = new VoicePlayer(this);
         status = findViewById(R.id.status);
@@ -118,8 +130,10 @@ public class MainActivity extends Activity {
         findViewById(R.id.to).setOnClickListener(v -> dialogs.choose("Reply in", languages,
                 selected -> selectPair(left, selected)));
         findViewById(R.id.settings).setOnClickListener(v -> {
+            if (expired) return;
             cancel(lastMessage);
             dialogs.settings(gateway, selected -> {
+                if (expired) return;
                 gateway = selected;
                 render();
                 status.setText(gateway == null ? "On-device translation selected." :
@@ -134,6 +148,44 @@ public class MainActivity extends Activity {
             }
         });
         selectPair(left, right);
+    }
+
+    private void updateTrial() {
+        handler.removeCallbacks(trialTick);
+        if (!foreground || expired) return;
+        long left = trial.remainingMs();
+        trialTime.setText(TrialTimer.display(left));
+        if (left == 0) {
+            expired = true;
+            recordOnResume = false;
+            dialogs.dismiss();
+            hideKeyboard();
+            gateway = null;
+            trialLabel.setText(trial.storageError() ? R.string.trial_error : R.string.trial_ended);
+            cancel(getString(trial.storageError() ? R.string.trial_storage_error : R.string.trial_expired));
+            findViewById(R.id.screen).scrollTo(0, 0);
+        } else if (trial.running()) {
+            trialLabel.setText(R.string.trial_active);
+            // Align the next repaint to the remaining fraction of a second.
+            handler.postDelayed(trialTick, (left - 1) % 1000 + 1);
+        }
+    }
+
+    /** Recheck the monotonic clock on actions and callbacks even if the UI tick is delayed. */
+    private boolean mayContinue() {
+        if (!foreground || expired) return false;
+        if (trial.remainingMs() > 0) return true;
+        updateTrial();
+        return false;
+    }
+
+    private boolean beginTurn() {
+        if (!mayContinue()) return false;
+        if (!trial.running()) {
+            trial.start();
+            updateTrial();
+        }
+        return !expired;
     }
 
     private Language source() { return reverse ? right : left; }
@@ -166,6 +218,20 @@ public class MainActivity extends Activity {
     }
 
     private void render() {
+        if (expired) {
+            for (int id : new int[]{R.id.from, R.id.to, R.id.settings, R.id.swap, R.id.input,
+                    R.id.translate, R.id.phrases, R.id.sample, R.id.speak, R.id.reply,
+                    R.id.play, R.id.automatic, R.id.clear}) {
+                enabled(findViewById(id), false);
+            }
+            findViewById(R.id.cancel).setVisibility(View.GONE);
+            ((TextView)findViewById(R.id.mode)).setText(trial.storageError()
+                    ? R.string.trial_error : R.string.trial_ended);
+            micButton(speak, false, R.string.speak);
+            micButton(reply, true, R.string.reply);
+            play.setText(R.string.play);
+            return;
+        }
         boolean idle = !listening && !translating;
         for (int id : new int[]{R.id.from, R.id.to, R.id.settings, R.id.swap, R.id.input,
                 R.id.translate, R.id.phrases, R.id.sample}) {
@@ -189,7 +255,7 @@ public class MainActivity extends Activity {
 
     private void micButton(Button button, boolean isReply, int title) {
         boolean active = listening && reverse == isReply;
-        enabled(button, active || (!listening && !translating));
+        enabled(button, !expired && (active || (!listening && !translating)));
         button.setText(active ? R.string.stop : title);
         button.setContentDescription(button.getText() + " · " + (isReply ? right.label : left.label));
         button.setCompoundDrawablesRelativeWithIntrinsicBounds(active ? R.drawable.stop : R.drawable.mic, 0, 0, 0);
@@ -208,6 +274,7 @@ public class MainActivity extends Activity {
     }
 
     private void record(boolean backwards) {
+        if (!mayContinue()) return;
         if (listening) { microphone.finish(); return; }
         if (translating) return;
         hideKeyboard();
@@ -221,6 +288,7 @@ public class MainActivity extends Activity {
             requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, MIC);
             return;
         }
+        if (!beginTurn()) return;
         reverse = backwards;
         result.setText("");
         input.setText("");
@@ -236,7 +304,7 @@ public class MainActivity extends Activity {
                 if (ticket == generation && listening) cancel(reason);
             }
             @Override public void heard(String sentence) {
-                if (ticket != generation || !listening) return;
+                if (ticket != generation || !listening || !mayContinue()) return;
                 listening = false;
                 render();
                 if (sentence.length() > 2000) {
@@ -261,13 +329,16 @@ public class MainActivity extends Activity {
 
     @Override public void onRequestPermissionsResult(int code, String[] permissions, int[] grants) {
         super.onRequestPermissionsResult(code, permissions, grants);
-        if (code == MIC) {
-            if (grants.length > 0 && grants[0] == PackageManager.PERMISSION_GRANTED) record(pendingReply);
-            else typeInstead(pendingReply, "Microphone permission denied.");
+        if (code == MIC && !expired) {
+            if (grants.length > 0 && grants[0] == PackageManager.PERMISSION_GRANTED) {
+                if (foreground) record(pendingReply);
+                else recordOnResume = true;
+            } else typeInstead(pendingReply, "Microphone permission denied.");
         }
     }
 
     private void sample() {
+        if (!mayContinue()) return;
         String sentence = demo.optString(source().code, "");
         if (sentence.isEmpty() || !demo.has(target().code)) {
             status.setText(R.string.sample_missing);
@@ -278,22 +349,25 @@ public class MainActivity extends Activity {
     }
 
     private void showPhrases() {
+        if (!mayContinue()) return;
         List<String> available = phrases.examples(source().code, target().code);
         if (available.isEmpty()) {
             status.setText(R.string.phrases_missing);
             return;
         }
-        new AlertDialog.Builder(this).setTitle(source().name() + " → " + target().name())
+        dialogs.show(new AlertDialog.Builder(this).setTitle(source().name() + " → " + target().name())
                 .setItems(available.toArray(new String[0]), (dialog, which) -> {
+                    if (!mayContinue()) return;
                     input.setText(available.get(which));
                     translate();
-                }).setNegativeButton("Cancel", null).show();
+                }).setNegativeButton("Cancel", null).create());
     }
 
     private void translate() {
-        if (listening || translating) return;
+        if (listening || translating || !mayContinue()) return;
         String text = input.getText().toString().trim();
         if (text.isEmpty()) { status.setText(R.string.text_missing); return; }
+        if (!beginTurn()) return;
         hideKeyboard();
         cancel("");
         result.setText("");
@@ -336,6 +410,7 @@ public class MainActivity extends Activity {
     }
 
     private void showResult(String text, String message) {
+        if (!mayContinue()) return;
         handler.removeCallbacks(deadline);
         translating = false;
         lastMessage = message;
@@ -346,15 +421,17 @@ public class MainActivity extends Activity {
     }
 
     private void playTranslation() {
-        if (result.length() == 0 || listening || translating) return;
+        if (result.length() == 0 || listening || translating || !beginTurn()) return;
         playing = true;
         render();
         Language language = target();
         String text = result.getText().toString();
         int ticket = generation;
         status.setText(getString(R.string.speaking, language.name()));
-        voice.speak(text, language.locale, () -> playbackFinished(lastMessage), () -> {
-            if (ticket != generation) return;
+        voice.speak(text, language.locale, () -> {
+            if (ticket == generation && mayContinue()) playbackFinished(lastMessage);
+        }, () -> {
+            if (ticket != generation || !mayContinue()) return;
             Gateway server = gateway;
             if (server == null || language.cloudVoice.isEmpty()) {
                 playbackFinished(lastMessage + " · Install a compatible " + language.name() + " voice for audio.");
@@ -375,6 +452,7 @@ public class MainActivity extends Activity {
     }
 
     private <T> void cloud(Callable<T> operation, Consumer<T> success, Consumer<String> failure) {
+        if (!mayContinue()) return;
         int ticket = generation;
         handler.postDelayed(deadline, 48_000);
         request = network.submit(() -> {
@@ -388,7 +466,7 @@ public class MainActivity extends Activity {
             }
             Runnable deliver = outcome;
             handler.post(() -> {
-                if (ticket != generation) return;
+                if (ticket != generation || !mayContinue()) return;
                 handler.removeCallbacks(deadline);
                 request = null;
                 deliver.run();
@@ -409,14 +487,30 @@ public class MainActivity extends Activity {
         render();
     }
 
-    @Override protected void onStop() {
+    @Override protected void onResume() {
+        super.onResume();
+        if (trial == null) return;
+        foreground = true;
+        trial.resume();
+        updateTrial();
+        if (recordOnResume) {
+            recordOnResume = false;
+            record(pendingReply);
+        }
+    }
+
+    @Override protected void onPause() {
+        foreground = false;
+        handler.removeCallbacks(trialTick);
+        if (trial != null) trial.pause();
         if (voice != null && (listening || translating || playing)) cancel("Stopped");
-        super.onStop();
+        super.onPause();
     }
 
     @Override protected void onDestroy() {
         generation++;
         handler.removeCallbacksAndMessages(null);
+        if (dialogs != null) dialogs.dismiss();
         if (voice != null) voice.close();
         if (microphone != null) microphone.cancel();
         models.cancel();

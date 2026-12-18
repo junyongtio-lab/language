@@ -17,6 +17,21 @@
                 android:contentDescription="@string/settings" android:background="@drawable/panel"
                 android:src="@drawable/settings" android:foreground="?android:attr/selectableItemBackground"/>
         </LinearLayout>
+        <LinearLayout style="@style/Row" android:layout_marginBottom="10dp"
+            android:background="@drawable/trial_band" android:minHeight="38dp"
+            android:paddingHorizontal="12dp" android:paddingVertical="6dp">
+            <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                android:layout_marginEnd="8dp" android:src="@drawable/trial_clock"
+                android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/trial_label" style="@style/Body"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:gravity="center_vertical" android:textColor="#214AA8" android:textSize="13sp"
+                android:fontFamily="sans-serif-medium" android:text="@string/trial_ready"/>
+            <TextView android:id="@+id/trial_time" style="@style/Body"
+                android:layout_width="wrap_content" android:layout_marginStart="8dp"
+                android:fontFamily="monospace" android:textStyle="bold"
+                android:textColor="@color/ink" android:textSize="16sp"/>
+        </LinearLayout>
         <LinearLayout style="@style/Row" android:layout_marginBottom="10dp">
             <Button android:id="@+id/from" style="@style/Selector"/>
             <ImageButton android:id="@+id/swap" android:layout_width="48dp" android:layout_height="48dp"

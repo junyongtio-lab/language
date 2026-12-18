@@ -2,15 +2,21 @@
 
 For live translation on your phone, follow the [Google Cloud Shell deployment and phone guide](backend/PHONE.md).
 
-Private testing build **0.1.0** · Android 8.0 or newer · `com.linguavoice.ai`
+**[Download LinguaVoice AI v0.1.1 for Android (APK, 63.5 MiB)](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.1.1.apk)**
 
-**[Download LinguaVoice AI v0.1.0 for Android (APK, 63.5 MiB)](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.1.0.apk)**
+Eight-minute trial for private testing · Android 8.0 or newer · `com.linguavoice.ai`
 
-If tapping the link in a chat app does nothing, open this page in Chrome on your Android phone. You can also [download the APK in a ZIP](https://github.com/junyongtio-lab/language/raw/main/releases/v0.1.0/LinguaVoice_AI_v0.1.0_APK.zip). In **Files → Downloads**, extract the ZIP and tap `LinguaVoice_AI_v0.1.0.apk`. Both downloads contain the same debug build.
+Open the APK in **Files → Downloads**. If the download does not start, open this page in Chrome or [download the ZIP](https://github.com/junyongtio-lab/language/raw/main/releases/v0.1.1/LinguaVoice_AI_v0.1.1_APK.zip), extract it and tap `LinguaVoice_AI_v0.1.1.apk`. This debug APK can update the v0.1.0 APK from this repository.
 
-[Download folder](download/) · [Unsigned Play bundle](releases/v0.1.0/LinguaVoice_AI_v0.1.0.aab) · [Source archive](releases/v0.1.0/LinguaVoice_AI_v0.1.0_Source.zip) · [Test report](releases/v0.1.0/LinguaVoice_AI_v0.1.0_Test_Report.pdf) · [SHA-256 checksums](releases/v0.1.0/SHA256SUMS)
+[Download folder](download/) · [Trial verification](releases/v0.1.1/README.md) · [Source archive](releases/v0.1.1/LinguaVoice_AI_v0.1.1_Source.zip) · [SHA-256 checksums](releases/v0.1.1/SHA256SUMS) · [Previous release](releases/v0.1.0/)
 
-The GitHub repository includes the Android project, a Python translation gateway, automated tests, and build outputs. When using the standalone source archive, see [TEST_REPORT.md](TEST_REPORT.md) and build the binaries locally. The archive excludes the release downloads.
+## Eight-minute trial
+
+Each installation has one shared allowance for voice, typed, sample and phrasebook translations, on device or through the gateway. First-time setup is free. Starting the microphone or submitting a nonempty translation starts the clock. From then on the timer counts foreground time, including time between turns, in dialogs and waiting for models. Switching away pauses it. The remaining time is saved across restarts and updates. Changing the date or time does not refill it.
+
+At zero, the app cancels active work, closes dialogs and locks translation and playback. A request already received by a provider may still be billed. The app reserves up to five seconds of use at a time and returns unused time when paused normally. An abrupt process kill may consume the remainder of that reservation.
+
+The balance lives in private app storage. Uninstalling or clearing data starts a new trial. Older clients, direct calls with a valid token and modified builds can bypass this local limit. Before sharing paid gateway access, enforce per-user authorization and quotas on the server. Keep your private tester token to yourself.
 
 ## Try a conversation
 
@@ -51,7 +57,7 @@ adb devices
 ./gradlew :app:connectedDebugAndroidTest
 ```
 
-The conversation tests simulate speech input and verify which translated sentence goes to which locale. The playback tests also exercise Android media decoding and an installed English voice. Run the [device checklist](TEST_REPORT.md) separately on real phones. GitHub Actions builds both packages, compiles the instrumentation tests and runs the host-side tests.
+The conversation tests simulate speech input and verify which translated sentence goes to which locale. The playback tests also exercise Android media decoding and an installed English voice. See [v0.1.1 verification](releases/v0.1.1/README.md). Run the [device checklist](TEST_REPORT.md) separately on real phones. GitHub Actions builds both packages, compiles the instrumentation tests and runs the host-side tests.
 
 ## Connect a private server
 
