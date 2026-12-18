@@ -4,11 +4,11 @@ For live translation on your phone, follow the [Google Cloud Shell deployment an
 
 Private testing build **0.1.0** · Android 8.0 or newer · `com.linguavoice.ai`
 
-**[Download LinguaVoice AI v0.1.0 for Android (APK, 63.5 MiB)](https://github.com/junyongtio-lab/language/raw/main/releases/v0.1.0/LinguaVoice_AI_v0.1.0.apk)**
+**[Download LinguaVoice AI v0.1.0 for Android (APK, 63.5 MiB)](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.1.0.apk)**
 
 If tapping the link in a chat app does nothing, open this page in Chrome on your Android phone. You can also [download the APK in a ZIP](https://github.com/junyongtio-lab/language/raw/main/releases/v0.1.0/LinguaVoice_AI_v0.1.0_APK.zip). In **Files → Downloads**, extract the ZIP and tap `LinguaVoice_AI_v0.1.0.apk`. Both downloads contain the same debug build.
 
-[Unsigned Play bundle](releases/v0.1.0/LinguaVoice_AI_v0.1.0.aab) · [Source archive](releases/v0.1.0/LinguaVoice_AI_v0.1.0_Source.zip) · [Test report](releases/v0.1.0/LinguaVoice_AI_v0.1.0_Test_Report.pdf) · [SHA-256 checksums](releases/v0.1.0/SHA256SUMS)
+[Download folder](download/) · [Unsigned Play bundle](releases/v0.1.0/LinguaVoice_AI_v0.1.0.aab) · [Source archive](releases/v0.1.0/LinguaVoice_AI_v0.1.0_Source.zip) · [Test report](releases/v0.1.0/LinguaVoice_AI_v0.1.0_Test_Report.pdf) · [SHA-256 checksums](releases/v0.1.0/SHA256SUMS)
 
 The GitHub repository includes the Android project, a Python translation gateway, automated tests, and build outputs. When using the standalone source archive, see [TEST_REPORT.md](TEST_REPORT.md) and build the binaries locally. The archive excludes the release downloads.
 
