@@ -1,0 +1,34 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingTop="12dp">
+        <TextView android:id="@+id/pack_pair" style="@style/Body"
+            android:textSize="19sp" android:textColor="@color/ink" android:textStyle="bold"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:background="@drawable/trial_band"
+            android:orientation="vertical" android:padding="16dp">
+            <TextView android:id="@+id/pack_status" style="@style/Body"
+                android:text="@string/pack_checking" android:accessibilityLiveRegion="polite"
+                android:textColor="@color/ink" android:textSize="16sp" android:textStyle="bold"/>
+            <ProgressBar android:id="@+id/pack_progress" style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:indeterminate="true"/>
+            <TextView android:id="@+id/pack_detail" style="@style/Body" android:textSize="15sp"
+                android:layout_marginTop="6dp" android:textColor="@color/ink"/>
+            <Button android:id="@+id/pack_action" style="@style/Action"
+                android:layout_width="match_parent" android:layout_marginTop="14dp"
+                android:background="@drawable/primary" android:textColor="#FFFFFF"
+                android:textSize="16sp" android:visibility="gone"/>
+        </LinearLayout>
+        <TextView style="@style/Body" android:text="@string/pack_phrases"
+            android:textStyle="bold" android:textSize="16sp" android:layout_marginTop="18dp"
+            android:textColor="@color/teal"/>
+        <TextView style="@style/Body" android:text="@string/pack_phrases_summary"
+            android:textSize="15sp" android:layout_marginTop="4dp" android:textColor="@color/ink"/>
+        <TextView style="@style/Body" android:text="@string/pack_speech"
+            android:textStyle="bold" android:textSize="16sp" android:layout_marginTop="16dp"
+            android:textColor="@color/teal"/>
+        <TextView style="@style/Body" android:text="@string/pack_speech_summary"
+            android:textSize="15sp" android:layout_marginTop="4dp" android:textColor="@color/ink"/>
+    </LinearLayout>
+</ScrollView>

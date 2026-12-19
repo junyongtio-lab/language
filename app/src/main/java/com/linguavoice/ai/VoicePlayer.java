@@ -4,12 +4,15 @@ import android.content.Context;
 import android.media.AudioAttributes;
 import android.media.MediaDataSource;
 import android.media.MediaPlayer;
+import android.media.PlaybackParams;
 import android.os.Handler;
 import android.os.Looper;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.speech.tts.Voice;
 
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.Locale;
 import java.util.Set;
 
@@ -23,6 +26,8 @@ final class VoicePlayer implements SpeechOutput {
     private final Handler main = new Handler(Looper.getMainLooper());
     private TextToSpeech tts;
     private boolean initializing = true, ready, closed;
+    private boolean offline, slow;
+    private static final float SLOW_RATE = 0.8f;
     private Runnable pending;
     private MediaPlayer media;
     private long sequence;
@@ -38,6 +43,15 @@ final class VoicePlayer implements SpeechOutput {
         } catch (RuntimeException noEngine) {
             initializing = false;
         }
+    }
+
+    @Override public void setOffline(boolean offline) {
+        if (this.offline != offline) stop();
+        this.offline = offline;
+    }
+
+    @Override public void setSlow(boolean slow) {
+        this.slow = slow;
     }
 
     private void initialized(int status) {
@@ -89,7 +103,8 @@ final class VoicePlayer implements SpeechOutput {
         try {
             if (ready && !text.isEmpty() && text.length() <= TextToSpeech.getMaxSpeechInputLength()
                     && selectVoice(Locale.forLanguageTag(localeTag))) {
-                speechTimeoutMs = 20_000L + 500L * text.length();
+                tts.setSpeechRate(slow ? SLOW_RATE : 1f);
+                speechTimeoutMs = 20_000L + (slow ? 625L : 500L) * text.length();
                 armTimeout(id, 15_000L);
                 if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, id) == TextToSpeech.SUCCESS) {
                     return;
@@ -106,30 +121,31 @@ final class VoicePlayer implements SpeechOutput {
                 || !voice.getFeatures().contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED));
     }
 
+    private int score(Locale target, Voice voice) {
+        return installed(voice)
+                ? VoiceLocale.score(target, voice.getLocale(), voice.isNetworkConnectionRequired(), offline)
+                : -1;
+    }
+
     private boolean selectVoice(Locale target) {
-        Voice best = null;
-        int bestRank = -1;
         Set<Voice> voices = tts.getVoices();
         if (voices != null) {
+            ArrayList<Voice> candidates = new ArrayList<>();
             for (Voice voice : voices) {
-                if (!installed(voice)) continue;
-                int rank = VoiceLocale.rank(target, voice.getLocale());
-                if (rank < 0) continue;
-                // Within the same region prefer a voice that works without a network.
-                int score = rank * 2 + (voice.isNetworkConnectionRequired() ? 0 : 1);
-                if (best == null || score > bestRank ||
-                        (score == bestRank && voice.getQuality() > best.getQuality())) {
-                    best = voice;
-                    bestRank = score;
+                if (score(target, voice) >= 0) candidates.add(voice);
+            }
+            candidates.sort(Comparator.<Voice>comparingInt(v -> score(target, v))
+                    .thenComparingInt(Voice::getQuality).reversed());
+            for (Voice voice : candidates) {
+                // Some engines report success but substitute a different dialect or network voice.
+                if (tts.setVoice(voice) == TextToSpeech.SUCCESS && score(target, tts.getVoice()) >= 0) {
+                    return true;
                 }
             }
         }
-        if (best == null || tts.setVoice(best) != TextToSpeech.SUCCESS) {
-            if (tts.setLanguage(target) < TextToSpeech.LANG_AVAILABLE) return false;
-        }
-        // A successful setLanguage may still resolve to an unrelated default dialect.
-        Voice actual = tts.getVoice();
-        return installed(actual) && VoiceLocale.rank(target, actual.getLocale()) >= 0;
+        // Do not let setLanguage pick an unverified online engine in offline mode.
+        return !offline && tts.setLanguage(target) >= TextToSpeech.LANG_AVAILABLE
+                && score(target, tts.getVoice()) >= 0;
     }
 
     @Override public void playMp3(byte[] audio, Runnable onDone, Runnable onUnavailable) {
@@ -150,7 +166,15 @@ final class VoicePlayer implements SpeechOutput {
             media.setOnPreparedListener(player -> {
                 if (!id.equals(currentId)) return;
                 try {
-                    armTimeout(id, 15_000L + Math.max(60_000, player.getDuration()));
+                    if (slow) {
+                        try {
+                            player.setPlaybackParams(new PlaybackParams().setSpeed(SLOW_RATE).setPitch(1f));
+                        } catch (IllegalArgumentException | IllegalStateException unsupported) {
+                            // Some device decoders support normal speed only.
+                        }
+                    }
+                    long duration = (long)(player.getDuration() / (slow ? SLOW_RATE : 1f));
+                    armTimeout(id, 15_000L + Math.max(60_000L, duration));
                     player.start();
                 } catch (RuntimeException playbackError) {
                     finish(id, false);

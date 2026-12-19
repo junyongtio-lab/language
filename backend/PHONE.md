@@ -1,6 +1,6 @@
 # Test LinguaVoice on your Android phone
 
-Use this walkthrough with the [0.1.1 app](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.1.1.apk). The eight-minute trial starts on the first microphone session or submitted translation. Configure the connection first. Existing deployments need no changes. Keep all Google credentials on Google Cloud.
+Use this walkthrough with the [0.2.0 app](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.2.0.apk). The eight-minute trial starts on the first microphone session or submitted translation. Configure the connection first. Existing deployments need no changes. Keep all Google credentials on Google Cloud.
 
 ## 1. Check the project
 
@@ -28,7 +28,7 @@ The script tests the health endpoint, rejection of missing authorization and an 
 
 - Answer **y** to the optional live prompt to make four short translation requests and four speech requests. These can incur charges. Success means the API returned changed text and plausible MP3 data. Check meaning and pronunciation on the phone.
 - Open the Secret Manager link on the phone in the same Google account. Under **linguavoice-phone-token**, find **version 1**, use the actions menu and choose **View secret value**. Copy the token privately. Do not send it in chat or paste it into source code.
-- Open LinguaVoice, tap the **sliders icon** at the top right, enter the HTTPS URL ending in `.run.app` and paste the copied value into **Private tester token**. Leave off any path, quotes and the word Bearer. Tap **Connect** and turn on **Speak translations aloud**. The app keeps the connection in memory, so reconnect after the app process closes.
+- Open LinguaVoice, tap the **sliders icon** at the top right, enter the HTTPS URL ending in `.run.app` and paste the copied value into **Private tester token**. Leave off any path, quotes and the word Bearer. Tap **Connect**. Scroll below **Phrasebook** and turn **Offline only** off. Turn on **Speak translations aloud** for automatic audio in manual mode. The app keeps the connection in memory, so reconnect after the app process closes.
 
 To repeat the checks without rebuilding, use the following from the repository directory.
 
@@ -36,9 +36,15 @@ To repeat the checks without rebuilding, use the following from the repository d
 python3 backend/deploy.py --check
 ```
 
+If your Cloud Shell session has closed, open Cloud Run in your project and select **linguavoice-gateway**. Copy the service URL ending in `.run.app`. You can also retrieve the URL in Cloud Shell with the correct project selected.
+
+```sh
+gcloud run services describe linguavoice-gateway --region=asia-southeast1 --format='value(status.url)'
+```
+
 ## 4. Try two conversations
 
-Choose the left and right languages in the table. Allow microphone access. Tap **Speak** for the left side, wait for playback, then tap **Reply** for the right side. These sentences are outside the built-in phrasebook. An ordinary successful server turn shows **Cloud translation** after speech. **Try sample** uses local text.
+Choose the left and right languages in the table. Allow microphone access. Tap **Speak** for the left side, wait for playback, then tap **Reply** for the right side. These sentences are outside the built-in phrasebook. An ordinary successful server turn shows **Cloud translation** after speech. **Try sample** uses local text. For automatic turns, tap **Start hands-free**, speak in the left language and wait for each listening prompt. Tap **Stop hands-free** when finished. Every cloud turn may incur charges.
 
 | Left → right | Speak | Reply |
 | --- | --- | --- |

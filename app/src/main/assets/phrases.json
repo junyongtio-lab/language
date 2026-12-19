@@ -478,5 +478,581 @@
     "en": "Goodbye!",
     "yue": "再見！",
     "ms": "Selamat tinggal!"
+  },
+  {
+    "zh-CN": "你吃了吗？",
+    "en": "Have you eaten?",
+    "yue": "食咗飯未？",
+    "ms": "Dah makan?"
+  },
+  {
+    "zh-CN": "我吃了。",
+    "en": "I've eaten.",
+    "yue": "我食咗喇。",
+    "ms": "Saya dah makan."
+  },
+  {
+    "zh-CN": "还没吃。",
+    "en": "I haven't eaten yet.",
+    "yue": "我仲未食。",
+    "ms": "Saya belum makan lagi."
+  },
+  {
+    "zh-CN": "我们去吃饭吧！",
+    "en": "Let's eat!",
+    "yue": "我哋去食飯啦！",
+    "ms": "Jom makan!"
+  },
+  {
+    "zh-CN": "想吃什么？",
+    "en": "What would you like to eat?",
+    "yue": "想食咩呀？",
+    "ms": "Nak makan apa?"
+  },
+  {
+    "zh-CN": "我们去喝茶吧。",
+    "en": "Let's go for tea.",
+    "yue": "我哋去飲茶啦。",
+    "ms": "Jom pergi minum teh."
+  },
+  {
+    "zh-CN": "等一下。",
+    "en": "Hang on a moment.",
+    "yue": "等陣先。",
+    "ms": "Kejap ya."
+  },
+  {
+    "zh-CN": "慢慢来。",
+    "en": "Take your time.",
+    "yue": "慢慢嚟。",
+    "ms": "Tak perlu tergesa-gesa."
+  },
+  {
+    "zh-CN": "不急。",
+    "en": "No hurry.",
+    "yue": "唔使急。",
+    "ms": "Tak payah cepat-cepat."
+  },
+  {
+    "zh-CN": "你在哪里？",
+    "en": "Where are you?",
+    "yue": "你喺邊度？",
+    "ms": "Awak di mana?"
+  },
+  {
+    "zh-CN": "我到了。",
+    "en": "I'm here.",
+    "yue": "我到咗喇。",
+    "ms": "Saya dah sampai."
+  },
+  {
+    "zh-CN": "我快到了。",
+    "en": "I'm almost there.",
+    "yue": "我就快到喇。",
+    "ms": "Saya dah nak sampai."
+  },
+  {
+    "zh-CN": "我在路上。",
+    "en": "I'm on my way.",
+    "yue": "我喺路上。",
+    "ms": "Saya dalam perjalanan."
+  },
+  {
+    "zh-CN": "我会迟一点到。",
+    "en": "I'll be a little late.",
+    "yue": "我會遲少少到。",
+    "ms": "Saya akan sampai lambat sikit."
+  },
+  {
+    "zh-CN": "我们在哪里见？",
+    "en": "Where shall we meet?",
+    "yue": "我哋喺邊度見？",
+    "ms": "Kita jumpa di mana?"
+  },
+  {
+    "zh-CN": "我们几点见？",
+    "en": "What time shall we meet?",
+    "yue": "我哋幾點見？",
+    "ms": "Kita jumpa pukul berapa?"
+  },
+  {
+    "zh-CN": "待会儿见。",
+    "en": "See you later.",
+    "yue": "一陣見。",
+    "ms": "Jumpa nanti."
+  },
+  {
+    "zh-CN": "行不行？",
+    "en": "Is that possible?",
+    "yue": "得唔得呀？",
+    "ms": "Boleh tak?"
+  },
+  {
+    "zh-CN": "不可以。",
+    "en": "That's not possible.",
+    "yue": "唔得呀。",
+    "ms": "Tak boleh."
+  },
+  {
+    "zh-CN": "真的吗？",
+    "en": "Really?",
+    "yue": "真㗎？",
+    "ms": "Betul ke?"
+  },
+  {
+    "zh-CN": "可以在这里坐吗？",
+    "en": "May I sit here?",
+    "yue": "我可唔可以坐呢度？",
+    "ms": "Boleh saya duduk di sini?"
+  },
+  {
+    "zh-CN": "还有座位吗？",
+    "en": "Are there any seats left?",
+    "yue": "仲有冇位？",
+    "ms": "Masih ada tempat duduk?"
+  },
+  {
+    "zh-CN": "这里有人坐吗？",
+    "en": "Is this seat taken?",
+    "yue": "呢度有冇人坐？",
+    "ms": "Ada orang duduk di sini?"
+  },
+  {
+    "zh-CN": "在这里吃还是打包？",
+    "en": "For here or takeaway?",
+    "yue": "喺度食定打包？",
+    "ms": "Makan sini atau bungkus?"
+  },
+  {
+    "zh-CN": "麻烦把这个打包。",
+    "en": "Please pack this to go.",
+    "yue": "唔該幫我打包呢個。",
+    "ms": "Tolong bungkus yang ini."
+  },
+  {
+    "zh-CN": "我要一包椰浆饭。",
+    "en": "One packet of nasi lemak, please.",
+    "yue": "唔該要一包椰漿飯。",
+    "ms": "Nasi lemak satu bungkus."
+  },
+  {
+    "zh-CN": "我要一份印度煎饼。",
+    "en": "One roti canai, please.",
+    "yue": "唔該要一份印度煎餅。",
+    "ms": "Roti canai satu."
+  },
+  {
+    "zh-CN": "我要一碟炒粿条。",
+    "en": "One plate of char kuey teow, please.",
+    "yue": "唔該要一碟炒粿條。",
+    "ms": "Char kuetiau satu pinggan."
+  },
+  {
+    "zh-CN": "我要一碟鸡饭。",
+    "en": "One plate of chicken rice, please.",
+    "yue": "唔該要一碟雞飯。",
+    "ms": "Nasi ayam satu pinggan."
+  },
+  {
+    "zh-CN": "少饭。",
+    "en": "Less rice, please.",
+    "yue": "唔該少飯。",
+    "ms": "Nasi kurang sikit."
+  },
+  {
+    "zh-CN": "加饭。",
+    "en": "Extra rice, please.",
+    "yue": "唔該加飯。",
+    "ms": "Tambah nasi."
+  },
+  {
+    "zh-CN": "不要放辣椒。",
+    "en": "No chilli, please.",
+    "yue": "唔該唔好落辣椒。",
+    "ms": "Jangan letak cili."
+  },
+  {
+    "zh-CN": "参巴酱另外放。",
+    "en": "Sambal on the side, please.",
+    "yue": "唔該啲參巴醬分開上。",
+    "ms": "Tolong asingkan sambal."
+  },
+  {
+    "zh-CN": "不用放葱。",
+    "en": "No spring onions, please.",
+    "yue": "唔該走蔥。",
+    "ms": "Jangan letak daun bawang."
+  },
+  {
+    "zh-CN": "有素食吗？",
+    "en": "Do you have vegetarian food?",
+    "yue": "有冇素食？",
+    "ms": "Ada makanan vegetarian?"
+  },
+  {
+    "zh-CN": "这里有清真认证吗？",
+    "en": "Is this place halal certified?",
+    "yue": "呢度有冇清真認證？",
+    "ms": "Tempat ini ada sijil halal?"
+  },
+  {
+    "zh-CN": "我不吃猪肉。",
+    "en": "I don't eat pork.",
+    "yue": "我唔食豬肉。",
+    "ms": "Saya tak makan daging babi."
+  },
+  {
+    "zh-CN": "这个有花生吗？",
+    "en": "Does this contain peanuts?",
+    "yue": "呢個有冇花生？",
+    "ms": "Ini ada kacang tanah?"
+  },
+  {
+    "zh-CN": "少甜。",
+    "en": "Less sweet, please.",
+    "yue": "唔該少甜。",
+    "ms": "Kurang manis."
+  },
+  {
+    "zh-CN": "不要加糖。",
+    "en": "No added sugar, please.",
+    "yue": "唔該唔好加糖。",
+    "ms": "Jangan tambah gula."
+  },
+  {
+    "zh-CN": "少冰。",
+    "en": "Less ice, please.",
+    "yue": "唔該少冰。",
+    "ms": "Kurang ais."
+  },
+  {
+    "zh-CN": "拉茶，少甜。",
+    "en": "Teh tarik, less sweet, please.",
+    "yue": "拉茶，唔該少甜。",
+    "ms": "Teh tarik kurang manis."
+  },
+  {
+    "zh-CN": "我要一杯冰美禄。",
+    "en": "One iced Milo, please.",
+    "yue": "唔該要一杯凍美祿。",
+    "ms": "Milo ais satu."
+  },
+  {
+    "zh-CN": "我要一杯冰酸柑茶。",
+    "en": "One iced lime tea, please.",
+    "yue": "唔該要一杯凍桔仔茶。",
+    "ms": "Teh O ais limau satu."
+  },
+  {
+    "zh-CN": "我要一杯无糖黑咖啡。",
+    "en": "One black coffee without sugar, please.",
+    "yue": "唔該要一杯齋啡，唔加糖。",
+    "ms": "Kopi O kosong satu."
+  },
+  {
+    "zh-CN": "请给我一杯温水。",
+    "en": "A glass of warm water, please.",
+    "yue": "唔該畀杯暖水我。",
+    "ms": "Air suam satu gelas."
+  },
+  {
+    "zh-CN": "请给我一双筷子。",
+    "en": "Chopsticks, please.",
+    "yue": "唔該畀對筷子我。",
+    "ms": "Tolong beri saya sepasang penyepit."
+  },
+  {
+    "zh-CN": "请给我一把汤匙。",
+    "en": "A spoon, please.",
+    "yue": "唔該畀隻匙羹我。",
+    "ms": "Tolong beri saya sudu."
+  },
+  {
+    "zh-CN": "最近的轻快铁站在哪里？",
+    "en": "Where is the nearest LRT station?",
+    "yue": "最近嘅輕快鐵站喺邊度？",
+    "ms": "Di mana stesen LRT yang terdekat?"
+  },
+  {
+    "zh-CN": "最近的捷运站在哪里？",
+    "en": "Where is the nearest MRT station?",
+    "yue": "最近嘅捷運站喺邊度？",
+    "ms": "Di mana stesen MRT yang terdekat?"
+  },
+  {
+    "zh-CN": "这趟火车有到吉隆坡中央车站吗？",
+    "en": "Does this train go to KL Sentral?",
+    "yue": "呢班火車去唔去吉隆坡中央車站？",
+    "ms": "Tren ini pergi ke KL Sentral tak?"
+  },
+  {
+    "zh-CN": "我要去吉隆坡国际机场。",
+    "en": "I need to go to KLIA.",
+    "yue": "我要去吉隆坡國際機場。",
+    "ms": "Saya nak pergi ke KLIA."
+  },
+  {
+    "zh-CN": "去第二航站楼怎么走？",
+    "en": "How do I get to Terminal 2?",
+    "yue": "去二號客運大樓點行？",
+    "ms": "Macam mana nak pergi ke Terminal 2?"
+  },
+  {
+    "zh-CN": "在哪个站下车？",
+    "en": "Which stop should I get off at?",
+    "yue": "我應該喺邊個站落車？",
+    "ms": "Saya patut turun di hentian mana?"
+  },
+  {
+    "zh-CN": "在哪里换火车？",
+    "en": "Where do I change trains?",
+    "yue": "我喺邊度轉火車？",
+    "ms": "Saya perlu tukar tren di mana?"
+  },
+  {
+    "zh-CN": "最后一趟火车几点开？",
+    "en": "What time is the last train?",
+    "yue": "尾班火車幾點開？",
+    "ms": "Tren terakhir pukul berapa?"
+  },
+  {
+    "zh-CN": "去哪里买票？",
+    "en": "Where can I buy a ticket?",
+    "yue": "喺邊度買飛？",
+    "ms": "Di mana saya boleh beli tiket?"
+  },
+  {
+    "zh-CN": "一张单程票。",
+    "en": "One single ticket, please.",
+    "yue": "唔該要一張單程飛。",
+    "ms": "Satu tiket sehala."
+  },
+  {
+    "zh-CN": "车费多少？",
+    "en": "How much is the fare?",
+    "yue": "車費幾多錢？",
+    "ms": "Tambangnya berapa?"
+  },
+  {
+    "zh-CN": "哪里可以给一触即通卡充值？",
+    "en": "Where can I top up my Touch 'n Go card?",
+    "yue": "喺邊度可以幫一觸即通卡增值？",
+    "ms": "Di mana saya boleh tambah nilai kad Touch 'n Go?"
+  },
+  {
+    "zh-CN": "这里可以叫电召车吗？",
+    "en": "Can I book an e-hailing ride here?",
+    "yue": "呢度可唔可以叫網約車？",
+    "ms": "Boleh tempah kereta e-panggilan di sini?"
+  },
+  {
+    "zh-CN": "上车点在哪里？",
+    "en": "Where is the pickup point?",
+    "yue": "上車地點喺邊度？",
+    "ms": "Tempat naik kereta di mana?"
+  },
+  {
+    "zh-CN": "我在正门等你。",
+    "en": "I'll wait for you at the main entrance.",
+    "yue": "我喺正門等你。",
+    "ms": "Saya tunggu awak di pintu masuk utama."
+  },
+  {
+    "zh-CN": "前面可以下车吗？",
+    "en": "Can I get off up ahead?",
+    "yue": "我可唔可以喺前面落車？",
+    "ms": "Boleh saya turun di depan?"
+  },
+  {
+    "zh-CN": "现在很塞车。",
+    "en": "Traffic is heavy right now.",
+    "yue": "而家好塞車。",
+    "ms": "Jalan sesak sekarang."
+  },
+  {
+    "zh-CN": "这里可以停车吗？",
+    "en": "Can I park here?",
+    "yue": "呢度可唔可以泊車？",
+    "ms": "Boleh parkir di sini?"
+  },
+  {
+    "zh-CN": "停车场在哪里？",
+    "en": "Where is the car park?",
+    "yue": "停車場喺邊度？",
+    "ms": "Tempat letak kereta di mana?"
+  },
+  {
+    "zh-CN": "停车费在哪里付？",
+    "en": "Where do I pay for parking?",
+    "yue": "喺邊度畀泊車費？",
+    "ms": "Di mana saya boleh bayar parkir?"
+  },
+  {
+    "zh-CN": "这个地址对吗？",
+    "en": "Is this the right address?",
+    "yue": "呢個地址啱唔啱？",
+    "ms": "Betul ke alamat ini?"
+  },
+  {
+    "zh-CN": "请发定位给我。",
+    "en": "Please send me the location.",
+    "yue": "唔該發個定位畀我。",
+    "ms": "Tolong hantar lokasi kepada saya."
+  },
+  {
+    "zh-CN": "走路能到吗？",
+    "en": "Can I walk there?",
+    "yue": "行路去唔去到？",
+    "ms": "Boleh jalan kaki ke sana?"
+  },
+  {
+    "zh-CN": "我可以在这里过马路吗？",
+    "en": "Can I cross the road here?",
+    "yue": "我可唔可以喺呢度過馬路？",
+    "ms": "Boleh saya melintas jalan di sini?"
+  },
+  {
+    "zh-CN": "总共多少钱？",
+    "en": "How much is it altogether?",
+    "yue": "一共幾多錢？",
+    "ms": "Semuanya berapa?"
+  },
+  {
+    "zh-CN": "可以用电子钱包付款吗？",
+    "en": "Can I pay by e-wallet?",
+    "yue": "可唔可以用電子錢包畀錢？",
+    "ms": "Boleh bayar guna e-dompet?"
+  },
+  {
+    "zh-CN": "可以用一触即通电子钱包吗？",
+    "en": "Can I pay with Touch 'n Go eWallet?",
+    "yue": "可唔可以用一觸即通電子錢包畀錢？",
+    "ms": "Boleh bayar guna Touch 'n Go eWallet?"
+  },
+  {
+    "zh-CN": "可以用DuitNow吗？",
+    "en": "Can I pay with DuitNow?",
+    "yue": "可唔可以用DuitNow畀錢？",
+    "ms": "Boleh bayar guna DuitNow?"
+  },
+  {
+    "zh-CN": "我们分开付。",
+    "en": "We'll pay separately.",
+    "yue": "我哋分開畀錢。",
+    "ms": "Kami bayar berasingan."
+  },
+  {
+    "zh-CN": "我已经付款了。",
+    "en": "I've already paid.",
+    "yue": "我已經畀咗錢喇。",
+    "ms": "Saya dah bayar."
+  },
+  {
+    "zh-CN": "还没收到付款。",
+    "en": "I haven't received the payment yet.",
+    "yue": "我仲未收到錢。",
+    "ms": "Saya belum terima bayaran."
+  },
+  {
+    "zh-CN": "交易失败了。",
+    "en": "The transaction failed.",
+    "yue": "交易失敗咗。",
+    "ms": "Transaksi gagal."
+  },
+  {
+    "zh-CN": "只收现金。",
+    "en": "Cash only.",
+    "yue": "淨係收現金。",
+    "ms": "Tunai sahaja."
+  },
+  {
+    "zh-CN": "有零钱吗？",
+    "en": "Do you have change?",
+    "yue": "有冇散紙？",
+    "ms": "Ada duit kecil?"
+  },
+  {
+    "zh-CN": "不用塑料袋。",
+    "en": "No plastic bag, thanks.",
+    "yue": "唔使膠袋，多謝。",
+    "ms": "Tak perlu beg plastik, terima kasih."
+  },
+  {
+    "zh-CN": "有折扣吗？",
+    "en": "Is there a discount?",
+    "yue": "有冇折扣？",
+    "ms": "Ada diskaun?"
+  },
+  {
+    "zh-CN": "有大一点的吗？",
+    "en": "Do you have a larger size?",
+    "yue": "有冇大啲嘅碼？",
+    "ms": "Ada saiz lebih besar?"
+  },
+  {
+    "zh-CN": "有小一点的吗？",
+    "en": "Do you have a smaller size?",
+    "yue": "有冇細啲嘅碼？",
+    "ms": "Ada saiz lebih kecil?"
+  },
+  {
+    "zh-CN": "有别的颜色吗？",
+    "en": "Do you have another colour?",
+    "yue": "有冇其他顏色？",
+    "ms": "Ada warna lain?"
+  },
+  {
+    "zh-CN": "我可以试穿吗？",
+    "en": "May I try this on?",
+    "yue": "我可唔可以試穿？",
+    "ms": "Boleh saya cuba pakai?"
+  },
+  {
+    "zh-CN": "电梯在哪里？",
+    "en": "Where is the lift?",
+    "yue": "升降機喺邊度？",
+    "ms": "Lif di mana?"
+  },
+  {
+    "zh-CN": "有轮椅通道吗？",
+    "en": "Is there wheelchair access?",
+    "yue": "有冇輪椅通道？",
+    "ms": "Ada laluan kerusi roda?"
+  },
+  {
+    "zh-CN": "请帮我写下来。",
+    "en": "Please write it down for me.",
+    "yue": "唔該幫我寫低。",
+    "ms": "Tolong tuliskan untuk saya."
+  },
+  {
+    "zh-CN": "请大声一点。",
+    "en": "Please speak louder.",
+    "yue": "唔該講大聲啲。",
+    "ms": "Tolong cakap kuat sikit."
+  },
+  {
+    "zh-CN": "我听不清楚。",
+    "en": "I can't hear you clearly.",
+    "yue": "我聽唔清楚。",
+    "ms": "Saya tak dengar dengan jelas."
+  },
+  {
+    "zh-CN": "我想坐下来休息。",
+    "en": "I'd like to sit down and rest.",
+    "yue": "我想坐低抖吓。",
+    "ms": "Saya nak duduk berehat."
+  },
+  {
+    "zh-CN": "请带我去柜台。",
+    "en": "Please take me to the counter.",
+    "yue": "唔該帶我去櫃位。",
+    "ms": "Tolong bawa saya ke kaunter."
+  },
+  {
+    "zh-CN": "祈祷室在哪里？",
+    "en": "Where is the prayer room?",
+    "yue": "祈禱室喺邊度？",
+    "ms": "Surau di mana?"
   }
 ]

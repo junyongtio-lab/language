@@ -1,0 +1,2365 @@
+{
+  "Hello!": {
+    "en": [
+      "Hi",
+      "Hey there"
+    ],
+    "ms": [
+      "Hai",
+      "Hello"
+    ],
+    "zh-CN": [
+      "哈啰",
+      "哈囉",
+      "哈喽",
+      "哈嘍",
+      "嗨"
+    ],
+    "yue": [
+      "哈囉",
+      "哈啰"
+    ]
+  },
+  "Good morning!": {
+    "zh-CN": [
+      "早上好"
+    ]
+  },
+  "How are you?": {
+    "yue": [
+      "你好吗？",
+      "你好嘛",
+      "你好嗎呀",
+      "你好吗呀"
+    ],
+    "zh-CN": [
+      "你好嗎？"
+    ],
+    "ms": [
+      "Apa khabar awak",
+      "Apa kabar"
+    ]
+  },
+  "I'm fine, thank you.": {
+    "yue": [
+      "我几好，多谢。"
+    ],
+    "zh-CN": [
+      "我很好，謝謝。"
+    ],
+    "en": [
+      "I am fine thank you",
+      "I'm fine thanks"
+    ]
+  },
+  "What's your name?": {
+    "zh-CN": [
+      "你叫甚麼名字？"
+    ]
+  },
+  "Nice to meet you.": {
+    "yue": [
+      "好开心识到你。"
+    ],
+    "zh-CN": [
+      "很高興認識你。"
+    ]
+  },
+  "Where are you from?": {
+    "yue": [
+      "你嚟自边度？"
+    ],
+    "zh-CN": [
+      "你從哪裡來？"
+    ]
+  },
+  "I'm from Malaysia.": {
+    "yue": [
+      "我嚟自马来西亚。"
+    ],
+    "zh-CN": [
+      "我來自馬來西亞。"
+    ],
+    "ms": [
+      "Saya orang Malaysia"
+    ]
+  },
+  "Thank you.": {
+    "yue": [
+      "多谢。"
+    ],
+    "zh-CN": [
+      "謝謝。"
+    ],
+    "en": [
+      "Thanks"
+    ],
+    "ms": [
+      "Terima kasih ya",
+      "Terima kasih lah"
+    ],
+    "mixed": [
+      "Thanks lah",
+      "Thank you lah",
+      "Thanks ah",
+      "Thank you ah"
+    ]
+  },
+  "Thank you very much.": {
+    "yue": [
+      "好多谢你。"
+    ],
+    "zh-CN": [
+      "非常感謝。"
+    ],
+    "en": [
+      "Thanks a lot",
+      "Thank you very much lah"
+    ],
+    "ms": [
+      "Terima kasih banyak"
+    ]
+  },
+  "You're welcome.": {
+    "yue": [
+      "唔使客气。"
+    ],
+    "zh-CN": [
+      "不客氣。"
+    ],
+    "ms": [
+      "Sama sama"
+    ]
+  },
+  "I'm sorry.": {
+    "yue": [
+      "对唔住。"
+    ],
+    "zh-CN": [
+      "對不起。"
+    ],
+    "en": [
+      "I am sorry",
+      "Sorry"
+    ]
+  },
+  "It's okay.": {
+    "yue": [
+      "唔紧要。"
+    ],
+    "zh-CN": [
+      "沒關係。"
+    ],
+    "ms": [
+      "Takpe",
+      "Tak apa lah",
+      "Tak apalah",
+      "Tak pa",
+      "Tak mengapa"
+    ],
+    "mixed": [
+      "Never mind lah",
+      "Never mind la",
+      "It's okay lah",
+      "It's OK lah"
+    ]
+  },
+  "No problem.": {
+    "yue": [
+      "冇问题。"
+    ],
+    "zh-CN": [
+      "沒問題。"
+    ],
+    "mixed": [
+      "No problem lah",
+      "No problem la",
+      "Tak ada problem"
+    ],
+    "ms": [
+      "Tak ada masalah",
+      "Takde masalah"
+    ]
+  },
+  "Yes.": {
+    "yue": [
+      "系呀。",
+      "係啊",
+      "系啊",
+      "係喇",
+      "系喇"
+    ]
+  },
+  "No.": {
+    "yue": [
+      "唔系。",
+      "唔係呀",
+      "唔系呀"
+    ]
+  },
+  "Okay.": {
+    "mixed": [
+      "Okay lah",
+      "Ok lah",
+      "Okay la",
+      "OK la",
+      "Oklah"
+    ],
+    "en": [
+      "OK"
+    ]
+  },
+  "Sure.": {
+    "mixed": [
+      "Boleh lah",
+      "Bolehlah",
+      "Boleh la",
+      "Can lah",
+      "Can la",
+      "Can can"
+    ]
+  },
+  "I understand.": {
+    "ms": [
+      "Dah faham",
+      "Saya dah faham"
+    ],
+    "yue": [
+      "明白喇",
+      "明白晒",
+      "明白曬"
+    ]
+  },
+  "I don't understand.": {
+    "en": [
+      "I do not understand",
+      "Don't understand"
+    ],
+    "ms": [
+      "Saya tidak faham",
+      "Tak faham"
+    ],
+    "mixed": [
+      "Tak faham lah"
+    ]
+  },
+  "I don't know.": {
+    "ms": [
+      "Tak tahu",
+      "Saya tidak tahu"
+    ],
+    "en": [
+      "I do not know",
+      "I don't know lah"
+    ]
+  },
+  "Please say that again.": {
+    "yue": [
+      "唔该再讲一次。",
+      "唔該再講多次",
+      "唔该再讲多次",
+      "唔該講多次",
+      "唔该讲多次",
+      "再講一次",
+      "再讲一次"
+    ],
+    "zh-CN": [
+      "請再說一次。",
+      "请再讲一次",
+      "請再講一次",
+      "再说一遍",
+      "再說一遍"
+    ],
+    "en": [
+      "Say again please",
+      "Please repeat",
+      "Can you say that again"
+    ],
+    "ms": [
+      "Boleh ulang sekali lagi",
+      "Cakap sekali lagi"
+    ],
+    "mixed": [
+      "Can repeat ah",
+      "Boleh repeat sekali lagi",
+      "Repeat sekali lagi"
+    ]
+  },
+  "Could you speak more slowly?": {
+    "yue": [
+      "可唔可以讲慢啲？",
+      "可唔可以講慢少少",
+      "可唔可以讲慢少少",
+      "講慢啲得唔得",
+      "讲慢啲得唔得"
+    ],
+    "zh-CN": [
+      "可以說慢一點嗎？",
+      "可以讲慢一点吗",
+      "可以講慢一點嗎"
+    ],
+    "mixed": [
+      "Can speak slower ah",
+      "Cakap slow sikit"
+    ]
+  },
+  "Please wait a moment.": {
+    "yue": [
+      "唔该等一等。"
+    ],
+    "zh-CN": [
+      "請等一下。"
+    ],
+    "mixed": [
+      "Wait kejap please",
+      "Please wait kejap"
+    ],
+    "ms": [
+      "Tolong tunggu sekejap"
+    ]
+  },
+  "Do you speak English?": {
+    "yue": [
+      "你识唔识讲英文？"
+    ],
+    "zh-CN": [
+      "你會說英語嗎？"
+    ],
+    "mixed": [
+      "Boleh cakap English",
+      "你会讲 English 吗",
+      "你會講 English 嗎",
+      "識唔識講 English",
+      "识唔识讲 English"
+    ]
+  },
+  "Do you speak Mandarin?": {
+    "yue": [
+      "你识唔识讲华语？",
+      "你識唔識講普通話",
+      "你识唔识讲普通话",
+      "識唔識講華語",
+      "识唔识讲华语"
+    ],
+    "zh-CN": [
+      "你會說華語嗎？",
+      "你会讲华语吗",
+      "你會講華語嗎",
+      "你会说普通话吗",
+      "你會說普通話嗎"
+    ]
+  },
+  "Do you speak Cantonese?": {
+    "yue": [
+      "你识唔识讲广东话？",
+      "識唔識講廣東話",
+      "识唔识讲广东话"
+    ],
+    "zh-CN": [
+      "你會說廣東話嗎？",
+      "你会讲广东话吗",
+      "你會講廣東話嗎",
+      "你会讲粤语吗",
+      "你會講粵語嗎"
+    ]
+  },
+  "Do you speak Malay?": {
+    "yue": [
+      "你识唔识讲马来话？"
+    ],
+    "zh-CN": [
+      "你會說馬來語嗎？",
+      "你会讲马来话吗",
+      "你會講馬來話嗎",
+      "你会说马来文吗",
+      "你會說馬來文嗎"
+    ],
+    "mixed": [
+      "Boleh cakap BM",
+      "Can you speak BM",
+      "可以讲 BM 吗",
+      "可以講 BM 嗎"
+    ],
+    "ms": [
+      "Boleh cakap bahasa Melayu",
+      "Awak boleh cakap bahasa Malaysia"
+    ]
+  },
+  "Can you help me?": {
+    "yue": [
+      "你可唔可以帮我？"
+    ],
+    "zh-CN": [
+      "你能幫我嗎？"
+    ],
+    "mixed": [
+      "Can help me ah",
+      "Can help me or not",
+      "Can you tolong me"
+    ]
+  },
+  "I need help.": {
+    "yue": [
+      "我需要帮手。"
+    ],
+    "zh-CN": [
+      "我需要幫忙。"
+    ]
+  },
+  "Where is the restroom, please?": {
+    "yue": [
+      "请问洗手间喺边度？",
+      "請問洗手間係邊度",
+      "请问洗手间系边度",
+      "請問洗手間喺邊",
+      "请问洗手间喺边",
+      "請問洗手間喺邊度呀",
+      "请问洗手间喺边度呀"
+    ],
+    "zh-CN": [
+      "請問洗手間在哪裡？"
+    ]
+  },
+  "Where is the toilet?": {
+    "yue": [
+      "厕所喺边度？",
+      "廁所係邊度",
+      "厕所系边度",
+      "廁所喺邊",
+      "厕所喺边",
+      "廁所喺邊度呀",
+      "厕所喺边度呀"
+    ],
+    "zh-CN": [
+      "廁所在哪裡？",
+      "厕所在哪",
+      "廁所在哪",
+      "厕所在哪儿",
+      "廁所在哪兒"
+    ],
+    "mixed": [
+      "Toilet kat mana",
+      "Toilet 在哪里",
+      "Toilet 在哪裡",
+      "Toilet 係邊度",
+      "Toilet 系边度",
+      "Toilet 喺邊度",
+      "Toilet 喺边度"
+    ],
+    "ms": [
+      "Tandas kat mana",
+      "Kat mana tandas"
+    ]
+  },
+  "Where is the bathroom?": {
+    "yue": [
+      "洗手间喺边度？",
+      "洗手間係邊度",
+      "洗手间系边度",
+      "洗手間喺邊",
+      "洗手间喺边"
+    ],
+    "zh-CN": [
+      "洗手間在哪裡？",
+      "洗手间在哪",
+      "洗手間在哪",
+      "洗手间在哪儿",
+      "洗手間在哪兒"
+    ]
+  },
+  "Where is the train station?": {
+    "yue": [
+      "火车站喺边度？",
+      "火車站係邊度",
+      "火车站系边度"
+    ],
+    "zh-CN": [
+      "火車站在哪裡？"
+    ]
+  },
+  "Where is the nearest train station?": {
+    "yue": [
+      "最近嘅火车站喺边度？",
+      "最近嘅火車站係邊度",
+      "最近嘅火车站系边度"
+    ],
+    "zh-CN": [
+      "最近的火車站在哪裡？"
+    ]
+  },
+  "Where is the bus stop?": {
+    "yue": [
+      "巴士站喺边度？"
+    ],
+    "zh-CN": [
+      "巴士站在哪裡？"
+    ],
+    "ms": [
+      "Bus stop kat mana",
+      "Perhentian bas kat mana"
+    ]
+  },
+  "I want to go to Kuala Lumpur.": {
+    "mixed": [
+      "I want to go to KL",
+      "I want to go KL",
+      "I nak pergi KL",
+      "Saya nak pergi KL",
+      "我要去 KL",
+      "我想去 KL"
+    ],
+    "ms": [
+      "Saya mahu pergi ke Kuala Lumpur",
+      "Nak pergi Kuala Lumpur"
+    ],
+    "zh-CN": [
+      "我要去吉隆坡"
+    ],
+    "yue": [
+      "我想去吉隆坡呀",
+      "我要去吉隆坡"
+    ]
+  },
+  "Please take me to the airport.": {
+    "yue": [
+      "唔该车我去机场。"
+    ],
+    "zh-CN": [
+      "請帶我去機場。"
+    ],
+    "ms": [
+      "Tolong hantar saya ke airport"
+    ]
+  },
+  "Please stop here.": {
+    "yue": [
+      "唔该喺呢度停车。",
+      "唔該喺度停車",
+      "唔该喺度停车"
+    ],
+    "zh-CN": [
+      "請在這裡停車。"
+    ]
+  },
+  "How long will it take?": {
+    "yue": [
+      "要几耐？"
+    ],
+    "ms": [
+      "Berapa lama",
+      "Ambil masa berapa lama"
+    ],
+    "mixed": [
+      "How long ah",
+      "要多久啊",
+      "要幾耐呀",
+      "要几耐呀"
+    ]
+  },
+  "Turn left.": {
+    "yue": [
+      "转左。"
+    ],
+    "zh-CN": [
+      "左轉。"
+    ]
+  },
+  "Turn right.": {
+    "yue": [
+      "转右。"
+    ],
+    "zh-CN": [
+      "右轉。"
+    ]
+  },
+  "What time is it?": {
+    "yue": [
+      "而家几点？"
+    ],
+    "zh-CN": [
+      "現在幾點？"
+    ],
+    "ms": [
+      "Sekarang jam berapa"
+    ]
+  },
+  "I have a reservation.": {
+    "yue": [
+      "我订咗位。"
+    ],
+    "zh-CN": [
+      "我有預訂。"
+    ]
+  },
+  "Do you have any rooms available?": {
+    "zh-CN": [
+      "還有空房嗎？"
+    ]
+  },
+  "Hello, how much is this?": {
+    "yue": [
+      "你好，请问呢个几多钱？",
+      "你好呢個幾多錢",
+      "你好呢个几多钱"
+    ],
+    "zh-CN": [
+      "你好，請問這個多少錢？",
+      "你好这个多少钱",
+      "你好這個多少錢",
+      "你好请问这个几多钱",
+      "你好請問這個幾多錢"
+    ]
+  },
+  "How much is this?": {
+    "yue": [
+      "呢个几多钱？",
+      "呢個幾多錢呀",
+      "呢个几多钱呀",
+      "呢個幾錢",
+      "呢个几钱",
+      "呢個幾錢呀",
+      "呢个几钱呀"
+    ],
+    "zh-CN": [
+      "這個多少錢？",
+      "这个几多钱",
+      "這個幾多錢",
+      "这个多少钱啊",
+      "這個多少錢啊",
+      "这个多少钱呀",
+      "這個多少錢呀"
+    ],
+    "mixed": [
+      "This one how much",
+      "This one how much ah",
+      "How much this one",
+      "How much this one ah",
+      "Yang ini how much",
+      "Ini how much",
+      "这个 how much",
+      "這個 how much",
+      "呢個 how much",
+      "呢个 how much"
+    ],
+    "ms": [
+      "Yang ni berapa",
+      "Ini berapa",
+      "Berapa harga yang ini",
+      "Berapa harga ni"
+    ]
+  },
+  "How much?": {
+    "yue": [
+      "几多钱？",
+      "幾錢",
+      "几钱",
+      "幾多錢呀",
+      "几多钱呀",
+      "幾錢呀",
+      "几钱呀"
+    ],
+    "zh-CN": [
+      "多少錢？",
+      "几多钱",
+      "幾多錢",
+      "多少钱啊",
+      "多少錢啊"
+    ],
+    "en": [
+      "How much ah"
+    ]
+  },
+  "How much is it?": {
+    "yue": [
+      "要几多钱？"
+    ],
+    "zh-CN": [
+      "要多少錢？"
+    ]
+  },
+  "Twenty ringgit.": {
+    "mixed": [
+      "RM20",
+      "RM 20",
+      "20 ringgit",
+      "Ringgit Malaysia 20",
+      "20 令吉"
+    ],
+    "yue": [
+      "廿令吉",
+      "二十蚊"
+    ]
+  },
+  "It costs twenty ringgit.": {
+    "yue": [
+      "呢个要二十令吉。"
+    ],
+    "zh-CN": [
+      "這個要二十令吉。"
+    ],
+    "mixed": [
+      "It costs 20 ringgit",
+      "This one RM20",
+      "这个 RM20",
+      "這個 RM20",
+      "呢個 RM20",
+      "呢个 RM20",
+      "Harganya 20 ringgit"
+    ]
+  },
+  "It's too expensive.": {
+    "yue": [
+      "太贵喇。",
+      "太貴啦",
+      "太贵啦",
+      "好貴呀",
+      "好贵呀"
+    ],
+    "zh-CN": [
+      "太貴了。"
+    ],
+    "mixed": [
+      "So expensive lah",
+      "Too expensive lah",
+      "Mahal sangat lah",
+      "Mahal sangat la",
+      "太贵了 lah",
+      "太貴了 lah"
+    ],
+    "ms": [
+      "Mahal sangat",
+      "Mahalnya"
+    ]
+  },
+  "Can you lower the price?": {
+    "zh-CN": [
+      "可以便宜一點嗎？",
+      "可以便宜点吗",
+      "可以便宜點嗎",
+      "能便宜点吗",
+      "能便宜點嗎"
+    ],
+    "mixed": [
+      "Can cheaper a bit",
+      "Can cheaper or not",
+      "Can give cheaper price",
+      "Can give cheaper price ah",
+      "Can kurang sikit",
+      "Cheaper can or not",
+      "Boss boleh kurang sikit",
+      "Boleh murah sikit tak"
+    ],
+    "en": [
+      "Can you make it cheaper",
+      "Can I get a lower price"
+    ],
+    "ms": [
+      "Boleh murah sikit",
+      "Boleh kurang harga",
+      "Boleh bagi murah sikit"
+    ],
+    "yue": [
+      "平啲得唔得",
+      "可以平啲嗎",
+      "可以平啲吗"
+    ]
+  },
+  "I'll take this one.": {
+    "yue": [
+      "我要呢个。"
+    ],
+    "zh-CN": [
+      "我要這個。"
+    ],
+    "mixed": [
+      "I want this one lah",
+      "I nak yang ni"
+    ]
+  },
+  "Can I pay by card?": {
+    "zh-CN": [
+      "可以刷卡嗎？"
+    ],
+    "mixed": [
+      "Can pay by card",
+      "Can pay by card ah",
+      "Can use card or not",
+      "Boleh bayar pakai card",
+      "可以用 card 吗",
+      "可以用 card 嗎",
+      "可唔可以碌 card"
+    ]
+  },
+  "Can I pay in cash?": {
+    "yue": [
+      "可唔可以畀现金？"
+    ],
+    "zh-CN": [
+      "可以用現金嗎？"
+    ],
+    "mixed": [
+      "Can pay cash",
+      "Can pay cash ah",
+      "Cash boleh",
+      "Boleh bayar cash"
+    ]
+  },
+  "Can I pay by QR code?": {
+    "yue": [
+      "可唔可以扫码畀钱？",
+      "掃碼畀錢得唔得",
+      "扫码畀钱得唔得",
+      "可唔可以掃碼俾錢",
+      "可唔可以扫码俾钱"
+    ],
+    "zh-CN": [
+      "可以掃碼付款嗎？",
+      "可以扫码吗",
+      "可以掃碼嗎",
+      "可以扫二维码付款吗",
+      "可以掃二維碼付款嗎"
+    ],
+    "mixed": [
+      "Can pay by QR",
+      "Can I pay by QR",
+      "Can pay by QR code",
+      "Can pay by QR ah",
+      "Can pay with QR",
+      "QR can or not",
+      "Can scan QR",
+      "Boleh bayar QR",
+      "Boleh bayar dengan QR",
+      "Boleh bayar guna QR",
+      "Boleh scan QR",
+      "Boleh guna QR tak",
+      "Bayar QR boleh tak",
+      "可以用 QR 付款吗",
+      "可以用 QR 付款嗎",
+      "可以扫 QR 吗",
+      "可以掃 QR 嗎",
+      "可以用 QR 吗",
+      "可以用 QR 嗎",
+      "可唔可以用 QR 畀錢",
+      "可唔可以用 QR 畀钱",
+      "掃 QR 得唔得",
+      "扫 QR 得唔得",
+      "可唔可以掃 QR",
+      "可唔可以扫 QR"
+    ]
+  },
+  "Can I have a receipt, please?": {
+    "yue": [
+      "唔该畀张收据我。"
+    ],
+    "zh-CN": [
+      "請給我收據。"
+    ],
+    "mixed": [
+      "Receipt please",
+      "Resit please",
+      "Can give receipt",
+      "Boleh bagi receipt"
+    ]
+  },
+  "Do you have a table for two?": {
+    "yue": [
+      "有冇两个人嘅位？"
+    ],
+    "zh-CN": [
+      "有兩個人的位子嗎？"
+    ],
+    "mixed": [
+      "Table for two boleh",
+      "Dua orang ada table"
+    ]
+  },
+  "Can I see the menu, please?": {
+    "yue": [
+      "唔该畀餐牌我睇吓。"
+    ],
+    "zh-CN": [
+      "請給我看菜單。"
+    ],
+    "mixed": [
+      "Can see menu",
+      "Menu please",
+      "Menu 可以看一下吗",
+      "Menu 可以看一下嗎"
+    ]
+  },
+  "What do you recommend?": {
+    "yue": [
+      "有咩好介绍？"
+    ],
+    "zh-CN": [
+      "你有甚麼推薦？"
+    ],
+    "mixed": [
+      "What you recommend ah",
+      "Ada recommendation"
+    ]
+  },
+  "Is this halal?": {
+    "yue": [
+      "呢个系咪清真食品？"
+    ],
+    "zh-CN": [
+      "這是清真食品嗎？"
+    ],
+    "mixed": [
+      "Halal tak",
+      "Halal or not",
+      "Ini halal ke",
+      "Is this halal ah",
+      "这个 halal 吗",
+      "這個 halal 嗎",
+      "呢個係咪 halal",
+      "呢个系咪 halal"
+    ]
+  },
+  "Not spicy, please.": {
+    "yue": [
+      "唔该唔好辣。",
+      "唔好辣",
+      "唔要辣"
+    ],
+    "mixed": [
+      "No spicy",
+      "Tak nak pedas please",
+      "Don't want spicy",
+      "No spicy ah"
+    ]
+  },
+  "Less sugar, please.": {
+    "yue": [
+      "唔该少糖。",
+      "少糖"
+    ],
+    "mixed": [
+      "Less sugar",
+      "Kurang gula please"
+    ]
+  },
+  "No ice, please.": {
+    "yue": [
+      "唔该走冰。",
+      "走冰",
+      "唔要冰"
+    ],
+    "mixed": [
+      "No ice",
+      "No ice ah",
+      "Tak nak ice",
+      "No ais please"
+    ]
+  },
+  "A glass of water, please.": {
+    "yue": [
+      "唔该畀杯水我。"
+    ],
+    "zh-CN": [
+      "請給我一杯水。"
+    ],
+    "mixed": [
+      "One water please",
+      "Air kosong satu"
+    ]
+  },
+  "I'd like a teh tarik.": {
+    "mixed": [
+      "One teh tarik please",
+      "One teh tarik",
+      "Teh tarik satu",
+      "Teh tarik satu please",
+      "一杯 teh tarik",
+      "我要一杯 teh tarik"
+    ]
+  },
+  "For here, please.": {
+    "zh-CN": [
+      "在這裡吃。"
+    ],
+    "mixed": [
+      "Makan sini",
+      "Eat here",
+      "For here",
+      "Dine in",
+      "Eat here lah"
+    ],
+    "yue": [
+      "喺呢度食",
+      "堂食"
+    ]
+  },
+  "Takeaway, please.": {
+    "mixed": [
+      "Tapau",
+      "Tapao",
+      "Ta pau",
+      "Tapau please",
+      "Tapau lah",
+      "Tapau la",
+      "Bungkus please",
+      "Take away please",
+      "Takeaway",
+      "Take away",
+      "To go please",
+      "Da bao",
+      "Dabao",
+      "打包 please"
+    ],
+    "ms": [
+      "Tolong bungkus"
+    ],
+    "zh-CN": [
+      "我要打包",
+      "请打包",
+      "請打包"
+    ],
+    "yue": [
+      "唔該打包",
+      "唔该打包",
+      "我要打包"
+    ]
+  },
+  "It's delicious.": {
+    "mixed": [
+      "Very sedap",
+      "So sedap",
+      "Sedap lah",
+      "Sedapnya",
+      "Sedap gila",
+      "Very nice lah this food"
+    ],
+    "yue": [
+      "好好食呀"
+    ]
+  },
+  "The bill, please.": {
+    "yue": [
+      "唔该埋单。",
+      "埋單",
+      "埋单",
+      "唔該買單",
+      "唔该买单"
+    ],
+    "zh-CN": [
+      "請結賬。",
+      "买单",
+      "買單",
+      "请买单",
+      "請買單",
+      "结账",
+      "結賬"
+    ],
+    "mixed": [
+      "Boss kira",
+      "Boss kira please",
+      "Boss bayar",
+      "Bill please",
+      "Can I have the bill",
+      "Kira please"
+    ],
+    "ms": [
+      "Kira ya",
+      "Boleh kira"
+    ]
+  },
+  "See you tomorrow.": {
+    "yue": [
+      "听日见。"
+    ],
+    "zh-CN": [
+      "明天見。"
+    ],
+    "mixed": [
+      "See you esok",
+      "Esok jumpa"
+    ]
+  },
+  "Goodbye!": {
+    "yue": [
+      "再见！"
+    ],
+    "zh-CN": [
+      "再見！"
+    ]
+  },
+  "Have you eaten?": {
+    "yue": [
+      "食咗饭未？",
+      "你食咗飯未",
+      "你食咗饭未",
+      "食咗飯未呀",
+      "食咗饭未呀",
+      "食咗未",
+      "食咗未呀",
+      "你食咗未",
+      "你食咗未呀",
+      "食左飯未",
+      "食左饭未",
+      "食咗饭未啊",
+      "食咗飯未啊",
+      "你食左飯未",
+      "你食左饭未"
+    ],
+    "zh-CN": [
+      "你吃了嗎？",
+      "吃了吗",
+      "吃了嗎",
+      "你吃饱了吗",
+      "你吃飽了嗎",
+      "你吃饭了吗",
+      "你吃飯了嗎",
+      "吃饭了吗",
+      "吃飯了嗎",
+      "吃饱了吗",
+      "吃飽了嗎"
+    ],
+    "mixed": [
+      "You makan already",
+      "You makan already ah",
+      "Makan already",
+      "Makan already ah",
+      "Dah makan belum",
+      "Sudah makan",
+      "Makan liao",
+      "You eat already",
+      "You eat already ah",
+      "你 makan 了吗",
+      "你 makan 了嗎",
+      "你 makan 咗未",
+      "你食咗飯未呀",
+      "你食咗饭未呀"
+    ],
+    "ms": [
+      "Awak dah makan",
+      "Awak sudah makan"
+    ]
+  },
+  "I've eaten.": {
+    "mixed": [
+      "I makan already",
+      "Makan already lah",
+      "Saya dah makan dah",
+      "我 makan 了"
+    ],
+    "ms": [
+      "Saya sudah makan"
+    ],
+    "zh-CN": [
+      "我吃饭了",
+      "我吃飯了"
+    ],
+    "yue": [
+      "食咗喇",
+      "食咗啦",
+      "我食咗飯喇",
+      "我食咗饭喇"
+    ]
+  },
+  "I haven't eaten yet.": {
+    "zh-CN": [
+      "還沒吃。"
+    ],
+    "mixed": [
+      "Haven't makan yet",
+      "I haven't makan yet",
+      "我还没 makan",
+      "我還沒 makan"
+    ],
+    "ms": [
+      "Belum makan",
+      "Saya belum makan"
+    ],
+    "yue": [
+      "仲未食",
+      "未食"
+    ]
+  },
+  "Let's eat!": {
+    "yue": [
+      "我哋去食饭啦！",
+      "去食飯啦",
+      "去食饭啦",
+      "我哋食飯啦",
+      "我哋食饭啦"
+    ],
+    "zh-CN": [
+      "我們去吃飯吧！"
+    ],
+    "mixed": [
+      "Jom makan",
+      "Jom makan lah",
+      "Jom makan la",
+      "Let's makan",
+      "Let's go makan",
+      "Let's go makan lah",
+      "Lets go makan",
+      "Let's makan lah",
+      "Go makan lah",
+      "Jom kita makan",
+      "Kita pergi makan",
+      "我们去 makan 吧",
+      "我們去 makan 吧",
+      "走去 makan",
+      "去 makan 啦",
+      "我哋去 makan 啦"
+    ],
+    "en": [
+      "Let's go eat",
+      "Let's go and eat"
+    ]
+  },
+  "What would you like to eat?": {
+    "zh-CN": [
+      "想吃甚麼？"
+    ],
+    "mixed": [
+      "Want to makan what",
+      "You want makan what",
+      "Nak makan apa",
+      "You nak makan apa",
+      "要 makan 什么",
+      "要 makan 甚麼"
+    ]
+  },
+  "Let's go for tea.": {
+    "yue": [
+      "我哋去饮茶啦。",
+      "去飲茶啦",
+      "去饮茶啦"
+    ],
+    "zh-CN": [
+      "我們去喝茶吧。"
+    ],
+    "mixed": [
+      "Jom minum teh",
+      "Jom yum cha",
+      "Let's go yum cha",
+      "Yum cha lah",
+      "去 yum cha 啦"
+    ]
+  },
+  "Hang on a moment.": {
+    "yue": [
+      "等阵先。",
+      "等陣",
+      "等阵",
+      "等一等"
+    ],
+    "mixed": [
+      "Wait ah",
+      "Wait a bit lah",
+      "Wait kejap",
+      "Wait sekejap",
+      "Tunggu kejap",
+      "Sekejap ya",
+      "Kejap lah",
+      "Kejap la",
+      "Tunggu sekejap",
+      "Sekejap",
+      "Kejap"
+    ]
+  },
+  "Take your time.": {
+    "zh-CN": [
+      "慢慢來。"
+    ]
+  },
+  "No hurry.": {
+    "mixed": [
+      "No rush lah",
+      "No rush"
+    ]
+  },
+  "Where are you?": {
+    "yue": [
+      "你喺边度？",
+      "你喺邊",
+      "你喺边",
+      "你係邊度",
+      "你系边度"
+    ],
+    "zh-CN": [
+      "你在哪裡？"
+    ],
+    "mixed": [
+      "You kat mana",
+      "Where are you ah",
+      "You where now",
+      "Awak kat mana",
+      "U kat mana"
+    ]
+  },
+  "I'm here.": {
+    "mixed": [
+      "I dah sampai",
+      "I sampai already",
+      "I reached already",
+      "I sudah sampai",
+      "Dah sampai dah"
+    ],
+    "ms": [
+      "Dah sampai",
+      "Sudah sampai"
+    ],
+    "yue": [
+      "我到咗啦",
+      "到咗喇"
+    ]
+  },
+  "I'm almost there.": {
+    "mixed": [
+      "Almost sampai",
+      "I almost sampai",
+      "Nak sampai dah",
+      "Almost there lah"
+    ],
+    "ms": [
+      "Dah nak sampai"
+    ],
+    "yue": [
+      "就快到喇"
+    ]
+  },
+  "I'm on my way.": {
+    "mixed": [
+      "OTW",
+      "I'm on the way",
+      "On the way lah",
+      "I on the way already",
+      "Saya on the way",
+      "Saya OTW",
+      "我 on the way",
+      "我喺路上喇"
+    ]
+  },
+  "I'll be a little late.": {
+    "yue": [
+      "我会迟少少到。"
+    ],
+    "zh-CN": [
+      "我會遲一點到。"
+    ],
+    "mixed": [
+      "I lambat sikit",
+      "I will be late sikit"
+    ]
+  },
+  "Where shall we meet?": {
+    "yue": [
+      "我哋喺边度见？"
+    ],
+    "zh-CN": [
+      "我們在哪裡見？"
+    ],
+    "mixed": [
+      "Meet kat mana",
+      "Kita jumpa kat mana",
+      "Where to meet ah"
+    ]
+  },
+  "What time shall we meet?": {
+    "yue": [
+      "我哋几点见？"
+    ],
+    "zh-CN": [
+      "我們幾點見？"
+    ],
+    "mixed": [
+      "What time jumpa",
+      "Jumpa pukul berapa"
+    ]
+  },
+  "See you later.": {
+    "yue": [
+      "一阵见。"
+    ],
+    "zh-CN": [
+      "待會兒見。"
+    ],
+    "mixed": [
+      "Jumpa nanti",
+      "See you later lah"
+    ]
+  },
+  "Is that possible?": {
+    "mixed": [
+      "Can or not",
+      "Can or not ah",
+      "Can ah",
+      "Boleh ke",
+      "Boleh tak",
+      "Can anot",
+      "Can a not",
+      "Can meh"
+    ],
+    "yue": [
+      "得唔得",
+      "可唔可以",
+      "得唔得啊"
+    ],
+    "zh-CN": [
+      "可不可以",
+      "可以吗",
+      "可以嗎"
+    ]
+  },
+  "That's not possible.": {
+    "mixed": [
+      "Cannot lah",
+      "Cannot la",
+      "Tak boleh lah",
+      "Tak boleh la",
+      "Tak bolehlah",
+      "Cannot"
+    ],
+    "ms": [
+      "Tidak boleh"
+    ],
+    "yue": [
+      "唔得",
+      "唔得喎",
+      "唔得㖞"
+    ]
+  },
+  "Really?": {
+    "zh-CN": [
+      "真的嗎？"
+    ],
+    "mixed": [
+      "Really ah",
+      "Betul ke",
+      "Betul kah"
+    ],
+    "yue": [
+      "真係㗎",
+      "真系㗎",
+      "係咪真㗎",
+      "系咪真㗎"
+    ]
+  },
+  "May I sit here?": {
+    "zh-CN": [
+      "可以在這裡坐嗎？"
+    ],
+    "mixed": [
+      "Can sit here ah",
+      "Can I sit sini"
+    ]
+  },
+  "Are there any seats left?": {
+    "zh-CN": [
+      "還有座位嗎？"
+    ]
+  },
+  "Is this seat taken?": {
+    "zh-CN": [
+      "這裡有人坐嗎？"
+    ],
+    "mixed": [
+      "Got people sitting here ah"
+    ]
+  },
+  "For here or takeaway?": {
+    "zh-CN": [
+      "在這裡吃還是打包？"
+    ],
+    "mixed": [
+      "Makan sini or tapau",
+      "Makan sini atau tapau",
+      "Makan sini ke bungkus",
+      "Makan sini or bungkus",
+      "Makan sini ke tapau",
+      "Eat here or tapau",
+      "Dine in or tapau",
+      "Dine in or takeaway",
+      "这里吃还是 tapau",
+      "這裡吃還是 tapau",
+      "喺度食定 tapau"
+    ]
+  },
+  "Please pack this to go.": {
+    "yue": [
+      "唔该帮我打包呢个。"
+    ],
+    "zh-CN": [
+      "麻煩把這個打包。"
+    ],
+    "mixed": [
+      "Tapau this one",
+      "Can tapau this one",
+      "Can you tapau this",
+      "Tapau yang ini",
+      "Tolong tapau yang ni",
+      "这个 tapau",
+      "這個 tapau",
+      "呢個 tapau",
+      "呢个 tapau"
+    ]
+  },
+  "One packet of nasi lemak, please.": {
+    "yue": [
+      "唔该要一包椰浆饭。"
+    ],
+    "zh-CN": [
+      "我要一包椰漿飯。"
+    ],
+    "mixed": [
+      "Nasi lemak satu bungkus",
+      "One nasi lemak tapau",
+      "Nasi lemak satu tapau",
+      "Nasi lemak satu bungkus please",
+      "Nasi lemak bungkus satu",
+      "Tapau satu nasi lemak",
+      "One packet of nasi lemak",
+      "Satu bungkus nasi lemak",
+      "一包 nasi lemak",
+      "我要一包 nasi lemak"
+    ]
+  },
+  "One roti canai, please.": {
+    "yue": [
+      "唔该要一份印度煎饼。"
+    ],
+    "zh-CN": [
+      "我要一份印度煎餅。"
+    ],
+    "mixed": [
+      "One roti canai",
+      "Roti canai satu",
+      "Satu roti canai",
+      "Boss roti canai satu",
+      "Roti canai satu please",
+      "一份 roti canai"
+    ]
+  },
+  "One plate of char kuey teow, please.": {
+    "yue": [
+      "唔该要一碟炒粿条。"
+    ],
+    "zh-CN": [
+      "我要一碟炒粿條。"
+    ],
+    "mixed": [
+      "Char kway teow satu",
+      "Char kuey teow satu",
+      "Char koay teow satu",
+      "Char kuey teow one plate",
+      "One char kuey teow",
+      "One char kway teow"
+    ]
+  },
+  "One plate of chicken rice, please.": {
+    "yue": [
+      "唔该要一碟鸡饭。"
+    ],
+    "zh-CN": [
+      "我要一碟雞飯。"
+    ],
+    "mixed": [
+      "One chicken rice",
+      "Nasi ayam satu",
+      "Satu nasi ayam"
+    ]
+  },
+  "Less rice, please.": {
+    "yue": [
+      "唔该少饭。"
+    ],
+    "zh-CN": [
+      "少飯。"
+    ],
+    "mixed": [
+      "Nasi kurang",
+      "Less rice"
+    ]
+  },
+  "Extra rice, please.": {
+    "yue": [
+      "唔该加饭。"
+    ],
+    "zh-CN": [
+      "加飯。"
+    ],
+    "mixed": [
+      "Tambah nasi",
+      "Extra rice",
+      "Tambah rice"
+    ]
+  },
+  "No chilli, please.": {
+    "yue": [
+      "唔该唔好落辣椒。"
+    ],
+    "mixed": [
+      "No chilli",
+      "No chili",
+      "No cili please",
+      "Tak nak cili"
+    ]
+  },
+  "Sambal on the side, please.": {
+    "yue": [
+      "唔该啲参巴酱分开上。"
+    ],
+    "zh-CN": [
+      "參巴醬另外放。"
+    ],
+    "mixed": [
+      "Sambal asing",
+      "Sambal separate",
+      "Sambal asing please",
+      "Asingkan sambal",
+      "Sambal 放旁边",
+      "Sambal 放旁邊",
+      "Sambal 分開上",
+      "Sambal 分开上"
+    ]
+  },
+  "No spring onions, please.": {
+    "yue": [
+      "唔该走葱。",
+      "走蔥",
+      "走葱"
+    ],
+    "zh-CN": [
+      "不用放蔥。"
+    ]
+  },
+  "Do you have vegetarian food?": {
+    "zh-CN": [
+      "有素食嗎？"
+    ]
+  },
+  "Is this place halal certified?": {
+    "yue": [
+      "呢度有冇清真认证？"
+    ],
+    "zh-CN": [
+      "這裡有清真認證嗎？"
+    ]
+  },
+  "I don't eat pork.": {
+    "yue": [
+      "我唔食猪肉。"
+    ],
+    "zh-CN": [
+      "我不吃豬肉。"
+    ]
+  },
+  "Does this contain peanuts?": {
+    "yue": [
+      "呢个有冇花生？"
+    ],
+    "zh-CN": [
+      "這個有花生嗎？"
+    ]
+  },
+  "Less sweet, please.": {
+    "yue": [
+      "唔该少甜。",
+      "少甜"
+    ],
+    "mixed": [
+      "Kurang manis",
+      "Kurang manis please",
+      "Kurang manis sikit",
+      "Less sweet",
+      "Less sweet ah",
+      "少甜 please"
+    ]
+  },
+  "No added sugar, please.": {
+    "yue": [
+      "唔该唔好加糖。"
+    ],
+    "mixed": [
+      "No added sugar",
+      "Don't add sugar",
+      "Tak nak tambah gula"
+    ]
+  },
+  "Less ice, please.": {
+    "yue": [
+      "唔该少冰。",
+      "少冰"
+    ],
+    "mixed": [
+      "Less ice",
+      "Kurang ais",
+      "Kurang ice",
+      "Less ais"
+    ]
+  },
+  "Teh tarik, less sweet, please.": {
+    "yue": [
+      "拉茶，唔该少甜。",
+      "拉茶少甜"
+    ],
+    "mixed": [
+      "Teh tarik kurang manis",
+      "Teh tarik kurang manis please",
+      "Teh tarik less sweet",
+      "Teh tarik less sweet please",
+      "Teh tarik 少甜",
+      "拉茶 kurang manis",
+      "Teh tarik 唔該少甜",
+      "Teh tarik 唔该少甜"
+    ]
+  },
+  "One iced Milo, please.": {
+    "yue": [
+      "唔该要一杯冻美禄。"
+    ],
+    "zh-CN": [
+      "我要一杯冰美祿。"
+    ],
+    "mixed": [
+      "Milo ais satu",
+      "One Milo ais",
+      "One Milo ice",
+      "Milo ice satu",
+      "冰 Milo 一杯"
+    ]
+  },
+  "One iced lime tea, please.": {
+    "yue": [
+      "唔该要一杯冻桔仔茶。"
+    ],
+    "mixed": [
+      "Teh O ais limau satu",
+      "One teh O ais limau",
+      "One teh O limau ais",
+      "Teh O limau ais satu"
+    ]
+  },
+  "One black coffee without sugar, please.": {
+    "yue": [
+      "唔该要一杯斋啡，唔加糖。"
+    ],
+    "zh-CN": [
+      "我要一杯無糖黑咖啡。"
+    ],
+    "mixed": [
+      "Kopi O kosong satu",
+      "One kopi O kosong",
+      "Kopi O kosong one",
+      "Satu kopi O kosong",
+      "一杯 kopi O kosong"
+    ]
+  },
+  "A glass of warm water, please.": {
+    "yue": [
+      "唔该畀杯暖水我。"
+    ],
+    "zh-CN": [
+      "請給我一杯溫水。"
+    ],
+    "mixed": [
+      "Air suam satu",
+      "One air suam"
+    ]
+  },
+  "Chopsticks, please.": {
+    "yue": [
+      "唔该畀对筷子我。"
+    ],
+    "zh-CN": [
+      "請給我一雙筷子。"
+    ],
+    "mixed": [
+      "Chopsticks please",
+      "Chopsticks boleh"
+    ]
+  },
+  "A spoon, please.": {
+    "yue": [
+      "唔该畀只匙羹我。"
+    ],
+    "zh-CN": [
+      "請給我一把湯匙。"
+    ],
+    "mixed": [
+      "Spoon please"
+    ]
+  },
+  "Where is the nearest LRT station?": {
+    "yue": [
+      "最近嘅轻快铁站喺边度？"
+    ],
+    "zh-CN": [
+      "最近的輕快鐵站在哪裡？"
+    ],
+    "mixed": [
+      "Nearest LRT station kat mana",
+      "Stesen LRT terdekat di mana",
+      "Where is the nearest L R T station",
+      "最近的 LRT 站在哪里",
+      "最近的 LRT 站在哪裡",
+      "最近嘅 LRT 站喺邊度",
+      "最近嘅 LRT 站喺边度"
+    ]
+  },
+  "Where is the nearest MRT station?": {
+    "yue": [
+      "最近嘅捷运站喺边度？"
+    ],
+    "zh-CN": [
+      "最近的捷運站在哪裡？"
+    ],
+    "mixed": [
+      "Nearest MRT station kat mana",
+      "Stesen MRT terdekat di mana",
+      "Where is the nearest M R T station",
+      "最近的 MRT 站在哪里",
+      "最近的 MRT 站在哪裡",
+      "最近嘅 MRT 站喺邊度",
+      "最近嘅 MRT 站喺边度"
+    ]
+  },
+  "Does this train go to KL Sentral?": {
+    "yue": [
+      "呢班火车去唔去吉隆坡中央车站？"
+    ],
+    "zh-CN": [
+      "這趟火車有到吉隆坡中央車站嗎？"
+    ],
+    "mixed": [
+      "This train goes to KL Sentral ah",
+      "Does this train go to KL Central",
+      "Tren ni pergi KL Sentral tak",
+      "这趟火车有到 KL Sentral 吗",
+      "這趟火車有到 KL Sentral 嗎",
+      "呢班車去唔去 KL Sentral",
+      "呢班车去唔去 KL Sentral"
+    ]
+  },
+  "I need to go to KLIA.": {
+    "yue": [
+      "我要去吉隆坡国际机场。"
+    ],
+    "zh-CN": [
+      "我要去吉隆坡國際機場。"
+    ],
+    "mixed": [
+      "I need to go to K L I A",
+      "Saya nak pergi KLIA",
+      "我要去 KLIA"
+    ]
+  },
+  "How do I get to Terminal 2?": {
+    "yue": [
+      "去二号客运大楼点行？"
+    ],
+    "zh-CN": [
+      "去第二航站樓怎麼走？"
+    ]
+  },
+  "Which stop should I get off at?": {
+    "yue": [
+      "我应该喺边个站落车？"
+    ],
+    "zh-CN": [
+      "在哪個站下車？"
+    ],
+    "mixed": [
+      "Which stop to turun",
+      "Stesen mana nak turun"
+    ]
+  },
+  "Where do I change trains?": {
+    "yue": [
+      "我喺边度转火车？"
+    ],
+    "zh-CN": [
+      "在哪裡換火車？"
+    ]
+  },
+  "What time is the last train?": {
+    "yue": [
+      "尾班火车几点开？"
+    ],
+    "zh-CN": [
+      "最後一趟火車幾點開？"
+    ],
+    "mixed": [
+      "Last train pukul berapa",
+      "Last train 几点",
+      "Last train 幾點",
+      "尾班 train 幾點",
+      "尾班 train 几点"
+    ]
+  },
+  "Where can I buy a ticket?": {
+    "yue": [
+      "喺边度买飞？"
+    ],
+    "zh-CN": [
+      "去哪裡買票？"
+    ]
+  },
+  "One single ticket, please.": {
+    "yue": [
+      "唔该要一张单程飞。"
+    ],
+    "zh-CN": [
+      "一張單程票。"
+    ]
+  },
+  "How much is the fare?": {
+    "yue": [
+      "车费几多钱？"
+    ],
+    "zh-CN": [
+      "車費多少？"
+    ]
+  },
+  "Where can I top up my Touch 'n Go card?": {
+    "yue": [
+      "喺边度可以帮一触即通卡增值？"
+    ],
+    "zh-CN": [
+      "哪裡可以給一觸即通卡充值？"
+    ],
+    "mixed": [
+      "Where can I top up my Touch and Go card",
+      "Where to top up Touch n Go card",
+      "Kat mana boleh top up kad Touch n Go",
+      "哪里可以 top up Touch n Go 卡",
+      "哪裡可以 top up Touch n Go 卡",
+      "喺邊度可以 top up Touch n Go 卡",
+      "喺边度可以 top up Touch n Go 卡"
+    ]
+  },
+  "Can I book an e-hailing ride here?": {
+    "yue": [
+      "呢度可唔可以叫网约车？"
+    ],
+    "zh-CN": [
+      "這裡可以叫電召車嗎？"
+    ]
+  },
+  "Where is the pickup point?": {
+    "yue": [
+      "上车地点喺边度？"
+    ],
+    "zh-CN": [
+      "上車點在哪裡？"
+    ],
+    "mixed": [
+      "Pickup point kat mana",
+      "Pick up point kat mana",
+      "上车点在哪",
+      "上車點在哪",
+      "Pick up point 喺邊度",
+      "Pick up point 喺边度"
+    ]
+  },
+  "I'll wait for you at the main entrance.": {
+    "yue": [
+      "我喺正门等你。"
+    ],
+    "zh-CN": [
+      "我在正門等你。"
+    ],
+    "mixed": [
+      "Saya tunggu awak kat main entrance",
+      "I wait for you at main entrance",
+      "我在 main entrance 等你"
+    ]
+  },
+  "Can I get off up ahead?": {
+    "yue": [
+      "我可唔可以喺前面落车？"
+    ],
+    "zh-CN": [
+      "前面可以下車嗎？"
+    ]
+  },
+  "Traffic is heavy right now.": {
+    "yue": [
+      "而家好塞车。"
+    ],
+    "zh-CN": [
+      "現在很塞車。"
+    ],
+    "mixed": [
+      "Traffic jam now",
+      "Now very jam",
+      "Jalan jam sekarang",
+      "Sekarang jam teruk",
+      "Now jam teruk",
+      "现在很 jam",
+      "現在很 jam",
+      "而家好 jam"
+    ]
+  },
+  "Can I park here?": {
+    "yue": [
+      "呢度可唔可以泊车？"
+    ],
+    "zh-CN": [
+      "這裡可以停車嗎？"
+    ],
+    "mixed": [
+      "Can park here ah",
+      "Sini boleh parking",
+      "Boleh parking sini"
+    ]
+  },
+  "Where is the car park?": {
+    "yue": [
+      "停车场喺边度？"
+    ],
+    "zh-CN": [
+      "停車場在哪裡？"
+    ],
+    "mixed": [
+      "Parking kat mana",
+      "Car park kat mana",
+      "Parking 在哪里",
+      "Parking 在哪裡",
+      "Parking 喺邊度",
+      "Parking 喺边度"
+    ]
+  },
+  "Where do I pay for parking?": {
+    "yue": [
+      "喺边度畀泊车费？"
+    ],
+    "zh-CN": [
+      "停車費在哪裡付？"
+    ],
+    "mixed": [
+      "Bayar parking kat mana",
+      "Where to pay parking"
+    ]
+  },
+  "Is this the right address?": {
+    "yue": [
+      "呢个地址啱唔啱？"
+    ],
+    "zh-CN": [
+      "這個地址對嗎？"
+    ]
+  },
+  "Please send me the location.": {
+    "yue": [
+      "唔该发个定位畀我。"
+    ],
+    "zh-CN": [
+      "請發定位給我。"
+    ],
+    "mixed": [
+      "Send location please",
+      "Boleh share location",
+      "Tolong share location",
+      "Share location please",
+      "可以 share location 吗",
+      "可以 share location 嗎",
+      "可唔可以 share location"
+    ]
+  },
+  "Can I walk there?": {
+    "zh-CN": [
+      "走路能到嗎？"
+    ]
+  },
+  "Can I cross the road here?": {
+    "yue": [
+      "我可唔可以喺呢度过马路？"
+    ],
+    "zh-CN": [
+      "我可以在這裡過馬路嗎？"
+    ]
+  },
+  "How much is it altogether?": {
+    "yue": [
+      "一共几多钱？"
+    ],
+    "zh-CN": [
+      "總共多少錢？"
+    ],
+    "mixed": [
+      "Total how much",
+      "Total berapa",
+      "Total berapa ya",
+      "全部多少钱",
+      "全部多少錢",
+      "Total 幾多錢",
+      "Total 几多钱"
+    ]
+  },
+  "Can I pay by e-wallet?": {
+    "yue": [
+      "可唔可以用电子钱包畀钱？"
+    ],
+    "zh-CN": [
+      "可以用電子錢包付款嗎？"
+    ],
+    "mixed": [
+      "Can pay by ewallet",
+      "Can pay by e-wallet",
+      "Can pay with e wallet",
+      "Boleh bayar e wallet",
+      "Boleh guna ewallet",
+      "可以用 e wallet 吗",
+      "可以用 e wallet 嗎"
+    ]
+  },
+  "Can I pay with Touch 'n Go eWallet?": {
+    "yue": [
+      "可唔可以用一触即通电子钱包畀钱？"
+    ],
+    "zh-CN": [
+      "可以用一觸即通電子錢包嗎？"
+    ],
+    "mixed": [
+      "Can pay by Touch and Go eWallet",
+      "Can pay by TNG eWallet",
+      "Can pay with Touch n Go eWallet",
+      "Boleh bayar guna TNG eWallet",
+      "可以用 TNG eWallet 吗",
+      "可以用 TNG eWallet 嗎"
+    ]
+  },
+  "Can I pay with DuitNow?": {
+    "yue": [
+      "可唔可以用DuitNow畀钱？"
+    ],
+    "zh-CN": [
+      "可以用DuitNow嗎？"
+    ],
+    "mixed": [
+      "Can pay by DuitNow",
+      "Can pay by Duit Now",
+      "DuitNow boleh",
+      "Boleh guna DuitNow",
+      "可以用 Duit Now 吗",
+      "可以用 Duit Now 嗎"
+    ]
+  },
+  "We'll pay separately.": {
+    "yue": [
+      "我哋分开畀钱。"
+    ],
+    "zh-CN": [
+      "我們分開付。"
+    ],
+    "mixed": [
+      "Bayar asing asing",
+      "We pay separate",
+      "Kita bayar separate"
+    ]
+  },
+  "I've already paid.": {
+    "yue": [
+      "我已经畀咗钱喇。"
+    ],
+    "zh-CN": [
+      "我已經付款了。"
+    ],
+    "mixed": [
+      "I dah bayar",
+      "I paid already",
+      "Sudah bayar",
+      "Saya dah pay"
+    ]
+  },
+  "I haven't received the payment yet.": {
+    "yue": [
+      "我仲未收到钱。"
+    ],
+    "zh-CN": [
+      "還沒收到付款。"
+    ]
+  },
+  "The transaction failed.": {
+    "yue": [
+      "交易失败咗。"
+    ],
+    "zh-CN": [
+      "交易失敗了。"
+    ]
+  },
+  "Cash only.": {
+    "yue": [
+      "净系收现金。"
+    ],
+    "zh-CN": [
+      "只收現金。"
+    ],
+    "mixed": [
+      "Cash only lah",
+      "Cash saja",
+      "Cash sahaja"
+    ]
+  },
+  "Do you have change?": {
+    "yue": [
+      "有冇散纸？"
+    ],
+    "zh-CN": [
+      "有零錢嗎？"
+    ],
+    "mixed": [
+      "Got small change ah",
+      "Ada small change",
+      "Ada duit kecil tak"
+    ]
+  },
+  "No plastic bag, thanks.": {
+    "yue": [
+      "唔使胶袋，多谢。"
+    ],
+    "mixed": [
+      "No plastic bag",
+      "Tak nak plastic bag",
+      "Tak nak beg plastik"
+    ]
+  },
+  "Is there a discount?": {
+    "zh-CN": [
+      "有折扣嗎？"
+    ],
+    "mixed": [
+      "Got discount or not",
+      "Got discount ah",
+      "Ada discount tak",
+      "有 discount 吗",
+      "有 discount 嗎",
+      "有冇 discount"
+    ]
+  },
+  "Do you have a larger size?": {
+    "yue": [
+      "有冇大啲嘅码？"
+    ],
+    "zh-CN": [
+      "有大一點的嗎？"
+    ]
+  },
+  "Do you have a smaller size?": {
+    "yue": [
+      "有冇细啲嘅码？"
+    ],
+    "zh-CN": [
+      "有小一點的嗎？"
+    ]
+  },
+  "Do you have another colour?": {
+    "yue": [
+      "有冇其他颜色？"
+    ],
+    "zh-CN": [
+      "有別的顏色嗎？"
+    ],
+    "mixed": [
+      "Got other colour",
+      "Ada colour lain",
+      "有别的 colour 吗",
+      "有別的 colour 嗎"
+    ]
+  },
+  "May I try this on?": {
+    "yue": [
+      "我可唔可以试穿？"
+    ],
+    "zh-CN": [
+      "我可以試穿嗎？"
+    ]
+  },
+  "Where is the lift?": {
+    "yue": [
+      "升降机喺边度？",
+      "𨋢喺邊度",
+      "𨋢喺边度"
+    ],
+    "zh-CN": [
+      "電梯在哪裡？"
+    ],
+    "mixed": [
+      "Lift kat mana",
+      "Where is the elevator",
+      "Lift 在哪里",
+      "Lift 在哪裡",
+      "Lift 喺邊度",
+      "Lift 喺边度"
+    ]
+  },
+  "Is there wheelchair access?": {
+    "yue": [
+      "有冇轮椅通道？"
+    ],
+    "zh-CN": [
+      "有輪椅通道嗎？"
+    ]
+  },
+  "Please write it down for me.": {
+    "yue": [
+      "唔该帮我写低。"
+    ],
+    "zh-CN": [
+      "請幫我寫下來。"
+    ]
+  },
+  "Please speak louder.": {
+    "yue": [
+      "唔该讲大声啲。"
+    ],
+    "zh-CN": [
+      "請大聲一點。"
+    ],
+    "mixed": [
+      "Can speak louder ah",
+      "Cakap kuat sikit"
+    ]
+  },
+  "I can't hear you clearly.": {
+    "yue": [
+      "我听唔清楚。"
+    ],
+    "zh-CN": [
+      "我聽不清楚。"
+    ]
+  },
+  "I'd like to sit down and rest.": {
+    "zh-CN": [
+      "我想坐下來休息。"
+    ]
+  },
+  "Please take me to the counter.": {
+    "yue": [
+      "唔该带我去柜位。"
+    ],
+    "zh-CN": [
+      "請帶我去櫃台。"
+    ]
+  },
+  "Where is the prayer room?": {
+    "yue": [
+      "祈祷室喺边度？"
+    ],
+    "zh-CN": [
+      "祈禱室在哪裡？"
+    ],
+    "mixed": [
+      "Surau kat mana",
+      "Where is the surau",
+      "Surau 在哪里",
+      "Surau 在哪裡",
+      "Surau 喺邊度",
+      "Surau 喺边度"
+    ]
+  },
+  "Hello, where is the nearest train station?": {
+    "yue": [
+      "你好，请问最近嘅火车站喺边度？"
+    ],
+    "zh-CN": [
+      "你好，請問最近的火車站在哪裡？"
+    ]
+  }
+}

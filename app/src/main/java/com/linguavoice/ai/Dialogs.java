@@ -6,6 +6,7 @@ import android.text.Editable;
 import android.text.InputType;
 import android.text.TextWatcher;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.widget.ArrayAdapter;
 import android.widget.EditText;
@@ -17,6 +18,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 import java.util.function.Consumer;
+import java.util.function.Function;
 
 final class Dialogs {
     private final Activity owner;
@@ -54,21 +56,51 @@ final class Dialogs {
         });
     }
 
-    void choose(String title, List<Language> languages, Consumer<Language> selected) {
+    void choose(String title, List<Language> languages, boolean large, Consumer<Language> selected) {
+        picker(title, "Search languages or locales", R.string.search_empty, large, query -> {
+            List<Language> matches = new ArrayList<>();
+            for (Language language : languages) {
+                String keys = language.label + " " + language.code + " " + language.locale;
+                if (language.code.startsWith("zh-")) keys += " Chinese 中文 华语 華語 普通话 普通話";
+                if (language.code.equals("yue")) keys += " 廣東話 广东话 粤语 粵語 廣府話 广府话";
+                if (language.code.equals("ms")) keys += " Bahasa Melayu BM 马来语 馬來語";
+                if (language.code.equals("en")) keys += " Bahasa Inggeris 英语 英語 英文";
+                if (keys.toLowerCase(Locale.ROOT).contains(query)) matches.add(language);
+            }
+            return matches;
+        }, selected);
+    }
+
+    void phrases(PhraseBook book, Language source, Language target, boolean large, Consumer<String> picked) {
+        picker(source.name() + " → " + target.name(), owner.getString(R.string.search_phrase),
+                R.string.no_phrase, large, query -> book.search(source.code, target.code, query), picked);
+    }
+
+    private <T> void picker(String title, String hint, int emptyMessage, boolean large,
+                            Function<String, List<T>> matches, Consumer<T> selected) {
         LinearLayout body = form();
         EditText search = new EditText(owner);
-        search.setHint("Search languages or locales");
+        search.setHint(hint);
         search.setSingleLine();
+        search.setTextSize(large ? 20 : 16);
         search.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO);
         body.addView(search);
         ListView list = new ListView(owner);
         body.addView(list, new LinearLayout.LayoutParams(-1, 0, 1));
         TextView empty = new TextView(owner);
-        empty.setText(R.string.search_empty);
+        empty.setText(emptyMessage);
         body.addView(empty);
         list.setEmptyView(empty);
-        ArrayAdapter<Language> adapter = new ArrayAdapter<>(owner,
-                android.R.layout.simple_list_item_1, new ArrayList<>(languages));
+        ArrayAdapter<T> adapter = new ArrayAdapter<T>(owner, android.R.layout.simple_list_item_1,
+                matches.apply("")) {
+            @Override public View getView(int pos, View recycled, ViewGroup parent) {
+                TextView row = (TextView) super.getView(pos, recycled, parent);
+                row.setTextSize(large ? 22 : 18);
+                row.setSingleLine(false);
+                row.setPadding(0, 12, 0, 12);
+                return row;
+            }
+        };
         list.setAdapter(adapter);
         AlertDialog dialog = new AlertDialog.Builder(owner).setTitle(title)
                 .setView(body).setNegativeButton("Cancel", null).create();
@@ -80,12 +112,7 @@ final class Dialogs {
             String query = search.getText().toString().trim().toLowerCase(Locale.ROOT);
             adapter.setNotifyOnChange(false);
             adapter.clear();
-            for (Language language : languages) {
-                String keys = language.label + " " + language.code + " " + language.locale;
-                if (language.code.startsWith("zh-")) keys += " Chinese";
-                if (language.code.equals("ms")) keys += " Bahasa Melayu";
-                if (keys.toLowerCase(Locale.ROOT).contains(query)) adapter.add(language);
-            }
+            adapter.addAll(matches.apply(query));
             adapter.notifyDataSetChanged();
             list.setSelection(0);
         });

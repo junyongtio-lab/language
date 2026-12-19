@@ -1,0 +1,27 @@
+<resources>
+    <string name="pack_title">Offline languages</string>
+    <string name="pack_done">Done</string>
+    <string name="pack_pair_both">%1$s ↔ %2$s</string>
+    <string name="pack_pair_one">%1$s → %2$s</string>
+    <string name="pack_checking">Checking this phone…</string>
+    <string name="pack_ready">Ready for offline text</string>
+    <string name="pack_ready_summary">The language packs for this pair are installed. You can translate typed sentences without internet access.</string>
+    <string name="pack_needed">Download needed</string>
+    <string name="pack_needed_summary">Missing packs for %1$s. Allow about 30 MB per pack. Connect to Wi-Fi to save mobile data.</string>
+    <string name="pack_download">Download packs</string>
+    <string name="pack_loading">Downloading language packs…</string>
+    <string name="pack_loading_summary">You can close this window. Reopen it to check progress.</string>
+    <string name="pack_retry">Try again</string>
+    <string name="pack_check_failed">Could not check installed packs</string>
+    <string name="pack_check_failed_summary">Check your phone storage and try again.</string>
+    <string name="pack_download_failed">Download incomplete</string>
+    <string name="pack_failed_summary">Still needed for %1$s. Check internet access and free storage before retrying.</string>
+    <string name="pack_unavailable">No translation pack for this pair</string>
+    <string name="pack_unsupported">For new sentences in this direction, connect to a cloud gateway and allow online translation.</string>
+    <string name="pack_cantonese">Cantonese has no offline text model here. Choose a saved phrase or connect to the cloud for new sentences.</string>
+    <string name="pack_same">Choose two different languages for translation.</string>
+    <string name="pack_phrases">Built-in phrasebook</string>
+    <string name="pack_phrases_summary">Common phrases between Mandarin (Simplified), Cantonese, English and Bahasa Malaysia work without downloads.</string>
+    <string name="pack_speech">Offline speech</string>
+    <string name="pack_speech_summary">Voice input needs Android on-device speech recognition. Playback needs an installed offline voice. If either is unavailable, type and read the translation.</string>
+</resources>

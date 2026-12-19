@@ -69,7 +69,7 @@ public class TrialActivityTest {
         assertEquals(0, seconds(app));
         assertEquals("Trial ended", text(app, R.id.trial_label));
         for (int id : new int[]{R.id.speak, R.id.reply, R.id.translate, R.id.play,
-                R.id.sample, R.id.phrases}) {
+                R.id.sample, R.id.phrases, R.id.hands_free, R.id.packs}) {
             assertFalse(app.getResources().getResourceEntryName(id), app.findViewById(id).isEnabled());
         }
     }

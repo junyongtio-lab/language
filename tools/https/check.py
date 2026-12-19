@@ -59,7 +59,8 @@ def check(tmp, jar):
     java_src = APP / "java/com/linguavoice/ai"
     subprocess.run([
         "javac", "-encoding", "UTF-8", "-cp", jar, "-d", tmp,
-        java_src / "Gateway.java", java_src / "Language.java", HERE / "GatewayCheck.java",
+        java_src / "Gateway.java", java_src / "Language.java", java_src / "VoiceLocale.java",
+        HERE / "GatewayCheck.java",
     ], check=True)
     cert, key, store = tmp / "server.crt", tmp / "server.key", tmp / "trust.p12"
     env = dict(os.environ, TEST_GATEWAY_TOKEN=secrets.token_urlsafe(32),
