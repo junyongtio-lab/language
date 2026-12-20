@@ -19,10 +19,17 @@ final class PhraseBook {
     private static final String[] LOCAL_CODES = {"zh-CN", "en", "yue", "ms"};
     private static final Pattern END = Pattern.compile("[。.!?]+$");
     private static final Pattern SPACE = Pattern.compile("[,、\\s]+");
-    private final Map<String,String> audio = new HashMap<>();
+    private final Map<String,String> audio;
     private final List<JSONObject> personal = new ArrayList<>();
-    private final List<JSONObject> rows = new ArrayList<>();
-    private final Map<String, Map<String, JSONObject>> index = new HashMap<>();
+    private final List<JSONObject> rows;
+    private final Map<String, Map<String, JSONObject>> index;
+
+    // Assets stay read-only after construction. Each activity owns its private entries.
+    PhraseBook(PhraseBook bundled) {
+        rows = bundled.rows;
+        audio = bundled.audio;
+        index = bundled.index;
+    }
 
     PhraseBook(String phrases, String demo) throws JSONException {
         this(phrases, demo, "{}");
@@ -33,6 +40,9 @@ final class PhraseBook {
     }
 
     PhraseBook(String phrases, String demo, String aliases, JSONArray dialects) throws JSONException {
+        audio = new HashMap<>();
+        index = new HashMap<>();
+        rows = new ArrayList<>();
         JSONArray data = new JSONArray(phrases);
         for (int i = 0; i < data.length(); i++) rows.add(data.getJSONObject(i));
         rows.add(new JSONObject(demo));
@@ -103,10 +113,14 @@ final class PhraseBook {
     private static String normalize(String text) {
         // Keep digits, negations, decimals and word boundaries intact. Recognizers
         // sometimes insert spaces between Chinese characters or next to Latin text.
-        String clean = Normalizer.normalize(text, Normalizer.Form.NFKC)
+        boolean ascii = true;
+        for (int i = 0; i < text.length(); i++) {
+            if (text.charAt(i) > 127) { ascii = false; break; }
+        }
+        String clean = (ascii ? text : Normalizer.normalize(text, Normalizer.Form.NFKC))
                 .toLowerCase(Locale.ROOT).replace('’', '\'').trim();
         clean = SPACE.matcher(END.matcher(clean).replaceFirst("")).replaceAll(" ").trim();
-        if (clean.indexOf(' ') < 0) return clean;
+        if (ascii || clean.indexOf(' ') < 0) return clean;
         StringBuilder key = new StringBuilder();
         for (int i = 0; i < clean.length(); i++) {
             char c = clean.charAt(i);
@@ -122,7 +136,7 @@ final class PhraseBook {
 
     private static String key(String code, String text) {
         String value = normalize(text);
-        if (!Language.isDialect(code)) return value;
+        if (!Language.isDialect(code) || (value.indexOf('-') < 0 && value.indexOf('‐') < 0)) return value;
         return SPACE.matcher(value.replace('-', ' ').replace('‐', ' ')).replaceAll(" ").trim();
     }
 

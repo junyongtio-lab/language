@@ -51,6 +51,7 @@ public class MainActivity extends Activity {
     private Future<?> request;
     private int generation;
     private Dialogs dialogs;
+    private static PhraseBook bundled;
     private PhraseBook phrases;
     private PhraseClips clips;
     private boolean clipOnResume;
@@ -89,7 +90,10 @@ public class MainActivity extends Activity {
             for (int i = 0; i < dialects.length(); i++) {
                 languages.add(4 + i, new Language(dialects.getJSONObject(i)));
             }
-            phrases = new PhraseBook(readAsset("phrases.json"), sample, readAsset("aliases.json"), dialects);
+            if (bundled == null) {
+                bundled = new PhraseBook(readAsset("phrases.json"), sample, readAsset("aliases.json"), dialects);
+            }
+            phrases = new PhraseBook(bundled);
             savedPhrases = getSharedPreferences("dialect_pairs", MODE_PRIVATE);
             phrases.restorePersonal(savedPhrases.getString("pairs", "[]"));
             left = languages.get(0);

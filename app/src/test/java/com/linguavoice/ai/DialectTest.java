@@ -83,6 +83,16 @@ public class DialectTest {
         assertNull(b.bundledAudio("hak", "Do cia"));
     }
 
+    @Test public void sharedDictionaryDoesNotRetainPersonalText() throws Exception {
+        PhraseBook bundled = book();
+        PhraseBook first = new PhraseBook(bundled);
+        assertTrue(first.addPersonal(TEO, "Test expression", "en", "Test meaning"));
+        PhraseBook other = new PhraseBook(bundled);
+        assertNull(bundled.lookup("Test expression", TEO, "en"));
+        assertNull(other.lookup("Test expression", TEO, "en"));
+        assertEquals("Hello!", other.lookup("Le ho!", TEO, "en"));
+    }
+
     @Test public void personalEntriesStayInTheirPairAndCannotReplaceAliases() throws Exception {
         PhraseBook b = book();
         assertFalse(b.addPersonal(HOK, "Lu ho", "en", "Override"));
