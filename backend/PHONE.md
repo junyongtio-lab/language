@@ -1,6 +1,6 @@
 # Test LinguaVoice on your Android phone
 
-Use this walkthrough with the [0.2.0 app](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.2.0.apk). The eight-minute trial starts on the first microphone session or submitted translation. Configure the connection first. Existing deployments need no changes. Keep all Google credentials on Google Cloud.
+Use this walkthrough with the [0.3.0 app](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.3.0.apk). The eight-minute trial starts on the first microphone session or submitted translation. Configure the connection first. Existing deployments need no changes. Keep all Google credentials on Google Cloud.
 
 ## 1. Check the project
 
@@ -41,6 +41,8 @@ If your Cloud Shell session has closed, open Cloud Run in your project and selec
 ```sh
 gcloud run services describe linguavoice-gateway --region=asia-southeast1 --format='value(status.url)'
 ```
+
+The Hokkien, Teochew, Hakka and Hainanese phrasebooks work on the phone. They do not send translation or speech requests to this gateway. Use the regular non-dialect language pairs below to check the cloud connection.
 
 ## 4. Try two conversations
 

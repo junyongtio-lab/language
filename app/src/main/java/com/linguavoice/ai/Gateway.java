@@ -87,6 +87,7 @@ final class Gateway {
     }
 
     String translate(String text, Language from, Language to) throws Exception {
+        if (from.dialect() || to.dialect()) throw new IllegalArgumentException("Local phrasebook only");
         JSONObject q = new JSONObject().put("text", text).put("source", from.code).put("target", to.code);
         Object result = post("/v1/translate", q).get("translation");
         if (!(result instanceof String) || ((String)result).trim().isEmpty()) throw new IOException();

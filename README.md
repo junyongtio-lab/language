@@ -2,13 +2,31 @@
 
 For live translation on your phone, follow the [Google Cloud Shell deployment and phone guide](backend/PHONE.md).
 
-**[Download LinguaVoice AI v0.2.0 for Android (APK, 64.0 MiB)](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.2.0.apk)**
+**[Download LinguaVoice AI v0.3.0 for Android (APK, 64.2 MiB)](https://github.com/junyongtio-lab/language/raw/main/download/LinguaVoice_AI_v0.3.0.apk)**
 
 Eight-minute trial for private testing · Android 8.0 or newer · `com.linguavoice.ai`
 
-Open the APK in **Files → Downloads**. If the download does not start, open this page in Chrome or [download the ZIP](https://github.com/junyongtio-lab/language/raw/main/releases/v0.2.0/LinguaVoice_AI_v0.2.0_APK.zip), extract it and tap `LinguaVoice_AI_v0.2.0.apk`. This debug APK can update the v0.1.0 and v0.1.1 APKs from this repository. Updating preserves any remaining trial time.
+Open the APK in **Files → Downloads**. If the download does not start, open this page in Chrome or [download the ZIP](https://github.com/junyongtio-lab/language/raw/main/releases/v0.3.0/LinguaVoice_AI_v0.3.0_APK.zip), extract it and tap `LinguaVoice_AI_v0.3.0.apk`. This debug APK can update the v0.1.0, v0.1.1 and v0.2.0 APKs from this repository. Updating preserves any remaining trial time.
 
-[Download folder](download/) · [Test report and screenshots](releases/v0.2.0/README.md) · [Source archive](releases/v0.2.0/LinguaVoice_AI_v0.2.0_Source.zip) · [SHA-256 checksums](releases/v0.2.0/SHA256SUMS) · [Previous release](releases/v0.1.1/)
+[Download folder](download/) · [Test report and screenshots](releases/v0.3.0/README.md) · [Source archive](releases/v0.3.0/LinguaVoice_AI_v0.3.0_Source.zip) · [SHA-256 checksums](releases/v0.3.0/SHA256SUMS) · [Previous release](releases/v0.2.0/)
+
+## New in 0.3.0 · Chinese dialect phrasebooks
+
+Select **Hokkien**, **Teochew**, **Hakka** or **Hainanese** in either language picker. Choose **English**, **Mandarin**, **Cantonese** or **Bahasa Malaysia** on the other side. The dialects work offline for matching phrases. These pairs use the phrasebook in place of hands-free conversation. The app does not offer open-ended dialect dictation or translation.
+
+| Dialect | Phrases | “Have you eaten?” | Audio included |
+| --- | ---: | --- | --- |
+| Hokkien (福建話) | 50 | Chiak pa boey? | Add your own |
+| Teochew (潮州話) | 53 | Le ziah ba lou bhue? | Add your own |
+| Hakka (客家話) | 60 | Sit bau vui? | 25 synthetic Hong Kong Hakka clips |
+| Hainanese (海南話) | 47 | Dhu zia bui la vo? | Add your own |
+
+1. Try **English → Hakka** and tap **Phrasebook (60)**. Search for *eaten* and select **Have you eaten?**. Turn on **Speak translations aloud** for automatic audio or tap **Play**. You can also speak the English phrase with a compatible recognizer.
+2. Use **Type** on the dialect side, the swap arrows or the phrase list to translate back. Search accepts partial text. To translate, choose a result or enter a full matching phrase. Two dialects can also translate their shared phrases directly.
+3. Tap **Add phrase** to save a new expression with its meaning. It works both ways for this pair. Translate into a dialect, then tap **Add pronunciation** to record up to ten seconds with the speaker’s consent. Listen and tap **Save**. This recording will play for that exact wording in that dialect, including when another language is selected on the other side.
+4. **My recording** lets you replace or delete a recording. **Remove phrase** removes an added pair. Scroll down to **Erase my phrases and recordings** to delete all your personal entries and clips. This option remains available after trial expiry.
+
+The 210 dialect entries cover 89 distinct meanings and 1,020 alternate inputs. The Roman spellings are informal reading aids. Regional wording and tones need native-speaker review. See [dialect sources and audio credits](DIALECTS.md).
 
 ## Eight-minute trial
 
@@ -48,7 +66,7 @@ The balance lives in private app storage. Uninstalling or clearing data starts a
 | Cloud gateway | Configure an operator-controlled HTTPS gateway in settings for free-form Cantonese and other pairs outside ML Kit. The gateway handles free-form translations when connected. If a translation request fails, supported pairs can fall back to saved models. Disconnect with **On device**. |
 | Speech output | The app prefers a compatible Malaysian voice where available. Android 13+ recognizers can report available locales and accept hints such as DuitNow, KL Sentral and tapau. Recognition engines may ignore these hints. It can request an MP3 from the configured gateway when the device voice fails. Audio stays in memory. |
 
-The 212 selectable regional and language options represent 194 candidate translation codes. Recognition, translation and voice coverage are separate. Provider availability varies by region and language pair. There are 60 distinct configured cloud voice locales. Some selections have no cloud voice. Device and cloud voices can have a different regional accent. ML Kit does not handle Cantonese as Mandarin or guarantee Traditional Chinese output, so the app routes those unsupported targets to the phrasebook or gateway. Model-based quality varies, especially between two non-English languages. See [ML Kit translation limitations](https://developers.google.com/ml-kit/language/translation) and [Google Cloud language support](https://cloud.google.com/translate/docs/languages).
+The app has 216 choices. The 212 original options represent 194 candidate translation codes. The four new dialects use a separate on-device phrasebook and never call the gateway. Recognition, translation and voice coverage are separate. Provider availability varies by region and language pair. There are 60 distinct configured cloud voice locales. Some selections have no cloud voice. Device and cloud voices can have a different regional accent. ML Kit does not handle Cantonese as Mandarin or guarantee Traditional Chinese output, so the app routes those unsupported targets to the phrasebook or gateway. Model-based quality varies, especially between two non-English languages. See [ML Kit translation limitations](https://developers.google.com/ml-kit/language/translation) and [Google Cloud language support](https://cloud.google.com/translate/docs/languages).
 
 This is turn-based translation with user-selected languages. It is unsuitable for emergencies or certified interpretation.
 
@@ -70,11 +88,11 @@ adb devices
 ./gradlew :app:connectedDebugAndroidTest
 ```
 
-The conversation tests simulate speech input and verify which translated sentence goes to which locale. The playback tests also exercise Android media decoding and an installed English voice. See [v0.2.0 verification](releases/v0.2.0/README.md). Run the [device checklist](TEST_REPORT.md) separately on real phones. GitHub Actions builds both packages, compiles the instrumentation tests and runs the host-side tests.
+The conversation tests simulate speech input and verify which translated sentence goes to which locale. The playback tests also exercise Android media decoding and an installed English voice. See [v0.3.0 verification](releases/v0.3.0/README.md). Run the [device checklist](TEST_REPORT.md) separately on real phones. GitHub Actions builds both packages, compiles the instrumentation tests and runs the host-side tests.
 
 ## Connect a private server
 
-Follow [backend setup and deployment](backend/README.md). Enable Cloud Translation and Text-to-Speech on a billed project, configure server-side Application Default Credentials, verify live coverage and serve the gateway using HTTPS. Enter its URL and a **tester token** in the app. These are session-only settings. Never put a Google API key, service-account file or signing key in the app, Git or chat. When online translation is enabled, the app sends free-form text to a connected gateway. Even built-in phrases may use cloud speech if a compatible phone voice is unavailable.
+Follow [backend setup and deployment](backend/README.md). Enable Cloud Translation and Text-to-Speech on a billed project, configure server-side Application Default Credentials, verify live coverage and serve the gateway using HTTPS. Enter its URL and a **tester token** in the app. These are session-only settings. Never put a Google API key, service-account file or signing key in the app, Git or chat. When online translation is enabled, the app sends free-form text to a connected gateway. For pairs outside the four new dialects, built-in phrases may use cloud speech if a compatible phone voice is unavailable.
 
 ## Before publication
 

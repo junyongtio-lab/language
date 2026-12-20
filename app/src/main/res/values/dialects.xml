@@ -1,0 +1,27 @@
+<resources>
+    <string name="dialect_mode">Dialect phrasebook · Beta</string>
+    <string name="dialect_type">Type</string>
+    <string name="dialect_hint">Type or choose a phrase</string>
+    <string name="dialect_browse">Phrasebook (%1$d)</string>
+    <string name="dialect_add">Add phrase</string>
+    <string name="dialect_remove">Remove phrase</string>
+    <string name="dialect_record">Add pronunciation</string>
+    <string name="dialect_voice">My recording</string>
+    <string name="dialect_help">Choose a phrase or type its full wording. Dialect voices use saved recordings where available.</string>
+    <string name="dialect_empty">No phrases yet. Add your own or pair with English, Mandarin, Cantonese or Bahasa Malaysia.</string>
+    <string name="dialect_unknown">No exact match. Search Phrasebook or add the wording in both languages.</string>
+    <string name="dialect_no_clip">Text only · Add a pronunciation below</string>
+    <string name="dialect_recorded">Plays your saved pronunciation</string>
+    <string name="dialect_hakka_voice">Hakka · Hong Kong reference voice</string>
+    <string name="dialect_notice">Dialect entries use informal Roman spellings. Pronunciation varies by community. Use a full phrase or add your own pair. Dialect input supports typing and phrase selection. Other languages may use your phone’s speech service. Hands-free is unavailable for these pairs.</string>
+    <string name="dialect_privacy">Save a phrase and its meaning for use in both directions on this phone. Each side must be unique for this pair.</string>
+    <string name="dialect_duplicate">Use two new phrases. Both fields are required.</string>
+    <string name="dialect_record_denied">Enable microphone access to add a pronunciation.</string>
+    <string name="dialect_clear">Erase my phrases and recordings</string>
+    <string name="dialect_clear_confirm">Permanently delete all your added phrases and voice recordings on this phone? Built-in phrases and trial time will stay the same.</string>
+    <string name="dialect_remove_confirm">Remove this personal phrase in both directions? Recordings are shared across pairs. You can delete them separately under My recording.</string>
+    <string name="dialect_erase_error">Some data could not be erased. Please retry.</string>
+    <string name="dialect_save_error">Could not save. Check phone storage and try again.</string>
+    <string name="dialect_saved">My phrase · On this phone</string>
+    <string name="dialect_erased">Your added phrases and recordings were erased.</string>
+</resources>

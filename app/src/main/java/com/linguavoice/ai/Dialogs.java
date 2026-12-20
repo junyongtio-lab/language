@@ -4,6 +4,8 @@ import android.app.Activity;
 import android.app.AlertDialog;
 import android.text.Editable;
 import android.text.InputType;
+import android.text.InputFilter;
+import android.view.inputmethod.EditorInfo;
 import android.text.TextWatcher;
 import android.view.View;
 import android.view.ViewGroup;
@@ -18,6 +20,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 import java.util.function.Consumer;
+import java.util.function.BiFunction;
 import java.util.function.Function;
 
 final class Dialogs {
@@ -60,7 +63,7 @@ final class Dialogs {
         picker(title, "Search languages or locales", R.string.search_empty, large, query -> {
             List<Language> matches = new ArrayList<>();
             for (Language language : languages) {
-                String keys = language.label + " " + language.code + " " + language.locale;
+                String keys = language.label + " " + language.code + " " + language.locale + " " + language.keywords;
                 if (language.code.startsWith("zh-")) keys += " Chinese 中文 华语 華語 普通话 普通話";
                 if (language.code.equals("yue")) keys += " 廣東話 广东话 粤语 粵語 廣府話 广府话";
                 if (language.code.equals("ms")) keys += " Bahasa Melayu BM 马来语 馬來語";
@@ -72,7 +75,9 @@ final class Dialogs {
     }
 
     void phrases(PhraseBook book, Language source, Language target, boolean large, Consumer<String> picked) {
-        picker(source.name() + " → " + target.name(), owner.getString(R.string.search_phrase),
+        String hint = source.dialect() || target.dialect()
+                ? "Search either language or English" : owner.getString(R.string.search_phrase);
+        picker(source.name() + " → " + target.name(), hint,
                 R.string.no_phrase, large, query -> book.search(source.code, target.code, query), picked);
     }
 
@@ -119,6 +124,49 @@ final class Dialogs {
         dialog.getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_HIDDEN
                 | WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
         show(dialog);
+    }
+
+    private EditText phraseField(LinearLayout body, String label) {
+        TextView title = new TextView(owner);
+        title.setText(label);
+        body.addView(title);
+        EditText field = new EditText(owner);
+        field.setHint(label);
+        field.setSingleLine();
+        field.setImeOptions(EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING);
+        field.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO);
+        field.setSaveEnabled(false);
+        field.setFilters(new InputFilter[]{new InputFilter.LengthFilter(180)});
+        body.addView(field);
+        return field;
+    }
+
+    void addPhrase(Language source, Language target, String initial, BiFunction<String,String,String> save) {
+        LinearLayout body = form();
+        EditText from = phraseField(body, source.name());
+        EditText to = phraseField(body, target.name());
+        if (initial.length() <= 180) from.setText(initial);
+        TextView note = new TextView(owner);
+        note.setText(R.string.dialect_privacy);
+        body.addView(note);
+        ScrollView scroll = new ScrollView(owner);
+        scroll.addView(body);
+        AlertDialog dialog = new AlertDialog.Builder(owner).setTitle(R.string.dialect_add)
+                .setView(scroll).setNegativeButton(R.string.cancel, null)
+                .setPositiveButton(R.string.clip_save, null).create();
+        dialog.getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);
+        show(dialog);
+        dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(v -> {
+            String error = save.apply(from.getText().toString().trim(), to.getText().toString().trim());
+            if (error == null) dialog.dismiss();
+            else to.setError(error);
+        });
+    }
+
+    void confirm(int message, Runnable action) {
+        show(new AlertDialog.Builder(owner).setMessage(message)
+                .setNegativeButton(R.string.cancel, null)
+                .setPositiveButton(R.string.clip_confirm, (d, w) -> action.run()).create());
     }
 
     void settings(Gateway current, Consumer<Gateway> change) {

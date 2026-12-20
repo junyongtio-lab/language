@@ -25,6 +25,7 @@ import android.widget.TextView;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
+import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
@@ -37,7 +38,7 @@ import java.util.concurrent.Future;
 import java.util.function.Consumer;
 
 public class MainActivity extends Activity {
-    private static final int MIC = 10;
+    private static final int MIC = 10, CLIP_MIC = 11;
     private final List<Language> languages = new ArrayList<>();
     private final LocalModels models = new LocalModels();
     private final Handler handler = new Handler(Looper.getMainLooper());
@@ -50,8 +51,11 @@ public class MainActivity extends Activity {
     private Future<?> request;
     private int generation;
     private Dialogs dialogs;
-    // Built-in wording only. Reuse the read-only index across activity restarts on the UI thread.
-    private static PhraseBook phrases;
+    private PhraseBook phrases;
+    private PhraseClips clips;
+    private boolean clipOnResume;
+    private SharedPreferences savedPhrases;
+    private JSONObject personalResult;
     private JSONObject demo;
     private Language left, right;
     private Gateway gateway;
@@ -80,9 +84,14 @@ public class MainActivity extends Activity {
             for (int i = 0; i < data.length(); i++) languages.add(new Language(data.getJSONObject(i)));
             String sample = readAsset("demo.json");
             demo = new JSONObject(sample);
-            if (phrases == null) {
-                phrases = new PhraseBook(readAsset("phrases.json"), sample, readAsset("aliases.json"));
+            // Keep local-only options separate from the deployed gateway's language allowlist.
+            JSONArray dialects = new JSONArray(readAsset("dialects.json"));
+            for (int i = 0; i < dialects.length(); i++) {
+                languages.add(4 + i, new Language(dialects.getJSONObject(i)));
             }
+            phrases = new PhraseBook(readAsset("phrases.json"), sample, readAsset("aliases.json"), dialects);
+            savedPhrases = getSharedPreferences("dialect_pairs", MODE_PRIVATE);
+            phrases.restorePersonal(savedPhrases.getString("pairs", "[]"));
             left = languages.get(0);
             right = languages.get(1);
         } catch (Exception e) {
@@ -101,6 +110,7 @@ public class MainActivity extends Activity {
             });
         }
         dialogs = new Dialogs(this);
+        clips = new PhraseClips(this);
         SharedPreferences allowance = getSharedPreferences("installation_trial", MODE_PRIVATE);
         trial = new TrialTimer(allowance.getLong("remaining_ms", TrialTimer.LIMIT_MS),
                 SystemClock::elapsedRealtime,
@@ -129,7 +139,13 @@ public class MainActivity extends Activity {
             applyTextSize();
             render();
         });
+        findViewById(R.id.browse).setOnClickListener(v -> showPhrases());
+        findViewById(R.id.add_phrase).setOnClickListener(v -> addPhrase());
+        findViewById(R.id.remove_phrase).setOnClickListener(v -> removePhrase());
+        findViewById(R.id.pronunciation).setOnClickListener(v -> pronunciation());
+        findViewById(R.id.erase_personal).setOnClickListener(v -> erasePersonal());
         handsButton.setOnClickListener(v -> {
+            if (dialectPair()) return;
             if (handsFree) {
                 cancel("Hands-free stopped.");
             } else if (mayContinue() && !listening && !translating) {
@@ -217,7 +233,8 @@ public class MainActivity extends Activity {
         reply.setMinHeight(height);
         handsButton.setMinHeight(large ? height : Math.round(48 * getResources().getDisplayMetrics().density));
         for (int id : new int[]{R.id.source, R.id.target, R.id.translate, R.id.clear,
-                R.id.play, R.id.phrases, R.id.sample, R.id.packs, R.id.cancel}) {
+                R.id.play, R.id.phrases, R.id.sample, R.id.packs, R.id.cancel, R.id.browse,
+                R.id.add_phrase, R.id.remove_phrase, R.id.pronunciation}) {
             ((TextView)findViewById(id)).setTextSize(large ? 18 : 15);
         }
         for (Switch option : new Switch[]{automatic, slow, offline}) option.setTextSize(large ? 20 : 16);
@@ -233,7 +250,8 @@ public class MainActivity extends Activity {
         trialTime.setText(TrialTimer.display(left));
         if (left == 0) {
             expired = true;
-            recordOnResume = false;
+            recordOnResume = clipOnResume = false;
+            clips.stop();
             dialogs.dismiss();
             hideKeyboard();
             gateway = null;
@@ -264,6 +282,8 @@ public class MainActivity extends Activity {
         return !expired;
     }
 
+    private boolean dialectPair() { return left.dialect() || right.dialect(); }
+
     private Language source() { return reverse ? right : left; }
     private Language target() { return reverse ? left : right; }
 
@@ -290,7 +310,9 @@ public class MainActivity extends Activity {
         result.setText("");
         input.setText("");
         hideKeyboard();
-        lastMessage = "Speak in " + left.name() + " or reply in " + right.name() + ".";
+        lastMessage = dialectPair() ? getString(phrases.examples(left.code, right.code).isEmpty()
+                ? R.string.dialect_empty : R.string.dialect_help)
+                : "Speak in " + left.name() + " or reply in " + right.name() + ".";
         cancel(lastMessage);
     }
 
@@ -309,18 +331,44 @@ public class MainActivity extends Activity {
         for (int id : new int[]{R.id.options, R.id.manual, R.id.translate, R.id.clear, R.id.play}) {
             findViewById(id).setVisibility(handsFree ? View.GONE : View.VISIBLE);
         }
-        enabled(handsButton, !expired && (handsFree || idle));
+        boolean dialect = dialectPair();
+        boolean hasResult = result.length() > 0;
+        handsButton.setVisibility(dialect ? View.GONE : View.VISIBLE);
+        enabled(handsButton, !expired && !dialect && (handsFree || idle));
+        findViewById(R.id.dialect_controls).setVisibility(dialect ? View.VISIBLE : View.GONE);
+        findViewById(R.id.shortcuts).setVisibility(dialect ? View.GONE : View.VISIBLE);
+        findViewById(R.id.packs).setVisibility(dialect ? View.GONE : View.VISIBLE);
+        input.setHint(source().dialect() ? R.string.dialect_hint : R.string.hint);
+        Button browse = findViewById(R.id.browse);
+        if (dialect) {
+            browse.setText(getString(R.string.dialect_browse, phrases.examples(source().code, target().code).size()));
+        }
+        enabled(browse, manual && dialect);
+        enabled(findViewById(R.id.add_phrase), manual && dialect && !left.code.equals(right.code));
+        Button pronunciation = findViewById(R.id.pronunciation);
+        boolean dialectOutput = target().dialect() && hasResult && !source().code.equals(target().code);
+        pronunciation.setVisibility(dialectOutput ? View.VISIBLE : View.GONE);
+        enabled(pronunciation, manual && dialectOutput);
+        boolean recorded = dialectOutput && clips.has(target().code, result.getText().toString());
+        pronunciation.setText(recorded ? R.string.dialect_voice : R.string.dialect_record);
+        findViewById(R.id.remove_phrase).setVisibility(hasResult && personalResult != null ? View.VISIBLE : View.GONE);
+        enabled(findViewById(R.id.remove_phrase), manual && hasResult && personalResult != null);
+        // Let people delete their private data even after the trial expires.
+        findViewById(R.id.erase_personal).setVisibility(dialect || expired ? View.VISIBLE : View.GONE);
+        enabled(findViewById(R.id.erase_personal), idle && !handsFree);
         handsButton.setText(handsFree ? R.string.stop_auto : R.string.start_auto);
         handsButton.setBackgroundResource(handsFree ? R.drawable.primary : R.drawable.conversation);
         handsButton.setTextColor(getColor(handsFree ? android.R.color.white : R.color.ink));
         buttonIcon(handsButton, handsFree ? R.drawable.stop : R.drawable.auto_symbol);
         TextView mode = findViewById(R.id.mode);
         if (expired) mode.setText(trial.storageError() ? R.string.trial_error : R.string.trial_ended);
+        else if (dialect) mode.setText(R.string.dialect_mode);
         else if (offline.isChecked()) mode.setText(LocalModels.supports(source(), target())
                 ? R.string.on_device_only : R.string.offline_phrases);
         else mode.setText(gateway != null ? "Cloud gateway" :
                 LocalModels.supports(source(), target()) ? "On-device translation" : "Built-in phrases");
-        ((TextView)findViewById(R.id.notice)).setText(offline.isChecked() ? R.string.offline_notice : R.string.notice);
+        ((TextView)findViewById(R.id.notice)).setText(dialect ? R.string.dialect_notice
+                : offline.isChecked() ? R.string.offline_notice : R.string.notice);
         // Keep the completed turn visible with its original labels while the other person speaks.
         if (!(handsFree && listening && result.length() > 0)) {
             ((TextView)findViewById(R.id.source)).setText(source().name());
@@ -328,7 +376,10 @@ public class MainActivity extends Activity {
         }
         micButton(speak, false, R.string.speak);
         micButton(reply, true, R.string.reply);
-        enabled(play, manual && result.length() > 0);
+        boolean playable = !target().dialect() || recorded || (dialectOutput
+                && phrases.bundledAudio(target().code, result.getText().toString()) != null);
+        enabled(play, manual && hasResult && playable);
+        if (target().dialect() && !playable) play.setVisibility(View.GONE);
         play.setText(playing ? R.string.stop : R.string.play);
     }
 
@@ -340,9 +391,10 @@ public class MainActivity extends Activity {
     private void micButton(Button button, boolean isReply, int title) {
         boolean active = listening && reverse == isReply;
         enabled(button, !expired && !handsFree && (active || (!listening && !translating)));
-        button.setText(active ? R.string.stop : title);
+        boolean typeOnly = (isReply ? right : left).dialect();
+        button.setText(active ? R.string.stop : typeOnly ? R.string.dialect_type : title);
         button.setContentDescription(button.getText() + " · " + (isReply ? right.label : left.label));
-        buttonIcon(button, active ? R.drawable.stop : R.drawable.mic);
+        buttonIcon(button, active ? R.drawable.stop : typeOnly ? R.drawable.type : R.drawable.mic);
     }
 
     private void buttonIcon(Button button, int icon) {
@@ -367,6 +419,12 @@ public class MainActivity extends Activity {
         if (translating) return;
         hideKeyboard();
         cancelWork("");
+        if ((backwards ? right : left).dialect()) {
+            typeInstead(backwards, "Use the phrasebook or keyboard.");
+            input.requestFocus();
+            getSystemService(InputMethodManager.class).showSoftInput(input, InputMethodManager.SHOW_IMPLICIT);
+            return;
+        }
         if (!microphone.available()) {
             typeInstead(backwards, offline.isChecked() ?
                     "Offline speech needs Android 12+ and a speech pack." : "No speech service installed.");
@@ -427,6 +485,12 @@ public class MainActivity extends Activity {
 
     @Override public void onRequestPermissionsResult(int code, String[] permissions, int[] grants) {
         super.onRequestPermissionsResult(code, permissions, grants);
+        if (code == CLIP_MIC && !expired) {
+            if (grants.length > 0 && grants[0] == PackageManager.PERMISSION_GRANTED) {
+                if (foreground) pronunciation();
+                else clipOnResume = true;
+            } else status.setText(R.string.dialect_record_denied);
+        }
         if (code == MIC && !expired) {
             if (grants.length > 0 && grants[0] == PackageManager.PERMISSION_GRANTED) {
                 if (foreground) resumeGrantedMicrophone();
@@ -439,6 +503,75 @@ public class MainActivity extends Activity {
         handsFree = pendingHandsFree;
         pendingHandsFree = false;
         record(pendingReply);
+    }
+
+    private void pronunciation() {
+        if (!mayContinue() || !target().dialect() || result.length() == 0) return;
+        cancel(lastMessage);
+        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, CLIP_MIC);
+            return;
+        }
+        String text = result.getText().toString();
+        dialogs.show(clips.editor(target().code, target().name(), text, () -> {
+            if (mayContinue()) {
+                lastMessage = pronunciationLabel(text);
+                status.setText(lastMessage);
+                render();
+            }
+        }));
+    }
+
+    private String pronunciationLabel(String text) {
+        return getString(clips.has(target().code, text) ? R.string.dialect_recorded
+                : phrases.bundledAudio(target().code, text) != null
+                ? R.string.dialect_hakka_voice : R.string.dialect_no_clip);
+    }
+
+    private boolean persistPersonal() {
+        String previous = savedPhrases.getString("pairs", "[]");
+        if (savedPhrases.edit().putString("pairs", phrases.personalJson()).commit()) return true;
+        phrases.restorePersonal(previous);
+        return false;
+    }
+
+    private void addPhrase() {
+        if (!mayContinue() || !dialectPair() || source().code.equals(target().code)) return;
+        cancel(lastMessage);
+        String initial = result.length() > 0 ? "" : input.getText().toString().trim();
+        dialogs.addPhrase(source(), target(), initial, (original, meaning) -> {
+            if (!mayContinue()) return getString(R.string.trial_expired);
+            if (!phrases.addPersonal(source().code, original, target().code, meaning)) {
+                return getString(R.string.dialect_duplicate);
+            }
+            if (!persistPersonal()) return getString(R.string.dialect_save_error);
+            input.setText(original);
+            translate();
+            return null;
+        });
+    }
+
+    private void removePhrase() {
+        if (personalResult == null || !mayContinue()) return;
+        cancel(lastMessage);
+        dialogs.confirm(R.string.dialect_remove_confirm, () -> {
+            if (!mayContinue()) return;
+            phrases.removePersonal(personalResult);
+            boolean saved = persistPersonal();
+            reset();
+            if (!saved) status.setText(R.string.dialect_save_error);
+        });
+    }
+
+    private void erasePersonal() {
+        if (!foreground) return;
+        cancel(lastMessage);
+        dialogs.confirm(R.string.dialect_clear_confirm, () -> {
+            phrases.restorePersonal("[]");
+            boolean cleared = persistPersonal() & clips.eraseAll();
+            reset();
+            status.setText(cleared ? R.string.dialect_erased : R.string.dialect_erase_error);
+        });
     }
 
     private void sample() {
@@ -456,7 +589,7 @@ public class MainActivity extends Activity {
         if (!mayContinue()) return;
         List<String> available = phrases.examples(source().code, target().code);
         if (available.isEmpty()) {
-            status.setText(R.string.phrases_missing);
+            status.setText(dialectPair() ? R.string.dialect_empty : R.string.phrases_missing);
             return;
         }
         cancel(lastMessage);
@@ -475,6 +608,7 @@ public class MainActivity extends Activity {
         hideKeyboard();
         cancelWork("");
         result.setText("");
+        personalResult = null;
         Language from = source(), to = target();
         if (from.code.equals(to.code)) {
             showResult(text, "Same language · Original text");
@@ -482,7 +616,15 @@ public class MainActivity extends Activity {
         }
         String phrase = phrases.lookup(text, from.code, to.code);
         if (phrase != null) {
-            showResult(phrase, "Offline phrase");
+            personalResult = phrases.personalMatch(text, from.code, to.code);
+            String message = to.dialect() ? pronunciationLabel(phrase)
+                    : personalResult != null ? getString(R.string.dialect_saved) : "Offline phrase";
+            showResult(phrase, message);
+            return;
+        }
+        if (dialectPair()) {
+            cancel(getString(phrases.examples(from.code, to.code).isEmpty()
+                    ? R.string.dialect_empty : R.string.dialect_unknown));
             return;
         }
         String money = from.locale.endsWith("-MY") ? Ringgit.translate(text, from.code, to.code) : null;
@@ -543,7 +685,7 @@ public class MainActivity extends Activity {
         result.setText(text);
         status.setText(message);
         render();
-        if (handsFree || automatic.isChecked()) playTranslation();
+        if (handsFree || (automatic.isChecked() && play.isEnabled())) playTranslation();
     }
 
     private void playTranslation() {
@@ -566,10 +708,25 @@ public class MainActivity extends Activity {
             status.setText(getString(R.string.next_language, target().name()));
             handler.postDelayed(nextTurn, 800);
         };
+        if (language.dialect()) {
+            // Never send a Roman spelling to a Mandarin, Cantonese or generic Min Nan voice.
+            byte[] audio = clips.read(language.code, text);
+            String filename = phrases.bundledAudio(language.code, text);
+            if (audio == null && filename != null) audio = bundledClip(filename);
+            if (audio == null) {
+                cancel(getString(R.string.dialect_no_clip));
+                return;
+            }
+            voice.playMp3(audio, done, () -> {
+                if (ticket == generation) cancel(getString(R.string.clip_play_error));
+            });
+            return;
+        }
+        voice.setOffline(offline.isChecked() || personalResult != null);
         voice.speak(text, language.locale, done, () -> {
             if (ticket != generation || !playing || !mayContinue()) return;
             Gateway server = offline.isChecked() ? null : gateway;
-            if (server == null || language.cloudVoice.isEmpty()) {
+            if (dialectPair() || server == null || language.cloudVoice.isEmpty()) {
                 cancel(lastMessage + " · Install a compatible " + language.name() + " voice for audio.");
                 return;
             }
@@ -580,6 +737,15 @@ public class MainActivity extends Activity {
                     }),
                     message -> cancel("Voice unavailable. " + message));
         });
+    }
+
+    private byte[] bundledClip(String name) {
+        try (InputStream stream = getAssets().open("dialect_audio/" + name);
+             ByteArrayOutputStream out = new ByteArrayOutputStream()) {
+            byte[] buffer = new byte[4096];
+            for (int n; (n = stream.read(buffer)) != -1;) out.write(buffer, 0, n);
+            return out.toByteArray();
+        } catch (IOException unavailable) { return null; }
     }
 
     private <T> void cloud(Callable<T> operation, Consumer<T> success, Consumer<String> failure) {
@@ -631,6 +797,10 @@ public class MainActivity extends Activity {
         foreground = true;
         trial.resume();
         updateTrial();
+        if (clipOnResume) {
+            clipOnResume = false;
+            pronunciation();
+        }
         if (recordOnResume) {
             recordOnResume = false;
             resumeGrantedMicrophone();
@@ -641,6 +811,7 @@ public class MainActivity extends Activity {
         foreground = false;
         handler.removeCallbacks(trialTick);
         if (trial != null) trial.pause();
+        if (clips != null) clips.stop();
         if (voice != null && (handsFree || listening || translating || playing)) cancel("Stopped");
         super.onPause();
     }
@@ -648,6 +819,7 @@ public class MainActivity extends Activity {
     @Override protected void onDestroy() {
         generation++;
         handler.removeCallbacksAndMessages(null);
+        if (clips != null) clips.stop();
         if (dialogs != null) dialogs.dismiss();
         if (voice != null) voice.close();
         if (microphone != null) microphone.cancel();

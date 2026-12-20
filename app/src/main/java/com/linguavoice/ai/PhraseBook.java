@@ -19,6 +19,8 @@ final class PhraseBook {
     private static final String[] LOCAL_CODES = {"zh-CN", "en", "yue", "ms"};
     private static final Pattern END = Pattern.compile("[。.!?]+$");
     private static final Pattern SPACE = Pattern.compile("[,、\\s]+");
+    private final Map<String,String> audio = new HashMap<>();
+    private final List<JSONObject> personal = new ArrayList<>();
     private final List<JSONObject> rows = new ArrayList<>();
     private final Map<String, Map<String, JSONObject>> index = new HashMap<>();
 
@@ -27,6 +29,10 @@ final class PhraseBook {
     }
 
     PhraseBook(String phrases, String demo, String aliases) throws JSONException {
+        this(phrases, demo, aliases, new JSONArray());
+    }
+
+    PhraseBook(String phrases, String demo, String aliases, JSONArray dialects) throws JSONException {
         JSONArray data = new JSONArray(phrases);
         for (int i = 0; i < data.length(); i++) rows.add(data.getJSONObject(i));
         rows.add(new JSONObject(demo));
@@ -34,6 +40,29 @@ final class PhraseBook {
             for (Iterator<String> it = row.keys(); it.hasNext(); ) {
                 String code = it.next();
                 add(code, normalize(row.getString(code)), row);
+            }
+        }
+
+        for (int i = 0; i < dialects.length(); i++) {
+            JSONObject dialect = dialects.getJSONObject(i);
+            String code = dialect.getString("code");
+            if (!Language.isDialect(code) || index.containsKey(code)) throw new JSONException("Bad dialect " + code);
+            JSONObject entries = dialect.getJSONObject("phrases");
+            for (Iterator<String> it = entries.keys(); it.hasNext();) {
+                String en = it.next();
+                JSONObject row = find("en", normalize(en));
+                if (row == null || !en.equals(row.getString("en"))) throw new JSONException("Unknown phrase " + en);
+                JSONObject entry = entries.getJSONObject(en);
+                String text = entry.getString("text");
+                row.put(code, text);
+                if (entry.has("audio")) {
+                    String file = entry.getString("audio");
+                    if (!"hak".equals(code) || !file.matches("[a-z0-9_-]+[.]mp3")) throw new JSONException("Invalid clip");
+                    audio.put(code + ":" + text, file);
+                }
+                add(code, key(code, text), row);
+                JSONArray other = entry.getJSONArray("aliases");
+                for (int n = 0; n < other.length(); n++) add(code, key(code, other.getString(n)), row);
             }
         }
 
@@ -89,6 +118,55 @@ final class PhraseBook {
         return key.toString();
     }
 
+    String bundledAudio(String code, String text) { return audio.get(code + ":" + text); }
+
+    private static String key(String code, String text) {
+        String value = normalize(text);
+        if (!Language.isDialect(code)) return value;
+        return SPACE.matcher(value.replace('-', ' ').replace('‐', ' ')).replaceAll(" ").trim();
+    }
+
+    // A private phrase belongs to exactly one pair, in either direction. It never
+    // adds a translation to another pair or shadows a built-in synonym.
+    JSONObject personalMatch(String text, String source, String target) {
+        String term = key(source, text);
+        for (JSONObject pair : personal) {
+            if (pair.has(source) && pair.has(target) && key(source, pair.optString(source)).equals(term)) return pair;
+        }
+        return null;
+    }
+
+    boolean addPersonal(String source, String original, String target, String translated) {
+        if (source.equals(target) || !(Language.isDialect(source) || Language.isDialect(target))
+                || original.length() > 180 || translated.length() > 180
+                || key(source, original).isEmpty() || key(target, translated).isEmpty()
+                || lookup(original, source, target) != null || lookup(translated, target, source) != null) return false;
+        try {
+            personal.add(new JSONObject().put(source, original.trim()).put(target, translated.trim()));
+            return true;
+        } catch (JSONException invalid) { return false; }
+    }
+
+    void restorePersonal(String json) {
+        personal.clear();
+        try {
+            JSONArray list = new JSONArray(json);
+            for (int i = 0; i < list.length(); i++) {
+                JSONObject row = list.getJSONObject(i);
+                if (row.length() != 2) continue;
+                Iterator<String> keys = row.keys();
+                String a = keys.next(), b = keys.next();
+                addPersonal(a, row.getString(a), b, row.getString(b));
+            }
+        } catch (JSONException invalid) {
+            // Damaged saved data must never prevent access to the bundled dictionary.
+            personal.clear();
+        }
+    }
+
+    String personalJson() { return new JSONArray(personal).toString(); }
+    void removePersonal(JSONObject row) { personal.remove(row); }
+
     List<String> examples(String source, String target) {
         return search(source, target, "");
     }
@@ -96,16 +174,27 @@ final class PhraseBook {
     List<String> search(String source, String target, String query) {
         String term = normalize(query);
         Set<JSONObject> matches = new HashSet<>();
+        boolean dialect = Language.isDialect(source) || Language.isDialect(target);
         if (!term.isEmpty()) {
-            for (String code : new String[]{source, target}) {
+            String[] codes = dialect ? new String[]{source, target, "en"} : new String[]{source, target};
+            for (String code : codes) {
+                String needle = key(code, query);
+                if (needle.isEmpty()) continue;
                 Map<String, JSONObject> words = index.get(code);
                 if (words == null) continue;
                 for (Map.Entry<String, JSONObject> entry : words.entrySet()) {
-                    if (entry.getKey().contains(term)) matches.add(entry.getValue());
+                    if (entry.getKey().contains(needle)) matches.add(entry.getValue());
                 }
             }
         }
         List<String> available = new ArrayList<>();
+        for (JSONObject pair : personal) {
+            if (pair.has(source) && pair.has(target) && (term.isEmpty()
+                    || key(source, pair.optString(source)).contains(key(source, query))
+                    || key(target, pair.optString(target)).contains(key(target, query)))) {
+                available.add(pair.optString(source));
+            }
+        }
         for (JSONObject row : rows) {
             if (row.has(source) && row.has(target) && (term.isEmpty() || matches.contains(row))) {
                 available.add(row.optString(source));
@@ -115,7 +204,9 @@ final class PhraseBook {
     }
 
     String lookup(String text, String source, String target) {
-        JSONObject row = find(source, normalize(text));
+        JSONObject saved = personalMatch(text, source, target);
+        if (saved != null) return saved.optString(target);
+        JSONObject row = find(source, key(source, text));
         return row != null && row.has(target) ? row.optString(target) : null;
     }
 }

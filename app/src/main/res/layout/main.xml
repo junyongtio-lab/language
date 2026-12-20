@@ -56,6 +56,13 @@
             android:foreground="?android:attr/selectableItemBackground"
             android:text="@string/start_auto" android:textSize="16sp" android:drawablePadding="9dp"
             android:textColor="@color/ink" android:gravity="center"/>
+        <LinearLayout android:id="@+id/dialect_controls" style="@style/Row"
+            android:visibility="gone" android:background="@drawable/conversation" android:paddingHorizontal="6dp">
+            <Button android:id="@+id/browse" style="@style/Action" android:layout_width="0dp"
+                android:layout_weight="1" android:drawableStart="@drawable/book"/>
+            <Button android:id="@+id/add_phrase" style="@style/Action"
+                android:text="@string/dialect_add" android:textColor="@color/teal"/>
+        </LinearLayout>
         <LinearLayout style="@style/Row" android:minHeight="42dp" android:paddingVertical="3dp">
             <Button android:id="@+id/cancel" style="@style/Action" android:text="@string/cancel"/>
             <TextView android:id="@+id/status" style="@style/Body" android:layout_width="0dp" android:layout_weight="1"
@@ -84,10 +91,15 @@
                 android:textColorHint="#4B766F" android:saveEnabled="false" android:textSize="22sp"
                 android:textColor="#073F3A" android:textIsSelectable="true" android:minLines="2" android:accessibilityLiveRegion="polite"
                 android:textDirection="firstStrong"/>
+            <Button android:id="@+id/pronunciation" style="@style/Action"
+                android:visibility="gone" android:textColor="@color/teal"
+                android:drawableStart="@drawable/speaker" android:text="@string/dialect_record"/>
+            <Button android:id="@+id/remove_phrase" style="@style/Action" android:visibility="gone"
+                android:text="@string/dialect_remove" android:textColor="@color/muted"/>
         </LinearLayout>
         <LinearLayout android:id="@+id/options" android:layout_width="match_parent"
             android:layout_height="wrap_content" android:orientation="vertical">
-            <LinearLayout style="@style/Row" android:layout_marginVertical="3dp">
+            <LinearLayout android:id="@+id/shortcuts" style="@style/Row" android:layout_marginVertical="3dp">
                 <Button android:id="@+id/phrases" style="@style/Action" android:drawableStart="@drawable/book" android:text="@string/phrases"/>
                 <Space android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
                 <Button android:id="@+id/sample" style="@style/Action" android:text="@string/sample"/>
@@ -103,6 +115,8 @@
             </LinearLayout>
             <TextView android:id="@+id/notice" style="@style/Body" android:textSize="13sp"
                 android:layout_marginTop="12dp" android:layout_marginBottom="14dp" android:text="@string/notice"/>
+            <Button android:id="@+id/erase_personal" style="@style/Action" android:visibility="gone"
+                android:layout_width="match_parent" android:text="@string/dialect_clear" android:textColor="@color/muted"/>
         </LinearLayout>
     </LinearLayout>
 </ScrollView>

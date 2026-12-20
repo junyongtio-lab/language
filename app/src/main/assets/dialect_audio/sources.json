@@ -1,0 +1,209 @@
+{
+  "source": "https://github.com/hkilang/TTS-audios/tree/97b2a49fffff0ba0093b9051e80178ef3fffe6a5/hakka/female",
+  "license": "https://github.com/hkilang/TTS-audios/blob/97b2a49fffff0ba0093b9051e80178ef3fffe6a5/LICENSE",
+  "attribution": "Copyright (c) 2024 香港本土語言保育協會 (Association for Conservation of Hong Kong Indigenous Languages, HKILANG)",
+  "voice": "Female, synthetic Hong Kong Hakka. Complete original MP3 clips without audio edits or splicing.",
+  "extraction": "Byte ranges are relative to the original chars.bin or the concatenated words_chunk_0.bin through words_chunk_3.bin. The binary package starts with one LF byte before the first MP3. Offsets in the index start after that byte.",
+  "files": {
+    "hak_he4.mp3": {
+      "english": "Yes.",
+      "tag": "he4",
+      "index": "chars.csv",
+      "start_byte": 3758331,
+      "end_byte_exclusive": 3762424,
+      "sha256": "c1f5a8fd4bf75f1508a004735b256bd984a6c609062fdc63b4560db85d137b09"
+    },
+    "hak_det5.mp3": {
+      "english": "Sure.",
+      "tag": "det5",
+      "index": "chars.csv",
+      "start_byte": 4255895,
+      "end_byte_exclusive": 4259988,
+      "sha256": "9a68001452d3809501a3fb25ae2aff464209ea5891ca2184a4afb741832e125a"
+    },
+    "hak_hau3.mp3": {
+      "english": "Okay.",
+      "tag": "hau3",
+      "index": "chars.csv",
+      "start_byte": 4963001,
+      "end_byte_exclusive": 4967094,
+      "sha256": "d68b46c842923b6668d1388e9ddfa7c6925832d8de3ceb29b37f8e0bec29d1fb"
+    },
+    "hak_zau3.mp3": {
+      "english": "Good morning!",
+      "tag": "zau3",
+      "index": "chars.csv",
+      "start_byte": 6507178,
+      "end_byte_exclusive": 6512003,
+      "sha256": "3a91df6c76553af27cb8482d7098549fa1bd4ff74e832d11a012bc5676093879"
+    },
+    "hak_zon4_zo3.mp3": {
+      "english": "Turn left.",
+      "tag": "zon4 zo3",
+      "index": "words.csv",
+      "start_byte": 4798794,
+      "end_byte_exclusive": 4804872,
+      "sha256": "c816398ea23d00e7c4d0ed6fe20a9923d75696002438f50a46700a1d98e5325e"
+    },
+    "hak_do1_cia4.mp3": {
+      "english": "Thank you.",
+      "tag": "do1 cia4",
+      "index": "words.csv",
+      "start_byte": 6949127,
+      "end_byte_exclusive": 6954474,
+      "sha256": "c49a4271b9da4f62679590ff9618f17d0179d7557ecd68de4a5a7802da834255"
+    },
+    "hak_m1_hau3_yi4_su1.mp3": {
+      "english": "Excuse me.",
+      "tag": "m1 hau3 yi4 su1",
+      "index": "words.csv",
+      "start_byte": 7445362,
+      "end_byte_exclusive": 7453530,
+      "sha256": "2effacb5c19d9ae8f5454c7abb9fbfbe7eb2453848402c1198edfe971f93705f"
+    },
+    "hak_den3_ha4.mp3": {
+      "english": "Hang on a moment.",
+      "tag": "den3 ha4",
+      "index": "words.csv",
+      "start_byte": 13084253,
+      "end_byte_exclusive": 13089182,
+      "sha256": "250b0a37fb832a0b53790ce54324f82785b46a37469d9d70b8aafb00025f316b"
+    },
+    "hak_zai4_fui4.mp3": {
+      "english": "Goodbye!",
+      "tag": "zai4 fui4",
+      "index": "words.csv",
+      "start_byte": 14271556,
+      "end_byte_exclusive": 14276381,
+      "sha256": "78c1aad61d89473d1b6e650d29e5972c53cf860bf39fab257a38221cbbbf23cf"
+    },
+    "hak_da3_bau1.mp3": {
+      "english": "Takeaway, please.",
+      "tag": "da3 bau1",
+      "index": "words.csv",
+      "start_byte": 14605309,
+      "end_byte_exclusive": 14609507,
+      "sha256": "2531efa1261ed5e6e723b473b69fcc5a9e85db1c81087cb7ad94341c445eb745"
+    },
+    "hak_m1_su3_hak5_hi4.mp3": {
+      "english": "You're welcome.",
+      "tag": "m1 su3 hak5 hi4",
+      "index": "words.csv",
+      "start_byte": 18252662,
+      "end_byte_exclusive": 18259681,
+      "sha256": "0e98ea89f19bd6ca1e7ff545869a8539787e2c6cc86abb43e67342951416152a"
+    },
+    "hak_man1_on1.mp3": {
+      "english": "Good night!",
+      "tag": "man1 on1",
+      "index": "words.csv",
+      "start_byte": 21291176,
+      "end_byte_exclusive": 21296523,
+      "sha256": "871ff7325e5115c2586bf657e71e819bf54fd524d529295121fd4e8385acbac3"
+    },
+    "hak_sit6_bau3_vui4.mp3": {
+      "english": "Have you eaten?",
+      "tag": "sit6 bau3 vui4",
+      "index": "words.csv",
+      "start_byte": 27847672,
+      "end_byte_exclusive": 27855945,
+      "sha256": "8b9f4ed3a166dc311d9f1fedadc4089437b49059d39e1ec58f311057cefdc2f0"
+    },
+    "hak_zin1_he4.mp3": {
+      "english": "Really?",
+      "tag": "zin1 he4",
+      "index": "words.csv",
+      "start_byte": 29029224,
+      "end_byte_exclusive": 29033422,
+      "sha256": "ef6aebe1ab31864605a9b804f21828c9fc77fc821e5c072e0a22ccea048a476f"
+    },
+    "hak_sit6_go4_fan4.mp3": {
+      "english": "I've eaten.",
+      "tag": "sit6 go4 fan4",
+      "index": "words.csv",
+      "start_byte": 30425734,
+      "end_byte_exclusive": 30431499,
+      "sha256": "66066eb29bc61d6c94bb902c0b114b9d1fcf10a2f42c5c56422d3e3b4d215da2"
+    },
+    "hak_git5_do1.mp3": {
+      "english": "How much?",
+      "tag": "git5 do1",
+      "index": "words.csv",
+      "start_byte": 33707982,
+      "end_byte_exclusive": 33713225,
+      "sha256": "aadc37750a5e05a46b4ca3682e30078697915fc02dd00115d47af40f6468112d"
+    },
+    "hak_siau3_sim1.mp3": {
+      "english": "Be careful.",
+      "tag": "siau3 sim1",
+      "index": "words.csv",
+      "start_byte": 36452220,
+      "end_byte_exclusive": 36457671,
+      "sha256": "363752592618b2be1d87c5597d4c6eee8c3ae9eba36e7afb8b93b9989584b50c"
+    },
+    "hak_m1_he4.mp3": {
+      "english": "No.",
+      "tag": "m1 he4",
+      "index": "words.csv",
+      "start_byte": 42660546,
+      "end_byte_exclusive": 42664117,
+      "sha256": "57c27d0c4f05477d0b7cf5c822cda74b6321842b9b93d4d5213ce2f7c7b73ad1"
+    },
+    "hak_hau3_sit6.mp3": {
+      "english": "It's delicious.",
+      "tag": "hau3 sit6",
+      "index": "words.csv",
+      "start_byte": 48298363,
+      "end_byte_exclusive": 48302456,
+      "sha256": "56b20c783af9af5d1e7920a21f803b690fe04b3ff4db1adf0250e42d7c2067f0"
+    },
+    "hak_yiu1_mau2_ziet5.mp3": {
+      "english": "Is there a discount?",
+      "tag": "yiu1 mau2 ziet5",
+      "index": "words.csv",
+      "start_byte": 50770683,
+      "end_byte_exclusive": 50778747,
+      "sha256": "ddcb476282e7ea1af5ff63e9d5b74c24719523bbbe18480c6b7a5a567178e805"
+    },
+    "hak_sau3_tiam2.mp3": {
+      "english": "Less sweet, please.",
+      "tag": "sau3 tiam2",
+      "index": "words.csv",
+      "start_byte": 52067668,
+      "end_byte_exclusive": 52072388,
+      "sha256": "08dba9bbdc8c8c33cad6522b31fa77ca7be6a7b38b1a9f97e3fbb29bdd20dc49"
+    },
+    "hak_vui4_sit6.mp3": {
+      "english": "I haven't eaten yet.",
+      "tag": "vui4 sit6",
+      "index": "words.csv",
+      "start_byte": 53551789,
+      "end_byte_exclusive": 53555569,
+      "sha256": "ad026b7ac068e2eea2ba1da8bd7e1da179fd08eb765563a8dfbd2560e06cda0e"
+    },
+    "hak_mau2_su4.mp3": {
+      "english": "It's okay.",
+      "tag": "mau2 su4",
+      "index": "words.csv",
+      "start_byte": 57048314,
+      "end_byte_exclusive": 57053974,
+      "sha256": "7eb5cada9817c96b43320e7c4bf8d6d51d550dae0ebe929902b6c3f07f043813"
+    },
+    "hak_mau2_mun4_ti2.mp3": {
+      "english": "No problem.",
+      "tag": "mau2 mun4 ti2",
+      "index": "words.csv",
+      "start_byte": 70074865,
+      "end_byte_exclusive": 70084392,
+      "sha256": "dca4209fee6de65e8d99a6201850f41d829e7589529aa71763382bca1952ddc9"
+    },
+    "hak_zon4_yiu4.mp3": {
+      "english": "Turn right.",
+      "tag": "zon4 yiu4",
+      "index": "words.csv",
+      "start_byte": 72724744,
+      "end_byte_exclusive": 72729673,
+      "sha256": "a0df8cf5c5ad2ae5a8c0e43d6609f84ec6dc08c3293e489fef798e925cae2485"
+    }
+  }
+}

@@ -1,0 +1,2133 @@
+[
+  {
+    "label": "Hokkien (福建話)",
+    "code": "nan-x-hokkien",
+    "locale": "nan-MY-x-hokkien",
+    "cloudVoice": "",
+    "keywords": "Chinese dialect Malaysia 福建话 福建 闽南语 閩南語 閩南話 閩南 Min Nan Hok Kien Hok-kien Hokkian Hoklo Penang Hokkien",
+    "phrases": {
+      "Hello!": {
+        "text": "Lu ho!",
+        "aliases": [
+          "Loo ho",
+          "Li ho",
+          "Lí hó",
+          "Lú hó",
+          "Lu hoh",
+          "Luho",
+          "Liho",
+          "Ha lo",
+          "汝好"
+        ]
+      },
+      "Good morning!": {
+        "text": "Gau cha!",
+        "aliases": [
+          "Gau za",
+          "Gau ca",
+          "Gau char",
+          "Gâu-tsá",
+          "Gâu-chá"
+        ]
+      },
+      "How are you?": {
+        "text": "Lu ho boh?",
+        "aliases": [
+          "Lu ho bo",
+          "Loo ho boh",
+          "Lu hoh boh",
+          "Li ho bo",
+          "Li ho boh",
+          "Lí hó bô",
+          "Lú hó bô",
+          "汝好無",
+          "汝好无"
+        ]
+      },
+      "I'm fine, thank you.": {
+        "text": "Wa ho, kam sia.",
+        "aliases": [
+          "Wa ho kamsia",
+          "Wa chin ho kam sia",
+          "Wa jin ho kam sia",
+          "Gua ho kam sia"
+        ]
+      },
+      "What's your name?": {
+        "text": "Lu kio ha mik mia?",
+        "aliases": [
+          "Lu kio hamik mia",
+          "Loo kio ha mik mia",
+          "Lu kio si mi mia",
+          "Li kio simi mia"
+        ]
+      },
+      "Thank you.": {
+        "text": "Kam sia.",
+        "aliases": [
+          "Kamsia",
+          "Kam siah",
+          "Kam xia",
+          "Gam sia",
+          "Kám-siā",
+          "感謝",
+          "感谢"
+        ]
+      },
+      "Thank you very much.": {
+        "text": "Chin kam sia.",
+        "aliases": [
+          "Jin kam sia",
+          "Chin kamsia",
+          "Chin kam siah",
+          "Chin kám-siā",
+          "真感謝",
+          "真感谢"
+        ]
+      },
+      "You're welcome.": {
+        "text": "Mien khek khi.",
+        "aliases": [
+          "Mien khek ki",
+          "Mien khaek ki",
+          "Mien kek ki",
+          "Mm mien khaek ki",
+          "免客氣",
+          "免客气"
+        ]
+      },
+      "I'm sorry.": {
+        "text": "Pai seh.",
+        "aliases": [
+          "Paiseh",
+          "Pai say",
+          "Phai seh",
+          "Pháiⁿ-sè",
+          "歹勢",
+          "歹势"
+        ]
+      },
+      "Excuse me.": {
+        "text": "Chhnia mng.",
+        "aliases": [
+          "Chnia mng",
+          "Chnia mui",
+          "Chhia mng"
+        ]
+      },
+      "It's okay.": {
+        "text": "Bo yau kin.",
+        "aliases": [
+          "Boh yau kin",
+          "Bo iau kin",
+          "Bo yow kin",
+          "Beh yau kin",
+          "Bô iàu-kín",
+          "無要緊",
+          "无要紧"
+        ]
+      },
+      "No problem.": {
+        "text": "Bo bun te.",
+        "aliases": [
+          "Boh bun te",
+          "無問題",
+          "无问题"
+        ]
+      },
+      "Yes.": {
+        "text": "Si.",
+        "aliases": [
+          "Si ah",
+          "Sī",
+          "是"
+        ]
+      },
+      "No.": {
+        "text": "M si.",
+        "aliases": [
+          "Mm si",
+          "M see",
+          "Mm see",
+          "M̄-sī",
+          "毋是"
+        ]
+      },
+      "Okay.": {
+        "text": "Ho.",
+        "aliases": [
+          "Hoh",
+          "Ho lah",
+          "Ho la",
+          "Hó",
+          "好"
+        ]
+      },
+      "I don't understand.": {
+        "text": "Wa thia bo.",
+        "aliases": [
+          "Wa thia boh",
+          "Wa tnia boh",
+          "Wa tia bo",
+          "Gua thia bo",
+          "我聽無",
+          "我听无"
+        ]
+      },
+      "I don't know.": {
+        "text": "Wa m chai.",
+        "aliases": [
+          "Wa mm chai",
+          "Wa m zai",
+          "Wa mm zai",
+          "Wa m zhai",
+          "Gua m chai",
+          "我毋知"
+        ]
+      },
+      "Could you speak more slowly?": {
+        "text": "Kong ban tam poh.",
+        "aliases": [
+          "Kong ban tam por",
+          "Kong ban tam po",
+          "Kong ban tam po lah"
+        ]
+      },
+      "Please wait a moment.": {
+        "text": "Chhnia tan chit eh.",
+        "aliases": [
+          "Chnia tan chit eh",
+          "Chnia tan jit eh",
+          "請等一下",
+          "请等一下"
+        ]
+      },
+      "Where is the toilet?": {
+        "text": "Jamban ti toh lok?",
+        "aliases": [
+          "Jam ban ti toh lok",
+          "Jamban ti ta lok",
+          "Jamban ti talok",
+          "Toilet ti toh lok"
+        ]
+      },
+      "I want to go to Kuala Lumpur.": {
+        "text": "Wa ai khi Kuala Lumpur.",
+        "aliases": [
+          "Wa ai khee Kuala Lumpur",
+          "Wa ai khi KL",
+          "Wa ai khee KL"
+        ]
+      },
+      "Go straight ahead.": {
+        "text": "Tit tit khi.",
+        "aliases": [
+          "Tit tit khee",
+          "Tit tit ki",
+          "直直去"
+        ]
+      },
+      "Hello, how much is this?": {
+        "text": "Lu ho, chit le kui lui?",
+        "aliases": [
+          "Li ho chit le kui lui",
+          "Lu ho chee lay kooi looi",
+          "Lu ho chit eh kui lui"
+        ]
+      },
+      "How much is this?": {
+        "text": "Chit le kui lui?",
+        "aliases": [
+          "Chee lay kooi looi",
+          "Che le kui lui",
+          "Chit eh kui lui",
+          "Chit e kui lui",
+          "Chit le kui looi",
+          "Chit eh kui chnee",
+          "Chit e kui chinn"
+        ]
+      },
+      "How much?": {
+        "text": "Kui lui?",
+        "aliases": [
+          "Kui looi",
+          "Kooi looi",
+          "Kui luy",
+          "Kui chnee",
+          "Kui chinn"
+        ]
+      },
+      "Twenty ringgit.": {
+        "text": "Ji chap khoo.",
+        "aliases": [
+          "Ji chap kho",
+          "Ji chap kor",
+          "G chap khoo",
+          "Ji chap ringgit",
+          "二十箍"
+        ]
+      },
+      "It's too expensive.": {
+        "text": "Siu kui liao.",
+        "aliases": [
+          "Siu kui liau",
+          "Siu kwee liao",
+          "Siu kui lah"
+        ]
+      },
+      "I'll take this one.": {
+        "text": "Wa ai chit le.",
+        "aliases": [
+          "Wa ai chit eh",
+          "Wa ai chee lay",
+          "Wa ai che le",
+          "Wa ai chit e"
+        ]
+      },
+      "Less sugar, please.": {
+        "text": "Kiam thng.",
+        "aliases": [
+          "Kiam tng",
+          "Kiam leow",
+          "Kiam liau",
+          "Kiam thng lah",
+          "減糖",
+          "减糖"
+        ]
+      },
+      "No ice, please.": {
+        "text": "Mai peng.",
+        "aliases": [
+          "Mai beng",
+          "Mai peng lah",
+          "Mai lok peng",
+          "Mai lok beng"
+        ]
+      },
+      "A glass of water, please.": {
+        "text": "Chit pue chui.",
+        "aliases": [
+          "Jit puey zui",
+          "Chit pui chui",
+          "Chit puey chui",
+          "Chit pue zui",
+          "一杯水"
+        ]
+      },
+      "I'd like a teh tarik.": {
+        "text": "Wa ai teh tarik.",
+        "aliases": [
+          "Wa ai chit pue teh tarik",
+          "Wa ai jit puey teh tarik"
+        ]
+      },
+      "Takeaway, please.": {
+        "text": "Ta pau.",
+        "aliases": [
+          "Tapau",
+          "Ta pao",
+          "Tapao",
+          "打包"
+        ]
+      },
+      "It's delicious.": {
+        "text": "Ho chiak.",
+        "aliases": [
+          "Ho jiak",
+          "Ho chiah",
+          "Ho jia",
+          "Ho chiak ah",
+          "Ho jiak ah",
+          "Hó-chia̍h",
+          "好食"
+        ]
+      },
+      "Goodbye!": {
+        "text": "Bai bai!",
+        "aliases": [
+          "Bye bye",
+          "Baibai",
+          "拜拜"
+        ]
+      },
+      "Have you eaten?": {
+        "text": "Chiak pa boey?",
+        "aliases": [
+          "Chiak pah boey",
+          "Chiak pa bue",
+          "Chiak pa buay",
+          "Chiak pah buay",
+          "Jiak pa boey",
+          "Jiak pah boey",
+          "Jiak pah buay",
+          "Jiak pa buay",
+          "Chiah pa be",
+          "Chia̍h pá bē",
+          "Lu chiak pa boey",
+          "Lu chiak pa bue",
+          "Lu jiak pa buay",
+          "食飽未",
+          "食饱未"
+        ]
+      },
+      "I've eaten.": {
+        "text": "Wa chiak liao.",
+        "aliases": [
+          "Wa jiak liao",
+          "Wa chiak pa liao",
+          "Chiak pa liao",
+          "Chiak liao",
+          "Jiak liao",
+          "Jiak pa liao",
+          "我食矣",
+          "我食飽矣"
+        ]
+      },
+      "I haven't eaten yet.": {
+        "text": "Wa boey chiak.",
+        "aliases": [
+          "Wa boey jiak",
+          "Wa buay jiak",
+          "Wa buay chiak",
+          "Wa bue chiak",
+          "Boey chiak",
+          "Buay jiak",
+          "我未食"
+        ]
+      },
+      "Let's eat!": {
+        "text": "Lan lai chiak!",
+        "aliases": [
+          "Lan lai jiak",
+          "Lan khi chiak",
+          "Lan khee jiak",
+          "Lai chiak",
+          "Lai jiak",
+          "咱來食",
+          "咱来食"
+        ]
+      },
+      "What would you like to eat?": {
+        "text": "Lu ai chiak ha mik?",
+        "aliases": [
+          "Lu ai chiak hamik",
+          "Lu ai jiak hamik",
+          "Loo ai chiak ha mik",
+          "Lu ai jiak simi",
+          "Li ai chiah simi"
+        ]
+      },
+      "Let's go for tea.": {
+        "text": "Lan khi lim teh.",
+        "aliases": [
+          "Lan khee lim teh",
+          "Lan ki lim teh",
+          "Lan khi lim tey",
+          "咱去啉茶"
+        ]
+      },
+      "Hang on a moment.": {
+        "text": "Tan chit eh.",
+        "aliases": [
+          "Tan jit eh",
+          "Tan chit e",
+          "Tan chit eh ah",
+          "等一下"
+        ]
+      },
+      "Where are you?": {
+        "text": "Lu ti toh lok?",
+        "aliases": [
+          "Lu ti ta lok",
+          "Lu ti talok",
+          "Lu ti to lok",
+          "Loo ti ta lok",
+          "Li ti toh loh",
+          "汝佇佗落"
+        ]
+      },
+      "I'm here.": {
+        "text": "Wa ti chit peng.",
+        "aliases": [
+          "Wa ti chit beng",
+          "Wa ti chia",
+          "我佇即爿"
+        ]
+      },
+      "One packet of nasi lemak, please.": {
+        "text": "Chit pau nasi lemak.",
+        "aliases": [
+          "Jit pau nasi lemak",
+          "Nasi lemak chit pau",
+          "Chit bao nasi lemak"
+        ]
+      },
+      "One plate of char kuey teow, please.": {
+        "text": "Chit pua char koay teow.",
+        "aliases": [
+          "Char koay teow chit pua",
+          "Chit pua char kuey teow",
+          "Jit pua char koey teow",
+          "Chit pua char kway teow"
+        ]
+      },
+      "One plate of chicken rice, please.": {
+        "text": "Chit pua kay pui.",
+        "aliases": [
+          "Jit pua kay pnui",
+          "Kay pui chit pua",
+          "Chit pua kay pnui",
+          "Chit pua ke png",
+          "一盤雞飯",
+          "一盘鸡饭"
+        ]
+      },
+      "No added sugar, please.": {
+        "text": "Mai lok thng.",
+        "aliases": [
+          "Mai lok tng",
+          "Mai loh thng",
+          "Mai loh tng",
+          "莫落糖"
+        ]
+      },
+      "One iced Milo, please.": {
+        "text": "Chit pue Milo peng.",
+        "aliases": [
+          "Jit puey Milo peng",
+          "Chit puey Milo peng",
+          "Milo peng chit pue"
+        ]
+      },
+      "One black coffee without sugar, please.": {
+        "text": "Chit pue kopi O kosong.",
+        "aliases": [
+          "Chit pue kopi O mai thng",
+          "Jit puey kopi O kosong",
+          "Kopi O kosong chit pue"
+        ]
+      }
+    }
+  },
+  {
+    "label": "Teochew (潮州話)",
+    "code": "nan-x-teochew",
+    "locale": "nan-MY-x-teochew",
+    "cloudVoice": "",
+    "keywords": "Chinese dialect Malaysia 潮州话 潮汕話 潮汕话 潮语 潮語 Teo Chew Teo-chew Chaozhou Chao Zhou Chiuchow Teochiu Tiociu",
+    "phrases": {
+      "Hello!": {
+        "text": "Le ho!",
+        "aliases": [
+          "汝好",
+          "你好",
+          "Lu ho",
+          "Ler ho",
+          "Leu ho",
+          "Li ho",
+          "le2 ho2"
+        ]
+      },
+      "Good morning!": {
+        "text": "Za!",
+        "aliases": [
+          "早",
+          "Za an",
+          "Za uan",
+          "za2"
+        ]
+      },
+      "Good night!": {
+        "text": "Mung uan!",
+        "aliases": [
+          "晚安",
+          "Mung wan",
+          "mung2 uan1"
+        ]
+      },
+      "How are you?": {
+        "text": "Le ho mo?",
+        "aliases": [
+          "汝好孬",
+          "你好孬",
+          "Lu ho mo",
+          "Ler ho mo",
+          "Leu ho mo",
+          "le2 ho2 mo2"
+        ]
+      },
+      "I'm fine, thank you.": {
+        "text": "Ua ho, sia sia.",
+        "aliases": [
+          "我好謝謝",
+          "我好谢谢",
+          "Wa ho sia sia",
+          "Ua ho zoi sia",
+          "Wa ho joi sia"
+        ]
+      },
+      "What's your name?": {
+        "text": "Le mia mih gai?",
+        "aliases": [
+          "汝名乜個",
+          "汝名乜个",
+          "Leu mia mih gai",
+          "Lu mia mih gai",
+          "Le gie mih mia",
+          "汝叫乜名"
+        ]
+      },
+      "Thank you.": {
+        "text": "Sia sia.",
+        "aliases": [
+          "謝謝",
+          "谢谢",
+          "Gam sia",
+          "Kam sia",
+          "感謝",
+          "感谢",
+          "sia7 sia7",
+          "gam2 sia7"
+        ]
+      },
+      "Thank you very much.": {
+        "text": "Zoi sia.",
+        "aliases": [
+          "㩼謝",
+          "㩼谢",
+          "濟謝",
+          "济谢",
+          "Joi sia",
+          "Zoi sia le",
+          "Zoi sia lu",
+          "Zoi zoi sia",
+          "zoi7 sia7"
+        ]
+      },
+      "You're welcome.": {
+        "text": "Miang keh ki.",
+        "aliases": [
+          "免客氣",
+          "免客气",
+          "Meng keh ki",
+          "Mai keh ki",
+          "勿客氣",
+          "勿客气",
+          "Mieng keh ki",
+          "Mian keh ki",
+          "miang2 keh4 ki3"
+        ]
+      },
+      "I'm sorry.": {
+        "text": "Dui m zu.",
+        "aliases": [
+          "對唔住",
+          "对唔住",
+          "Dui m ju",
+          "Tui m zu",
+          "Dui m zhu",
+          "dui3 m6 zu6"
+        ]
+      },
+      "Excuse me.": {
+        "text": "Mo i se.",
+        "aliases": [
+          "孬意思",
+          "Mo i seu",
+          "Pai se",
+          "Pai seh",
+          "歹勢",
+          "歹势",
+          "mo2 i3 se3"
+        ]
+      },
+      "It's okay.": {
+        "text": "Bho siang gang.",
+        "aliases": [
+          "無相干",
+          "无相干",
+          "Bo siang gang",
+          "Bo siang kang"
+        ]
+      },
+      "No problem.": {
+        "text": "Bho mung doi.",
+        "aliases": [
+          "無問題",
+          "无问题",
+          "Bo mung doi",
+          "Bo mng toi"
+        ]
+      },
+      "Yes.": {
+        "text": "Si.",
+        "aliases": [
+          "是",
+          "Si ah",
+          "si6"
+        ]
+      },
+      "No.": {
+        "text": "M si.",
+        "aliases": [
+          "唔是",
+          "毋是",
+          "M si ah",
+          "m6 si6"
+        ]
+      },
+      "Okay.": {
+        "text": "Ho.",
+        "aliases": [
+          "好",
+          "Ho ah",
+          "ho2"
+        ]
+      },
+      "I understand.": {
+        "text": "Ua tian u.",
+        "aliases": [
+          "我聽有",
+          "我听有",
+          "Wa tian u",
+          "Wa tia u",
+          "Ua tia u"
+        ]
+      },
+      "I don't understand.": {
+        "text": "Ua tian bho.",
+        "aliases": [
+          "我聽無",
+          "我听无",
+          "Wa tian bho",
+          "Wa tia bo",
+          "Ua tia bo",
+          "Ua tian bo"
+        ]
+      },
+      "I don't know.": {
+        "text": "Ua m zai.",
+        "aliases": [
+          "我唔知",
+          "我毋知",
+          "Wa m zai",
+          "Ua m jai",
+          "ua2 m6 zai1"
+        ]
+      },
+      "Please wait a moment.": {
+        "text": "Cia dang zeg e.",
+        "aliases": [
+          "請等一下",
+          "请等一下",
+          "Cian dang zeg e",
+          "Chia tang chek eh"
+        ]
+      },
+      "Do you speak English?": {
+        "text": "Le oi hiao dan Eng bhung a bhoi?",
+        "aliases": [
+          "汝會曉呾英文呀袂",
+          "汝会晓呾英文呀袂",
+          "Le oi hiao dan Eng bhung bho",
+          "Lu oi hiao dan Eng bung bo"
+        ]
+      },
+      "Can you help me?": {
+        "text": "Le oi sie hu ua a bhoi?",
+        "aliases": [
+          "汝會相輔我呀袂",
+          "汝会相辅我呀袂",
+          "Le oi sie hu ua bho"
+        ]
+      },
+      "Where is the restroom, please?": {
+        "text": "Cia mung ce so do di go?",
+        "aliases": [
+          "請問廁所在底塊",
+          "请问厕所在底块",
+          "Cian mung ce so do di go",
+          "Chia mung che so to ti ko"
+        ]
+      },
+      "Where is the toilet?": {
+        "text": "Ce so do di go?",
+        "aliases": [
+          "廁所在底塊",
+          "厕所在底块",
+          "廁所在哋塊",
+          "Che so to ti ko",
+          "ce3 so2 do6 di7 go3"
+        ]
+      },
+      "Where is the bathroom?": {
+        "text": "Ek ben do di go?",
+        "aliases": [
+          "浴棚在底塊",
+          "浴棚在底块",
+          "Ek ben do ti ko"
+        ]
+      },
+      "Where is the train station?": {
+        "text": "Hue cia zam do di go?",
+        "aliases": [
+          "火車站在底塊",
+          "火车站在底块",
+          "Hue chia zam do di go",
+          "Hue chia cham to ti ko"
+        ]
+      },
+      "How long will it take?": {
+        "text": "Ai rieh gu?",
+        "aliases": [
+          "愛若久",
+          "爱若久",
+          "Ai rioh gu",
+          "Ai yioh gu",
+          "Rieh gu"
+        ]
+      },
+      "What time is it?": {
+        "text": "Gui diam?",
+        "aliases": [
+          "幾點",
+          "几点",
+          "Kui tiam",
+          "Gui diam zeng",
+          "Ze zung gui diam",
+          "這陣幾點",
+          "这阵几点",
+          "gui2 diam2"
+        ]
+      },
+      "Hello, how much is this?": {
+        "text": "Le ho, cia mung zi gai rieh zoi zin?",
+        "aliases": [
+          "汝好請問只個若濟錢",
+          "汝好请问只个若济钱",
+          "Le ho cia mung zi gai gui kou"
+        ]
+      },
+      "How much is this?": {
+        "text": "Zi gai rieh zoi zin?",
+        "aliases": [
+          "只個若濟錢",
+          "只个若济钱",
+          "只個偌㩼錢",
+          "只个偌㩼钱",
+          "Zi gai gui kou",
+          "只個幾箍",
+          "只个几箍",
+          "Ji gai gui kou",
+          "Ji gai yioh joi lui",
+          "Zi gai rieh zoi lui",
+          "Zi gai rioh zoi zin",
+          "Zi gai rioh zoi lui"
+        ]
+      },
+      "How much?": {
+        "text": "Rieh zoi zin?",
+        "aliases": [
+          "若濟錢",
+          "若济钱",
+          "偌㩼錢",
+          "偌㩼钱",
+          "Rieh zoi lui",
+          "Rieh zoi",
+          "Yioh joi lui",
+          "Gui kou",
+          "幾箍",
+          "几箍",
+          "rieh8 zoi7 zin5",
+          "Rioh zoi zin",
+          "Rioh zoi lui"
+        ]
+      },
+      "How much is it?": {
+        "text": "Ai rieh zoi zin?",
+        "aliases": [
+          "愛若濟錢",
+          "爱若济钱",
+          "Ai rieh zoi lui",
+          "Ai gui kou"
+        ]
+      },
+      "It's too expensive.": {
+        "text": "Kah gui!",
+        "aliases": [
+          "佮貴",
+          "佮贵",
+          "Kah gue gui",
+          "Kah kui"
+        ]
+      },
+      "I'll take this one.": {
+        "text": "Ua ai zi gai.",
+        "aliases": [
+          "我愛只個",
+          "我爱只个",
+          "Ua ain zi gai",
+          "Wa ai ji gai",
+          "Ua ai ji gai"
+        ]
+      },
+      "I'm vegetarian.": {
+        "text": "Ua ziah ze.",
+        "aliases": [
+          "我食齋",
+          "我食斋",
+          "Wa jiah ze",
+          "Ua jiah ze"
+        ]
+      },
+      "A glass of water, please.": {
+        "text": "Zeg bue zui.",
+        "aliases": [
+          "一杯水",
+          "Zek bue zui",
+          "Jek bue jui",
+          "Chek bue chui"
+        ]
+      },
+      "For here, please.": {
+        "text": "Do zi go ziah.",
+        "aliases": [
+          "在只塊食",
+          "在只块食",
+          "Do ji go jiah",
+          "To ji ko jia"
+        ]
+      },
+      "Takeaway, please.": {
+        "text": "Pah bao.",
+        "aliases": [
+          "打包",
+          "Pak bao",
+          "Pa bao",
+          "Pah pao",
+          "Tapau",
+          "Ta pau",
+          "pah4 bao1"
+        ]
+      },
+      "It's delicious.": {
+        "text": "Ho ziah!",
+        "aliases": [
+          "好食",
+          "Ho jiah",
+          "Ho jia",
+          "Ho chia",
+          "ho2 ziah8"
+        ]
+      },
+      "Be careful.": {
+        "text": "Siou sim.",
+        "aliases": [
+          "小心",
+          "Siao sim",
+          "Siu sim"
+        ]
+      },
+      "Goodbye!": {
+        "text": "Zai gieng!",
+        "aliases": [
+          "再見",
+          "再见",
+          "Zai gian",
+          "Zai gin",
+          "zai3 gieng3",
+          "Zai giang"
+        ]
+      },
+      "Have you eaten?": {
+        "text": "Le ziah ba lou bhue?",
+        "aliases": [
+          "汝食飽𡀔未",
+          "汝食飽未",
+          "汝食饱未",
+          "食飽未",
+          "食饱未",
+          "食飯未",
+          "食饭未",
+          "Le ziah ba bhue",
+          "Le ziah bung bhue",
+          "Lu jia ba bue",
+          "Lu jiak ba bue",
+          "Jia ba bue",
+          "Jiak ba bue",
+          "Ziah ba bhue",
+          "Leu jiah beung ho bhue",
+          "le2 ziah8 ba2 lou7 bhue7",
+          "ziah8 ba2 bhue7"
+        ]
+      },
+      "I've eaten.": {
+        "text": "Ua ziah liao.",
+        "aliases": [
+          "我食了",
+          "我食飽了",
+          "我食饱了",
+          "Wa jia liao",
+          "Wa jiak liao",
+          "Ua ziah ba liao",
+          "Ua jiah ho ou"
+        ]
+      },
+      "I haven't eaten yet.": {
+        "text": "Ua bhue ziah.",
+        "aliases": [
+          "我未食",
+          "Wa bue jia",
+          "Wa bue jiak",
+          "Ua bhue jiah"
+        ]
+      },
+      "Let's eat!": {
+        "text": "Nang lai ziah bung!",
+        "aliases": [
+          "俺來食飯",
+          "俺来食饭",
+          "Nang lai jiah bung",
+          "Lai ziah bung"
+        ]
+      },
+      "What would you like to eat?": {
+        "text": "Le ai ziah mih gai?",
+        "aliases": [
+          "汝愛食乜個",
+          "汝爱食乜个",
+          "Lu ai jia mih gai",
+          "Le ai ziah mih",
+          "Leu ain jiah mih gai"
+        ]
+      },
+      "Hang on a moment.": {
+        "text": "Dang zeg e.",
+        "aliases": [
+          "等一下",
+          "Dang zek e",
+          "Tang chek eh",
+          "dang2 zeg8 e7"
+        ]
+      },
+      "Take your time.": {
+        "text": "Mang mang lai.",
+        "aliases": [
+          "慢慢來",
+          "慢慢来",
+          "Man man lai"
+        ]
+      },
+      "Where are you?": {
+        "text": "Le do di go?",
+        "aliases": [
+          "汝在底塊",
+          "汝在底块",
+          "汝在哋塊",
+          "Leu do di go",
+          "Lu do di go",
+          "Lu to ti ko",
+          "le2 do6 di7 go3"
+        ]
+      },
+      "I'm here.": {
+        "text": "Ua do zi go.",
+        "aliases": [
+          "我在只塊",
+          "我在只块",
+          "Wa do ji go",
+          "Wa to ji ko"
+        ]
+      },
+      "Really?": {
+        "text": "U ian bho?",
+        "aliases": [
+          "有影無",
+          "有影无",
+          "U ian bo",
+          "U ia bo",
+          "Wu ia bo"
+        ]
+      },
+      "How much is it altogether?": {
+        "text": "Long zong rieh zoi zin?",
+        "aliases": [
+          "攏總若濟錢",
+          "拢总若济钱",
+          "Long zong rieh zoi lui",
+          "Long zong gui kou"
+        ]
+      },
+      "Please speak louder.": {
+        "text": "Cia dan dua sian.",
+        "aliases": [
+          "請呾大聲",
+          "请呾大声",
+          "Cian dan dua sian",
+          "Chia dan tua sia"
+        ]
+      }
+    }
+  },
+  {
+    "label": "Hakka (客家話)",
+    "code": "hak",
+    "locale": "hak-MY",
+    "cloudVoice": "",
+    "keywords": "Chinese dialect Malaysia 客家话 客語 客语 客家 Hakka Khek Hak Ka Kejia",
+    "phrases": {
+      "Hello!": {
+        "text": "Ngi hau!",
+        "aliases": [
+          "Ngi ho",
+          "Ngi hao",
+          "你好"
+        ]
+      },
+      "Good morning!": {
+        "text": "Zau!",
+        "aliases": [
+          "早",
+          "Zau on",
+          "早安",
+          "Zao",
+          "zau3"
+        ],
+        "audio": "hak_zau3.mp3"
+      },
+      "Good night!": {
+        "text": "Man on!",
+        "aliases": [
+          "晚安",
+          "Man an",
+          "Wan on",
+          "man1 on1"
+        ],
+        "audio": "hak_man1_on1.mp3"
+      },
+      "How are you?": {
+        "text": "Ngi hau mau?",
+        "aliases": [
+          "Ngi ho mo",
+          "Ngi hau mo",
+          "Ngi hau ma",
+          "Ngi ho ma",
+          "你好冇",
+          "你好無",
+          "你好嗎",
+          "你好无",
+          "你好吗"
+        ]
+      },
+      "I'm fine, thank you.": {
+        "text": "Ngai dong hau, do cia.",
+        "aliases": [
+          "Ngai dong ho do chia",
+          "厓當好，多謝",
+          "𠊎當好，多謝",
+          "𠊎当好，多谢"
+        ]
+      },
+      "What's your name?": {
+        "text": "Ngi giau mak gai miang?",
+        "aliases": [
+          "你叫乜介名",
+          "Ngi kiau mak gai miang",
+          "Ngi giau mak ge miang"
+        ]
+      },
+      "Thank you.": {
+        "text": "Do cia.",
+        "aliases": [
+          "多謝",
+          "多谢",
+          "Do chia",
+          "To chia",
+          "To chhia",
+          "Do siah",
+          "Do cia ngi",
+          "多謝你",
+          "多谢你",
+          "do1 cia4"
+        ],
+        "audio": "hak_do1_cia4.mp3"
+      },
+      "Thank you very much.": {
+        "text": "Dong do cia ngi.",
+        "aliases": [
+          "當多謝你",
+          "当多谢你",
+          "Dong do chia ngi"
+        ]
+      },
+      "You're welcome.": {
+        "text": "M su hak hi.",
+        "aliases": [
+          "唔使客氣",
+          "唔使客气",
+          "毋使客氣",
+          "毋使客气",
+          "M sai hak hi",
+          "M sii hak hi",
+          "m1 su3 hak5 hi4"
+        ],
+        "audio": "hak_m1_su3_hak5_hi4.mp3"
+      },
+      "I'm sorry.": {
+        "text": "Dui m hi.",
+        "aliases": [
+          "對唔起",
+          "对唔起",
+          "對毋起",
+          "对毋起",
+          "Tui m hi"
+        ]
+      },
+      "Excuse me.": {
+        "text": "M hau yi su.",
+        "aliases": [
+          "唔好意思",
+          "毋好意思",
+          "M ho yi si",
+          "M hau yi si",
+          "m1 hau3 yi4 su1"
+        ],
+        "audio": "hak_m1_hau3_yi4_su1.mp3"
+      },
+      "It's okay.": {
+        "text": "Mau su.",
+        "aliases": [
+          "冇事",
+          "無事",
+          "无事",
+          "Mo su",
+          "Mo sii",
+          "mau2 su4"
+        ],
+        "audio": "hak_mau2_su4.mp3"
+      },
+      "No problem.": {
+        "text": "Mau mun ti.",
+        "aliases": [
+          "冇問題",
+          "冇问题",
+          "無問題",
+          "无问题",
+          "Mo mun ti",
+          "mau2 mun4 ti2"
+        ],
+        "audio": "hak_mau2_mun4_ti2.mp3"
+      },
+      "Yes.": {
+        "text": "He.",
+        "aliases": [
+          "係",
+          "系",
+          "He a",
+          "係呀",
+          "系呀",
+          "he4"
+        ],
+        "audio": "hak_he4.mp3"
+      },
+      "No.": {
+        "text": "M he.",
+        "aliases": [
+          "唔係",
+          "唔系",
+          "毋係",
+          "毋系",
+          "m1 he4"
+        ],
+        "audio": "hak_m1_he4.mp3"
+      },
+      "Okay.": {
+        "text": "Hau.",
+        "aliases": [
+          "好",
+          "Ho",
+          "Hau la",
+          "好喇",
+          "hau3"
+        ],
+        "audio": "hak_hau3.mp3"
+      },
+      "Sure.": {
+        "text": "Det.",
+        "aliases": [
+          "得",
+          "Det a",
+          "得呀",
+          "Tet",
+          "det5"
+        ],
+        "audio": "hak_det5.mp3"
+      },
+      "I understand.": {
+        "text": "Ngai min pak.",
+        "aliases": [
+          "厓明白",
+          "𠊎明白",
+          "Ngai min pet",
+          "Ngai min bak"
+        ]
+      },
+      "I don't understand.": {
+        "text": "Ngai m min pak.",
+        "aliases": [
+          "厓唔明白",
+          "𠊎毋明白",
+          "Ngai m min pet",
+          "Ngai m min bak",
+          "M min pak",
+          "唔明白",
+          "毋明白"
+        ]
+      },
+      "I don't know.": {
+        "text": "Ngai m di.",
+        "aliases": [
+          "M di",
+          "Ngai m ti",
+          "M ti",
+          "厓唔知",
+          "𠊎毋知",
+          "毋知",
+          "唔知"
+        ]
+      },
+      "Please say that again.": {
+        "text": "Ciang zai gong yit bai.",
+        "aliases": [
+          "請再講一擺",
+          "请再讲一摆",
+          "Ciang zai gong yit cu",
+          "請再講一次",
+          "请再讲一次"
+        ]
+      },
+      "Please wait a moment.": {
+        "text": "Ciang den yit ha.",
+        "aliases": [
+          "請等一下",
+          "请等一下",
+          "Chiang den yit ha"
+        ]
+      },
+      "Do you speak English?": {
+        "text": "Ngi voi m voi gong Yin vun?",
+        "aliases": [
+          "你會唔會講英文",
+          "你会唔会讲英文",
+          "你會毋會講英文",
+          "你会毋会讲英文"
+        ]
+      },
+      "Do you speak Mandarin?": {
+        "text": "Ngi voi m voi gong Pu tung va?",
+        "aliases": [
+          "你會唔會講普通話",
+          "你会唔会讲普通话",
+          "你會毋會講普通話",
+          "你会毋会讲普通话"
+        ]
+      },
+      "Do you speak Cantonese?": {
+        "text": "Ngi voi m voi gong Gong dung va?",
+        "aliases": [
+          "你會唔會講廣東話",
+          "你会唔会讲广东话",
+          "你會毋會講廣東話",
+          "你会毋会讲广东话"
+        ]
+      },
+      "Where is the restroom, please?": {
+        "text": "Ciang mun se siu gan coi lai li?",
+        "aliases": [
+          "請問洗手間在哪裏",
+          "请问洗手间在哪里",
+          "請問洗手間在哪裡"
+        ]
+      },
+      "Where is the toilet?": {
+        "text": "Ci so coi lai li?",
+        "aliases": [
+          "廁所在哪裏",
+          "厕所在哪里",
+          "廁所在哪裡"
+        ]
+      },
+      "Where is the bathroom?": {
+        "text": "Se siu gan coi lai li?",
+        "aliases": [
+          "洗手間在哪裏",
+          "洗手间在哪里",
+          "洗手間在哪裡"
+        ]
+      },
+      "Go straight ahead.": {
+        "text": "Yit cit hang.",
+        "aliases": [
+          "一直行",
+          "Yit chit hang"
+        ]
+      },
+      "Turn left.": {
+        "text": "Zon zo.",
+        "aliases": [
+          "轉左",
+          "转左",
+          "左轉",
+          "左转",
+          "Zo zon",
+          "zon4 zo3"
+        ],
+        "audio": "hak_zon4_zo3.mp3"
+      },
+      "Turn right.": {
+        "text": "Zon yiu.",
+        "aliases": [
+          "轉右",
+          "转右",
+          "右轉",
+          "右转",
+          "Yiu zon",
+          "zon4 yiu4"
+        ],
+        "audio": "hak_zon4_yiu4.mp3"
+      },
+      "What time is it?": {
+        "text": "Ngia ha gi diam?",
+        "aliases": [
+          "這下幾點",
+          "这下几点",
+          "Gi diam",
+          "幾點",
+          "几点"
+        ]
+      },
+      "Hello, how much is this?": {
+        "text": "Ngi hau, ciang mun ngia zak git do cien?",
+        "aliases": [
+          "你好，請問這隻幾多錢",
+          "你好，请问这只几多钱"
+        ]
+      },
+      "How much is this?": {
+        "text": "Ngia zak git do cien?",
+        "aliases": [
+          "這隻幾多錢",
+          "这只几多钱",
+          "Ngia zak gi do cien",
+          "Ngia zak git do chien"
+        ]
+      },
+      "How much?": {
+        "text": "Git do?",
+        "aliases": [
+          "幾多",
+          "几多",
+          "幾多錢",
+          "几多钱",
+          "Gi do",
+          "Git do cien",
+          "Git do chien",
+          "Gi do cien",
+          "Gi do chien",
+          "Ki to chhien",
+          "git5 do1"
+        ],
+        "audio": "hak_git5_do1.mp3"
+      },
+      "How much is it?": {
+        "text": "Oi git do cien?",
+        "aliases": [
+          "愛幾多錢",
+          "爱几多钱",
+          "Oi gi do cien",
+          "Oi gi do chien"
+        ]
+      },
+      "It's too expensive.": {
+        "text": "Tet go gui.",
+        "aliases": [
+          "忒過貴",
+          "忒过贵",
+          "Tai gui",
+          "太貴",
+          "太贵"
+        ]
+      },
+      "Less sugar, please.": {
+        "text": "Sau tong.",
+        "aliases": [
+          "少糖",
+          "Sau dit tong",
+          "少滴糖"
+        ]
+      },
+      "No ice, please.": {
+        "text": "M oi ben.",
+        "aliases": [
+          "唔愛冰",
+          "唔爱冰",
+          "毋愛冰",
+          "毋爱冰",
+          "M oi bing"
+        ]
+      },
+      "A glass of water, please.": {
+        "text": "Ciang bin ngai yit bui sui.",
+        "aliases": [
+          "請分厓一杯水",
+          "请分厓一杯水",
+          "請分𠊎一杯水",
+          "请分𠊎一杯水"
+        ]
+      },
+      "Takeaway, please.": {
+        "text": "Da bau.",
+        "aliases": [
+          "打包",
+          "Ta pau",
+          "Tapau",
+          "Da bao",
+          "Dabao",
+          "Ta bao",
+          "da3 bau1"
+        ],
+        "audio": "hak_da3_bau1.mp3"
+      },
+      "It's delicious.": {
+        "text": "Hau sit.",
+        "aliases": [
+          "好食",
+          "Ho sit",
+          "Hau hau sit",
+          "好好食",
+          "hau3 sit6"
+        ],
+        "audio": "hak_hau3_sit6.mp3"
+      },
+      "Be careful.": {
+        "text": "Siau sim.",
+        "aliases": [
+          "小心",
+          "Siu sim",
+          "Seu sim",
+          "siau3 sim1"
+        ],
+        "audio": "hak_siau3_sim1.mp3"
+      },
+      "Goodbye!": {
+        "text": "Zai fui!",
+        "aliases": [
+          "再會",
+          "再会",
+          "Zai gien",
+          "再見",
+          "再见",
+          "zai4 fui4"
+        ],
+        "audio": "hak_zai4_fui4.mp3"
+      },
+      "Have you eaten?": {
+        "text": "Sit bau vui?",
+        "aliases": [
+          "食飽未",
+          "食饱未",
+          "食飽吂",
+          "食饱吂",
+          "Sit bau mang",
+          "Sit pau mang",
+          "Sit fan mang",
+          "Ngi sit fan mang",
+          "Ngi sit bau mang",
+          "Ngi sit bau vui",
+          "食飯吂",
+          "食饭吂",
+          "你食飽未",
+          "你食饱未",
+          "你食飯吂",
+          "你食饭吂",
+          "sit6 bau3 vui4"
+        ],
+        "audio": "hak_sit6_bau3_vui4.mp3"
+      },
+      "I've eaten.": {
+        "text": "Sit go fan.",
+        "aliases": [
+          "食過飯",
+          "食过饭",
+          "Ngai sit go fan",
+          "厓食過飯",
+          "𠊎食過飯",
+          "sit6 go4 fan4"
+        ],
+        "audio": "hak_sit6_go4_fan4.mp3"
+      },
+      "I haven't eaten yet.": {
+        "text": "Vui sit.",
+        "aliases": [
+          "未食",
+          "吂食",
+          "Mang sit",
+          "Ngai mang sit",
+          "Ngai vui sit",
+          "𠊎吂食",
+          "厓未食",
+          "vui4 sit6"
+        ],
+        "audio": "hak_vui4_sit6.mp3"
+      },
+      "What would you like to eat?": {
+        "text": "Ngi oi sit mak gai?",
+        "aliases": [
+          "你愛食乜介",
+          "你爱食乜介",
+          "Ngi oi sit mak ge"
+        ]
+      },
+      "Hang on a moment.": {
+        "text": "Den ha.",
+        "aliases": [
+          "等下",
+          "Den yit ha",
+          "等一下",
+          "den3 ha4"
+        ],
+        "audio": "hak_den3_ha4.mp3"
+      },
+      "No hurry.": {
+        "text": "M su gip.",
+        "aliases": [
+          "唔使急",
+          "毋使急",
+          "M sai gip"
+        ]
+      },
+      "Where are you?": {
+        "text": "Ngi coi lai li?",
+        "aliases": [
+          "你在哪裏",
+          "你在哪里",
+          "你在哪裡"
+        ]
+      },
+      "I'm here.": {
+        "text": "Ngai coi ngia li.",
+        "aliases": [
+          "厓在這裏",
+          "厓在这里",
+          "𠊎在這裡",
+          "𠊎在这里"
+        ]
+      },
+      "Really?": {
+        "text": "Zin he?",
+        "aliases": [
+          "真係",
+          "真系",
+          "zin1 he4"
+        ],
+        "audio": "hak_zin1_he4.mp3"
+      },
+      "Less rice, please.": {
+        "text": "Sau dit fan.",
+        "aliases": [
+          "少滴飯",
+          "少滴饭",
+          "Sau fan",
+          "少飯",
+          "少饭"
+        ]
+      },
+      "Extra rice, please.": {
+        "text": "Ga fan.",
+        "aliases": [
+          "加飯",
+          "加饭",
+          "Do dit fan",
+          "多滴飯",
+          "多滴饭"
+        ]
+      },
+      "Less sweet, please.": {
+        "text": "Sau tiam.",
+        "aliases": [
+          "少甜",
+          "Sau dit tiam",
+          "少滴甜",
+          "sau3 tiam2"
+        ],
+        "audio": "hak_sau3_tiam2.mp3"
+      },
+      "No added sugar, please.": {
+        "text": "M oi ga tong.",
+        "aliases": [
+          "唔愛加糖",
+          "唔爱加糖",
+          "毋愛加糖",
+          "毋爱加糖"
+        ]
+      },
+      "Less ice, please.": {
+        "text": "Sau ben.",
+        "aliases": [
+          "少冰",
+          "Sau dit ben",
+          "少滴冰",
+          "Sau bing"
+        ]
+      },
+      "How much is it altogether?": {
+        "text": "Kiung zung git do cien?",
+        "aliases": [
+          "共總幾多錢",
+          "共总几多钱",
+          "Kiung zung gi do cien"
+        ]
+      },
+      "Is there a discount?": {
+        "text": "Yiu mau ziet?",
+        "aliases": [
+          "有冇折",
+          "有無折",
+          "有无折",
+          "Yiu mo ziet",
+          "yiu1 mau2 ziet5"
+        ],
+        "audio": "hak_yiu1_mau2_ziet5.mp3"
+      }
+    }
+  },
+  {
+    "label": "Hainanese (海南話)",
+    "code": "hnm",
+    "locale": "hnm-MY",
+    "cloudVoice": "",
+    "keywords": "Chinese dialect Malaysia 海南话 海南 閩瓊语 琼语 瓊語 Hainan Hainam Hailam Hainan Min Hainanese Hainanhua",
+    "phrases": {
+      "Hello!": {
+        "text": "Dhu hho!",
+        "aliases": [
+          "dhu3 hho3",
+          "du ho",
+          "dhu ho",
+          "lu ho",
+          "lu hho",
+          "lu3 hho3",
+          "你好",
+          "汝好"
+        ]
+      },
+      "Good morning!": {
+        "text": "Da zio hho!",
+        "aliases": [
+          "da3 zio1 hho3",
+          "da zio ho",
+          "早上好"
+        ]
+      },
+      "How are you?": {
+        "text": "Dhu hho vo?",
+        "aliases": [
+          "dhu3 hho3 vo2",
+          "dhu ho vo",
+          "du ho vo",
+          "lu ho vo",
+          "你好无",
+          "你好無"
+        ]
+      },
+      "I'm fine, thank you.": {
+        "text": "Nong hho, dia dia.",
+        "aliases": [
+          "nong3 hho3 dia5 dia5",
+          "ghua hho dia dia",
+          "nong ho dia dia"
+        ]
+      },
+      "What's your name?": {
+        "text": "Dhu gio mi mia?",
+        "aliases": [
+          "dhu3 gio4 mi6 mia2",
+          "du gio mi mia",
+          "lu gio mi mia",
+          "你叫什么名",
+          "你叫什麼名"
+        ]
+      },
+      "Nice to meet you.": {
+        "text": "Zin hhua hhi vad dhu.",
+        "aliases": [
+          "zin1 hhua1 hhi3 vad7 dhu3",
+          "zin hua hi vad du",
+          "真欢喜识你",
+          "真歡喜識你"
+        ]
+      },
+      "Where are you from?": {
+        "text": "Dhu di dde nang?",
+        "aliases": [
+          "dhu3 di5 dde4 nang2",
+          "dhu dde nang",
+          "du di de nang",
+          "你是哪人",
+          "你哪人"
+        ]
+      },
+      "I'm from Malaysia.": {
+        "text": "Nong di Ma Lai Ddai A nang.",
+        "aliases": [
+          "nong3 di5 ma2 lai2 ddai1 a1 nang2",
+          "ghua di ma lai ddai a nang",
+          "nong di malaysia nang",
+          "侬是马来西亚人",
+          "儂是馬來西亞人"
+        ]
+      },
+      "Thank you.": {
+        "text": "Dia dia.",
+        "aliases": [
+          "dia5 dia5",
+          "diadia",
+          "dia dia dhu",
+          "dia dia du",
+          "diah diah",
+          "谢谢",
+          "謝謝"
+        ]
+      },
+      "You're welcome.": {
+        "text": "Vo he hui.",
+        "aliases": [
+          "vo2 he6 hui4",
+          "vo he hui ah",
+          "无客气",
+          "無客氣"
+        ]
+      },
+      "I'm sorry.": {
+        "text": "Dui vo hi.",
+        "aliases": [
+          "dui4 vo2 hi3",
+          "ddui vo hi",
+          "对无起",
+          "對無起"
+        ]
+      },
+      "Yes.": {
+        "text": "Di.",
+        "aliases": [
+          "di5",
+          "di a",
+          "是"
+        ]
+      },
+      "No.": {
+        "text": "Vo di.",
+        "aliases": [
+          "vo2 di5",
+          "无是",
+          "無是"
+        ]
+      },
+      "Okay.": {
+        "text": "Hho.",
+        "aliases": [
+          "hho3",
+          "ho",
+          "好"
+        ]
+      },
+      "Sure.": {
+        "text": "Do ddid.",
+        "aliases": [
+          "do6 ddid7",
+          "do ddid a",
+          "do did",
+          "do did ah",
+          "做得"
+        ]
+      },
+      "I don't know.": {
+        "text": "Nong vo dai.",
+        "aliases": [
+          "nong3 vo2 dai1",
+          "ghua vo dai",
+          "vo dai",
+          "侬无知",
+          "儂無知"
+        ]
+      },
+      "Do you speak English?": {
+        "text": "Dhu vad gong Eng Vun vo?",
+        "aliases": [
+          "dhu3 vad7 gong3 eng1 vun2 vo2",
+          "du vad gong eng vun vo",
+          "你识讲英文无",
+          "你識講英文無"
+        ]
+      },
+      "Do you speak Mandarin?": {
+        "text": "Dhu vad gong Hhua Yi vo?",
+        "aliases": [
+          "dhu3 vad7 gong3 hhua1 yi2 vo2",
+          "du vad gong hua yi vo",
+          "你识讲华语无",
+          "你識講華語無"
+        ]
+      },
+      "Do you speak Malay?": {
+        "text": "Dhu vad gong Ma Lai Yi vo?",
+        "aliases": [
+          "dhu3 vad7 gong3 ma2 lai2 yi2 vo2",
+          "du vad gong ma lai yi vo",
+          "你识讲马来语无",
+          "你識講馬來語無"
+        ]
+      },
+      "I want to go to Kuala Lumpur.": {
+        "text": "Nong ve hu Gid Long Po.",
+        "aliases": [
+          "nong3 ve6 hu4 gid7 long2 po1",
+          "ghua ve hu gid long po",
+          "nong ve hu kl",
+          "侬要去吉隆坡",
+          "儂要去吉隆坡"
+        ]
+      },
+      "What time is it?": {
+        "text": "Yia na gui diam?",
+        "aliases": [
+          "yia2 na1 gui3 diam3",
+          "gui diam",
+          "现在几点",
+          "現在幾點"
+        ]
+      },
+      "Hello, how much is this?": {
+        "text": "Dhu hho, ze gai ua doi zi?",
+        "aliases": [
+          "dhu3 hho3 ze3 gai2 ua5 doi1 zi2",
+          "du ho ze gai ua doi zi"
+        ]
+      },
+      "How much is this?": {
+        "text": "Ze gai ua doi zi?",
+        "aliases": [
+          "ze3 gai2 ua5 doi1 zi2",
+          "ze gai ua doi",
+          "ze gai wa doi zi",
+          "这个多少钱",
+          "這個多少錢"
+        ]
+      },
+      "How much?": {
+        "text": "Ua doi?",
+        "aliases": [
+          "ua5 doi1",
+          "wa doi",
+          "多少"
+        ]
+      },
+      "How much is it?": {
+        "text": "Ua doi zi?",
+        "aliases": [
+          "ua5 doi1 zi2",
+          "wa doi zi",
+          "多少钱",
+          "多少錢"
+        ]
+      },
+      "I'll take this one.": {
+        "text": "Voi ze gai la.",
+        "aliases": [
+          "voi3 ze3 gai2 la4",
+          "voi ze gai",
+          "买这个",
+          "買這個"
+        ]
+      },
+      "Less sugar, please.": {
+        "text": "Zio ho.",
+        "aliases": [
+          "zio3 ho2",
+          "少糖"
+        ]
+      },
+      "A glass of water, please.": {
+        "text": "Yiag ziang dui.",
+        "aliases": [
+          "yiag8 ziang1 dui3",
+          "一钟水",
+          "一鐘水"
+        ]
+      },
+      "It's delicious.": {
+        "text": "Hho zia!",
+        "aliases": [
+          "hho3 zia5",
+          "ho zia",
+          "na gu hho zia",
+          "好吃"
+        ]
+      },
+      "The bill, please.": {
+        "text": "Lao ban, diu zi.",
+        "aliases": [
+          "lao5 ban3 diu1 zi2",
+          "diu zi",
+          "老板收钱",
+          "老闆收錢"
+        ]
+      },
+      "See you tomorrow.": {
+        "text": "Hhin nua gi.",
+        "aliases": [
+          "hhin5 nua3 gi4",
+          "hin nua gi",
+          "明天见",
+          "明天見"
+        ]
+      },
+      "Goodbye!": {
+        "text": "Dai gi!",
+        "aliases": [
+          "dai4 gi4",
+          "再见",
+          "再見"
+        ]
+      },
+      "Have you eaten?": {
+        "text": "Dhu zia bui la vo?",
+        "aliases": [
+          "dhu3 zia5 bui1 la4 vo2",
+          "zia la vo",
+          "dhu zia la vo",
+          "du zia bui la vo",
+          "zia bui la vo",
+          "你吃饭了无",
+          "你吃飯了無"
+        ]
+      },
+      "I've eaten.": {
+        "text": "Zia hhu la.",
+        "aliases": [
+          "zia5 hhu1 la",
+          "zia hu la",
+          "ghua zia hhu la"
+        ]
+      },
+      "I haven't eaten yet.": {
+        "text": "Ghua vo zia lu.",
+        "aliases": [
+          "ghua3 vo2 zia5 lu",
+          "nong vo zia lu",
+          "vo zia lu"
+        ]
+      },
+      "Let's eat!": {
+        "text": "Zia bui la!",
+        "aliases": [
+          "zia5 bui1 la4",
+          "吃饭啦",
+          "吃飯啦"
+        ]
+      },
+      "What would you like to eat?": {
+        "text": "Dhu ve zia mi?",
+        "aliases": [
+          "dhu3 ve6 zia5 mi6",
+          "du ve zia mi",
+          "你要吃什么",
+          "你要吃什麼"
+        ]
+      },
+      "Let's go for tea.": {
+        "text": "Hu sue dde la ga.",
+        "aliases": [
+          "hu4 sue5 dde2 la ga",
+          "hu sue de la ga"
+        ]
+      },
+      "Where are you?": {
+        "text": "Dhu ddu dde?",
+        "aliases": [
+          "dhu3 ddu5 dde4",
+          "du du de",
+          "lu ddu dde",
+          "你在哪"
+        ]
+      },
+      "Is that possible?": {
+        "text": "Do ddid vo?",
+        "aliases": [
+          "do6 ddid7 vo2",
+          "do did vo",
+          "做得无",
+          "做得無"
+        ]
+      },
+      "May I sit here?": {
+        "text": "Nong do ddid ze ze lai vo?",
+        "aliases": [
+          "nong3 do6 ddid7 ze5 ze3 lai5 vo2",
+          "ghua do ddid ze ze lai vo"
+        ]
+      },
+      "Are there any seats left?": {
+        "text": "U hang ui vo?",
+        "aliases": [
+          "u5 hang1 ui5 vo2",
+          "hhiang u hang ui vo",
+          "有空位无",
+          "有空位無"
+        ]
+      },
+      "One plate of chicken rice, please.": {
+        "text": "Yiag pun goi bui.",
+        "aliases": [
+          "yiag8 pun5 goi1 bui1",
+          "giao nong yiag pun goi bui",
+          "一份鸡饭",
+          "一份雞飯"
+        ]
+      },
+      "Less sweet, please.": {
+        "text": "Zio ddiam.",
+        "aliases": [
+          "zio3 ddiam2",
+          "zio diam",
+          "少甜"
+        ]
+      },
+      "Less ice, please.": {
+        "text": "Zio beng.",
+        "aliases": [
+          "zio3 beng1",
+          "少冰"
+        ]
+      },
+      "A spoon, please.": {
+        "text": "Yiag gai hao geng.",
+        "aliases": [
+          "yiag8 gai2 hao2 geng1",
+          "io yiag gai hao geng lai",
+          "一个汤匙",
+          "一個湯匙"
+        ]
+      },
+      "How much is it altogether?": {
+        "text": "Yiag se ua doi zi?",
+        "aliases": [
+          "yiag8 se3 ua5 doi1 zi2",
+          "yiag se di ua doi zi",
+          "一共多少钱",
+          "一共多少錢"
+        ]
+      }
+    }
+  }
+]

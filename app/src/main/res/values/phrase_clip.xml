@@ -1,0 +1,25 @@
+<resources>
+    <string name="clip_title">%1$s pronunciation</string>
+    <string name="clip_privacy">Record with the speaker’s permission. Saved audio stays on this phone and can play aloud whenever this phrase is translated.</string>
+    <string name="clip_record">Record up to 10 seconds</string>
+    <string name="clip_stop">Stop recording</string>
+    <string name="clip_retake">Record again</string>
+    <string name="clip_preview">Listen</string>
+    <string name="clip_stop_preview">Stop audio</string>
+    <string name="clip_save">Save</string>
+    <string name="clip_replace">Replace saved audio</string>
+    <string name="clip_delete">Delete saved audio</string>
+    <string name="clip_keep">Keep</string>
+    <string name="clip_confirm">Delete</string>
+    <string name="clip_ready">Tap Record when ready.</string>
+    <string name="clip_existing">Listen to your saved audio or record a replacement.</string>
+    <string name="clip_recording">Recording… %1$d s left</string>
+    <string name="clip_draft">Listen and save, or record again. Cancel discards the new audio.</string>
+    <string name="clip_ask_delete">Permanently delete this pronunciation?</string>
+    <string name="clip_error">No audio captured. Check microphone access and try again.</string>
+    <string name="clip_play_error">Unable to play this audio. Try recording again.</string>
+    <string name="clip_save_error">Unable to save. Check available storage and try again.</string>
+    <string name="clip_delete_error">Unable to delete the recording. Please try again.</string>
+    <string name="clip_saved">Pronunciation saved on this phone</string>
+    <string name="clip_deleted">Pronunciation deleted</string>
+</resources>

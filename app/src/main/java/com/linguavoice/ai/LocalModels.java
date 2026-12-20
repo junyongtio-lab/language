@@ -13,6 +13,7 @@ final class LocalModels {
     private Translator current;
 
     static boolean supports(Language from, Language to) {
+        if (from.dialect() || to.dialect()) return false;
         List<String> supported = TranslateLanguage.getAllLanguages();
         return !from.modelCode().equals(to.modelCode()) && supported.contains(from.modelCode())
                 && supported.contains(to.modelCode()) && !"zh-TW".equals(to.code);

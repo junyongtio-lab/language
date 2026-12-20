@@ -8,14 +8,25 @@ import java.util.List;
 import java.util.Locale;
 
 final class Language {
-    final String label, code, locale, cloudVoice;
+    final String label, code, locale, cloudVoice, keywords;
 
     Language(JSONObject item) throws JSONException {
         label = item.getString("label");
         code = item.getString("code");
         locale = item.getString("locale");
         cloudVoice = item.getString("cloudVoice");
+        keywords = item.optString("keywords", "");
     }
+
+    // Hokkien and Teochew share a macrolanguage tag, but require separate phrase indexes.
+    static boolean isDialect(String code) {
+        return switch (code) {
+            case "nan-x-hokkien", "nan-x-teochew", "hak", "hnm" -> true;
+            default -> false;
+        };
+    }
+
+    boolean dialect() { return isDialect(code); }
 
     String name() {
         return label.split(" \\(", 2)[0];
@@ -106,5 +117,5 @@ final class Language {
         return hints;
     }
 
-    @Override public String toString() { return label; }
+    @Override public String toString() { return dialect() ? label + " · Phrases" : label; }
 }

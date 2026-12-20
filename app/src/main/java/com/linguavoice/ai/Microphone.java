@@ -49,6 +49,10 @@ class Microphone {
 
     void start(Language language, Listener callback) {
         cancel();
+        if (language.dialect()) {
+            callback.failed("Choose a dialect phrase or type it.");
+            return;
+        }
         listener = callback;
         listen(language, language.recognitionLocales(Collections.emptyList()), 0);
     }
